@@ -30,7 +30,7 @@ Ten sam dokument pozwala sołtysowi łowić ryby w strudze, która nazywała si
 
 ### Czternaście włók za dużo
 
-Potem wieś zmierzono jeszcze raz. Wyszło czternaście włók więcej, niż było w dokumencie. 6 stycznia 1382 roku komtur Konrad von Wallenrode pozwolił chłopom je zatrzymać, za sześć marek rocznie. Obiecał też, że żaden następca nie będzie już mierzył. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1391 roku sam został wielkim mistrzem.
+Przed 1382 rokiem wieś zmierzono jeszcze raz. Wyszło czternaście włók więcej, niż było w pierwszym dokumencie. 6 stycznia 1382 roku komtur Konrad von Wallenrode pozwolił chłopom je zatrzymać, za sześć marek rocznie. Obiecał też, że żaden następca nie będzie już mierzył. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1391 roku sam został wielkim mistrzem.
 
 ![Czternaście włók ponad liczbę](assets/pomiar1382.webp)
 
@@ -78,7 +78,7 @@ Zamiana gruntów po polsku, z kopcem, drogą do młyna i „tryangułem”. [3
 
 ### Czterech z dwudziestu trzech
 
-Potem przyszła wojna ze Szwecją. W 1664 roku urzędnicy królewscy zapisali: „[gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) bywało przedtym 23, teraz ich jest 4”. Druga karczma stała pusta. O kowalu dodali: „teraz go nie masz”. Kur, gęsi i jajek na razie od nikogo nie brano. Własnego proboszcza nie było. Daninę dla księdza brał pleban z [Uniechowa](https://adamzorib.github.io/uniechow/). [48](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
+W latach 1655–1660 trwała wojna ze Szwecją. W 1664 roku urzędnicy królewscy zapisali: „[gburów](https://adamzorib.github.io/czarne/slownik.html#gbur) bywało przedtym 23, teraz ich jest 4”. Druga karczma stała pusta. O kowalu dodali: „teraz go nie masz”. Kur, gęsi i jajek na razie od nikogo nie brano. Własnego proboszcza nie było. Daninę dla księdza brał pleban z [Uniechowa](https://adamzorib.github.io/uniechow/). [48](https://polona.pl/preview/818f6fce-f405-4b61-9e20-e018fe1173f2)
 
 ![„Teraz ich jest 4”](assets/lustracja1664.webp)
 
