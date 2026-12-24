@@ -373,6 +373,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1895 | 683 | 94 domy. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 604 | 87 domów. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 625 | 611 osób podało język niemiecki, 14 polski. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
+| 1925 | 628 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 634 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 571 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1970 | 411 | Według gazety z 2000 roku. [9](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929) |
 | 2002 | 331 | Spis powszechny. [61](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) |
 | 2021 | 278 | Spis powszechny. [61](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) |
@@ -438,7 +441,7 @@ W niemieckich wykazach szukaj zestawu *Christfelde, Kreis Schlochau*. Młyn mia
 
 W 1910 roku urząd stanu cywilnego był w Biskupnicy. Katolicy mieli parafię na miejscu, a ewangelicy w Barkowie. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W 1895 roku katolicy należeli jeszcze do Człuchowa. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Katolickie księgi z Chrząstowa zaczynają się w 1873 roku. Najczęściej powtarzają się w nich nazwiska Hoppe, Mausolf, Sieg, Stock, Poeplau i Warnke. [60](https://agoff.de/?p=109747)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [69](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -731,7 +734,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 67. [Amtsblatt rejencji kwidzyńskiej, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) · DE  
    Statut spółki łąkowej z siedzibą w Mossin; należy do niej także Christfelde. — Sprawdzono na skanie · XII 2026
 
-68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+68. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+   Mieszkańcy gminy Christfelde: 1925: 628, 1933: 634, 1939: 571. — Sprawdzono ze źródłem · XII 2026
+
+69. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
