@@ -232,6 +232,8 @@ Wspólna centrala czterech wsi. Z Christfelde są kasa, Hoppe, Jack, Knuth, Poe
 
 ### Luty 1945 roku
 
+W czasie wojny pracowało tu przymusowo dziesięciu Polaków. Ich nazwisk nie znamy. [9](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
+
 Dowódca radzieckiej dywizji zapisał, że zajął wieś 24 lutego. Polskie gazety podawały 25 lutego. [50](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Tego dnia rano między Chrząstowem, [Barkowem](https://adamzorib.github.io/barkowo/) i [Strzeczoną](https://adamzorib.github.io/strzeczona/) zebrał się cały korpus pancerny. O jedenastej ruszył w stronę [Wyczech](https://adamzorib.github.io/wyczechy/). [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
 
 ## Od 1945 · Pożar, teatr i malarz na dachu
