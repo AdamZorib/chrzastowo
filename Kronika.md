@@ -36,7 +36,7 @@ W 1412 roku, niecałe dwa lata po Grunwaldzie, chłopi poprosili o darowanie 
 
 ### Młyn
 
-Po wojnie trzynastoletniej młyn stał pusty „przez niejeden rok”. Odbudował go Jacob Bamgardt. 29 maja 1491 roku starosta Andrzej Górski dał mu go na własność. Młynarz płacił cztery marki rocznie, za to Chrząstowo i Kamień musiały mleć tylko u niego. [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Po wojnie trzynastoletniej młyn stał pusty „przez niejeden rok”. Odbudował go Jacob Bamgardt. 29 maja 1491 roku starosta Andrzej Górski dał mu go na własność. Młynarz płacił cztery marki rocznie, za to Chrząstowo i Słupia musiały mleć tylko u niego. [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Młyn z pustki](assets/mlyn1491.webp)
 
@@ -130,7 +130,7 @@ Mapa sztabowa 1∶100 000. Napisy „zu Christfelde” oznaczają gospodarstwa s
 
 Zimą 1877 roku o Chrząstowie pisano aż w Bawarii. W Prusach trwał spór rządu z Kościołem katolickim. Wiele parafii nie miało księdza, a za posługę w cudzej groził sąd. Tak było w sąsiednim Uniechowie. [18](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
 
-Stara, ciężko chora kobieta z Cierzni nie chciała umrzeć bez sakramentów. Nie chciała też narazić obcego księdza na proces. Kazała więc położyć się na wozie i zawieźć półtorej mili do Chrząstowa, czyli ponad dziesięć kilometrów. „Co za stosunki!”, kończy gazeta. [18](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
+Stara, ciężko chora kobieta z [Cierzni](https://adamzorib.github.io/cierznie/) nie chciała umrzeć bez sakramentów. Nie chciała też narazić obcego księdza na proces. Kazała więc położyć się na wozie i zawieźć półtorej mili do Chrząstowa, czyli ponad dziesięć kilometrów. „Co za stosunki!”, kończy gazeta. [18](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
 
 ![„Podróż umierającej”](assets/sakrament1877.webp)
 
@@ -180,7 +180,7 @@ Wspólna centrala czterech wsi. Z Christfelde są kasa, Hoppe, Jack, Knuth, Poe
 
 ### Luty 1945 roku
 
-Dowódca radzieckiej dywizji zapisał, że zajął wieś 24 lutego. Polskie gazety podawały 25 lutego. [42](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Tego dnia rano między Chrząstowem, [Barkowem](https://adamzorib.github.io/barkowo/) i Strzeczoną zebrał się cały korpus pancerny. O jedenastej ruszył w stronę [Wyczech](https://adamzorib.github.io/wyczechy/). [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
+Dowódca radzieckiej dywizji zapisał, że zajął wieś 24 lutego. Polskie gazety podawały 25 lutego. [42](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [43](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Tego dnia rano między Chrząstowem, [Barkowem](https://adamzorib.github.io/barkowo/) i [Strzeczoną](https://adamzorib.github.io/strzeczona/) zebrał się cały korpus pancerny. O jedenastej ruszył w stronę [Wyczech](https://adamzorib.github.io/wyczechy/). [44](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
 
 ## Od 1945 · Pożar, teatr i malarz na dachu
 
@@ -382,15 +382,15 @@ Około 1877 roku parafia bez księdza. Chorą wieziono stamtąd do Chrząstowa.
 
 Tu mieszkali bracia Hoppowie, którzy w 1637 roku skończyli spór o miedzę. [33](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
-### Kamień (Steinborn)
+### Słupia (Steinborn)
 
-Od 1491 roku jego mieszkańcy musieli mleć zboże w młynie w Chrząstowie. [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Od 1491 roku jej mieszkańcy musieli mleć zboże w młynie w Chrząstowie. [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ### Młyn (Christfelder Mühle)
 
 Działał już przed 1491 rokiem. W 1868 roku mieszkały przy nim 34 osoby. [4](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [14](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up)
 
-**Kroniki okolicy** [Biernatka](https://adamzorib.github.io/biernatka/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Łoża](https://adamzorib.github.io/loza/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Wyczechy](https://adamzorib.github.io/wyczechy/) · [Nadziejewo](https://adamzorib.github.io/nadziejewo/) · [Domisław](https://adamzorib.github.io/domislaw/) · [Sokole](https://adamzorib.github.io/sokole/) · [Krzemieniewo](https://adamzorib.github.io/krzemieniewo/) · [Sierpowo](https://adamzorib.github.io/sierpowo/) · [Kijno](https://adamzorib.github.io/kijno/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Gwieździn](https://adamzorib.github.io/gwiezdzin/)
+**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Chrząstowie z mapy
 
