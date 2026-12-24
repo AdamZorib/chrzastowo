@@ -58,7 +58,7 @@ Rejestr podatkowy w druku z 1911 roku. W środku zdanie o trzecim karczmarz
 
 ### Dwa pergaminy
 
-12 kwietnia 1597 roku ktoś pokazał w Warszawie dwa niemieckie pergaminy z pieczęciami komturów, z 1382 i 1412 roku. Miały już ponad 180 i 210 lat. Zygmunt III oba potwierdził. Kancelaria trochę się przy tym pomyliła i przekręciła nazwę strugi. [38](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Kto wiózł dokumenty do króla, nie wiemy.
+12 kwietnia 1597 roku ktoś pokazał w Warszawie dwa niemieckie pergaminy z pieczęciami komturów, z 1382 i 1412 roku. Miały już ponad 210 i 180 lat. Zygmunt III oba potwierdził. Kancelaria trochę się przy tym pomyliła i przekręciła nazwę strugi. [38](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) Kto wiózł dokumenty do króla, nie wiemy.
 
 ![Król potwierdza](assets/krol1597.webp)
 
@@ -200,7 +200,7 @@ Czy go naprawdę rozebrano, nie wiemy. Nazwa została na mapie z 1935 roku i 
 
 ### Znowu z proboszczem
 
-Od 1868 roku ksiądz mieszkał na miejscu, ale podlegał proboszczowi w Człuchowie. [41](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) W czerwcu 1905 roku Chrząstowo znowu zostało parafią. Należały do niej też kościoły w Barkowie i Biskupnicy. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
+Od 1868 roku, a według innych źródeł od 1873, ksiądz mieszkał na miejscu, ale podlegał proboszczowi w Człuchowie. [41](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) W czerwcu 1905 roku Chrząstowo znowu zostało parafią. Należały do niej też kościoły w Barkowie i Biskupnicy. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
 
 ### Dom z podcieniem
 
@@ -373,7 +373,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | przed 1867 | 657 | Druk z 1868 roku. Osobno młyn, 34 osoby. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
 | 1867 | 678 | Spis powszechny. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 652 | 82 domy. 389 katolików, 257 ewangelików, 6 Żydów. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1885 | 638 | 88 domów. 402 katolików, 225 ewangelików, 11 żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
+| 1885 | 638 | 88 domów. 402 katolików, 225 ewangelików, 11 Żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 683 | 94 domy. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 604 | 87 domów. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 625 | 611 osób podało język niemiecki, 14 polski. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
@@ -487,7 +487,7 @@ Od 1491 roku jej mieszkańcy musieli mleć zboże w młynie w Chrząstowie. [
 
 Działał już przed 1491 rokiem. W latach sześćdziesiątych XIX wieku mieszkały przy nim 34 osoby. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up)
 
-**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Słupia](https://adamzorib.github.io/slupia/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Dębnica](https://adamzorib.github.io/debnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Słupia](https://adamzorib.github.io/slupia/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Sieroczyn](https://adamzorib.github.io/sieroczyn/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Chrząstowie z mapy
 
