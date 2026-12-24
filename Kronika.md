@@ -230,6 +230,10 @@ Dowódca radzieckiej dywizji zapisał, że zajął wieś 24 lutego. Polskie gaze
 
 Front dawno minął, a wojna w Europie miała się skończyć następnego dnia. Wtedy spłonął stary drewniany kościół. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) Przez ponad trzydzieści lat msze odprawiano w kaplicy na plebanii. Kamień węgielny pod nowy kościół położono w 1978 roku, a poświęcono go 23 sierpnia 1981 roku. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html)
 
+### Dziewięćdziesiąt rodzin
+
+We wrześniu 1947 roku mieszkało we wsi 60 rodzin polskich i 30 ukraińskich. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+
 ### Para z Wilna
 
 Dwoje młodych ludzi znało się jeszcze z Wilna. W 1946 roku trafili do Polski, a 8 maja 1949 roku wzięli ślub w Chrząstowie. Sześćdziesiąt lat później gazeta wydrukowała ich zdjęcie. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
@@ -323,6 +327,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **24 lub 25 II 1945** — Armia Czerwona zajmuje wieś. [50](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **7 V 1945** — Pożar kościoła. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html)
+
+**14 IX 1947** — 60 rodzin polskich i 30 ukraińskich. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **VII 1952** — Michał Orynicz zostaje sołtysem. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
 
@@ -418,7 +424,7 @@ W niemieckich wykazach szukaj zestawu *Christfelde, Kreis Schlochau*. Młyn mia
 
 W 1910 roku urząd stanu cywilnego był w Biskupnicy. Katolicy mieli parafię na miejscu, a ewangelicy w Barkowie. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W 1895 roku katolicy należeli jeszcze do Człuchowa. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Katolickie księgi z Chrząstowa zaczynają się w 1873 roku. Najczęściej powtarzają się w nich nazwiska Hoppe, Mausolf, Sieg, Stock, Poeplau i Warnke. [60](https://agoff.de/?p=109747)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [64](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -699,7 +705,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 63. [R. Mielke, artykuł o domach z podcieniem, Zeitschrift für Ethnologie, t. 44, 1912](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up) · DE  
    S. 384 (n421), ryc. 30: „Vorhallenhaus in Christfelde”. Powiatu autor nie podaje; Schlochau prawdopodobny, nie pewny. — Odczyt ze skanu · XII 2026
 
-64. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+64. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+   S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Chrząstowo: 60 rodzin polskich i 30 ukraińskich. — Odczyt ze skanu · XII 2026
+
+65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
