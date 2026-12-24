@@ -42,7 +42,7 @@ W 1412 roku, niecałe dwa lata po Grunwaldzie, chłopi poprosili o darowanie 
 
 ### Młyn
 
-Pod koniec XV wieku młyn stał pusty „przez niejeden rok”. 29 maja 1491 roku starosta Andrzej Górski dał go na własność Jacobowi Bamgardtowi. Najpewniej to on go odbudował. Młynarz płacił cztery marki rocznie, za to Chrząstowo i Słupia musiały mleć tylko u niego. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
+Pod koniec XV wieku młyn stał pusty „przez niejeden rok”. 29 maja 1491 roku starosta Andrzej Górski dał go na własność Jacobowi Bamgardtowi. Najpewniej to on go odbudował. Młynarz płacił cztery marki rocznie, za to Chrząstowo i [Słupia](https://adamzorib.github.io/slupia/) musiały mleć tylko u niego. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
 
 ![Młyn z pustki](assets/mlyn1491.webp)
 
@@ -366,7 +366,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 173 | Pruski kataster. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) |
 | 1818 | 232 | 46 domów. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) |
-| przed 1867 | 657 | Druk z 1868 roku. Osobno młyn: 34 osoby. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| przed 1867 | 657 | Druk z 1868 roku. Osobno młyn, 34 osoby. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
 | 1867 | 678 | Spis powszechny. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 652 | 82 domy. 389 katolików, 257 ewangelików, 6 Żydów. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 638 | 88 domów. 402 katolików, 225 ewangelików, 11 żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
@@ -478,9 +478,9 @@ Od 1491 roku jej mieszkańcy musieli mleć zboże w młynie w Chrząstowie. [
 
 ### Młyn (Christfelder Mühle)
 
-Działał już przed 1491 rokiem. W 1868 roku mieszkały przy nim 34 osoby. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up)
+Działał już przed 1491 rokiem. W latach sześćdziesiątych XIX wieku mieszkały przy nim 34 osoby. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up)
 
-**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Olszanowo](https://adamzorib.github.io/olszanowo/) · [Biernatka](https://adamzorib.github.io/biernatka/) · [Cierznie](https://adamzorib.github.io/cierznie/) · [Raciniewo](https://adamzorib.github.io/raciniewo/) · [Łoża](https://adamzorib.github.io/loza/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
+**Kroniki okolicy** [Barkowo](https://adamzorib.github.io/barkowo/) · [Biskupnica](https://adamzorib.github.io/biskupnica/) · [Strzeczona](https://adamzorib.github.io/strzeczona/) · [Słupia](https://adamzorib.github.io/slupia/) · [Bińcze](https://adamzorib.github.io/bincze/) · [Uniechów](https://adamzorib.github.io/uniechow/) · [Mosiny](https://adamzorib.github.io/mosiny/) · [Myśligoszcz](https://adamzorib.github.io/mysligoszcz/) · [Krępsk](https://adamzorib.github.io/krepsk/) · [Dębnica](https://adamzorib.github.io/debnica/) · [wszystkie kroniki](https://adamzorib.github.io/czarne/#kroniki)
 
 ## Spacer po Chrząstowie z mapy
 
