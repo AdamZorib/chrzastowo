@@ -134,7 +134,7 @@ Rodzina von Oettinger w spisie pruskiej szlachty. [17](https://www.digitale-sam
 
 ### 657 osób i młyn
 
-Przez pół wieku wieś urosła prawie trzykrotnie. W 1818 roku mieszkały tu 232 osoby. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) Podręcznik z 1868 roku podaje już 657, w tym 367 katolików i 290 ewangelików. Młyn z trzydziestoma czterema mieszkańcami liczono osobno. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up)
+Przez pół wieku wieś urosła prawie trzykrotnie. W 1818 roku mieszkały tu 232 osoby. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) Podręcznik z 1868 roku podaje już 657, w tym 367 katolików i 290 ewangelików. Młyn z trzydziestoma czterema mieszkańcami liczono osobno. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) W 1871 roku spisano 652 osoby. 406 z nich, czyli prawie dwie trzecie, urodziło się na miejscu. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 ![Wieś i rozrzucone zagrody](assets/kdr160.webp)
 
@@ -187,6 +187,14 @@ Doradzała im wdowa Wilhelmine Pischke. Nie była prawniczką, ale udzielała we
 ![Proces o fałszywą przysięgę](assets/proces1898.webp)
 
 Fragment sprawozdania z Chojnic, „Der Gesellige”, 29 listopada 1898 roku. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1/mode/1up)
+
+### Młyn musi zniknąć
+
+Struga płynęła od młyna przez łąki aż pod Mosiny. Łąki były mokre. W grudniu 1899 roku dzierżawcy z czterech wsi, także z Chrząstowa, naradzali się w [Dębnicy](https://adamzorib.github.io/debnica/), jak je osuszyć. Ustalili warunek: młyn w Chrząstowie „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
+
+18 stycznia 1901 roku minister rolnictwa zatwierdził statut spółki łąkowej z siedzibą w [Mosinach](https://adamzorib.github.io/mosiny/). Należało do niej też Chrząstowo. [67](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) Młyn miał wtedy za sobą ponad czterysta lat.
+
+Czy go naprawdę rozebrano, nie wiemy. Nazwa została na mapie z 1935 roku i w książce telefonicznej z 1942 roku. Pod adresem Christfelder Mühle był tam jednak rolnik, M. Jack. Młynarzem w Chrząstowie był ktoś inny, Hermann Prigann, i miał inny numer. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
 ### Znowu z proboszczem
 
@@ -316,6 +324,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **25–26 XI 1898** — Proces Emila Müllera w Chojnicach. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1/mode/1up)
 
+**XII 1899** — Narada o łąkach: młyn ma zniknąć. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
+
+**18 I 1901** — Statut spółki łąkowej. [67](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58)
+
 **VI 1905** — Chrząstowo znowu jest parafią. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
 
 **1912** — Rysunek domu z podcieniem, najpewniej stąd. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
@@ -354,7 +366,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 173 | Pruski kataster. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) |
 | 1818 | 232 | 46 domów. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) |
-| 1868 | 657 | Rok druku. Osobno młyn: 34 osoby. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| przed 1867 | 657 | Druk z 1868 roku. Osobno młyn: 34 osoby. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| 1867 | 678 | Spis powszechny. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 652 | 82 domy. 389 katolików, 257 ewangelików, 6 Żydów. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 638 | 88 domów. 402 katolików, 225 ewangelików, 11 żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 683 | 94 domy. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 604 | 87 domów. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
@@ -424,7 +438,7 @@ W niemieckich wykazach szukaj zestawu *Christfelde, Kreis Schlochau*. Młyn mia
 
 W 1910 roku urząd stanu cywilnego był w Biskupnicy. Katolicy mieli parafię na miejscu, a ewangelicy w Barkowie. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W 1895 roku katolicy należeli jeszcze do Człuchowa. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Katolickie księgi z Chrząstowa zaczynają się w 1873 roku. Najczęściej powtarzają się w nich nazwiska Hoppe, Mausolf, Sieg, Stock, Poeplau i Warnke. [60](https://agoff.de/?p=109747)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [65](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [68](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -494,7 +508,7 @@ W 1350 roku nazywała się Cranstow. Sołtys mógł w niej łowić ryby. [44]
 
 ### Młyn (Christfelder Mühle)
 
-Odbudowany przed 1491 rokiem. Ostatni znany gospodarz to M. Jack z książki telefonicznej z 1942 roku. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
+Odbudowany przed 1491 rokiem. W 1899 roku ustalono, że musi zniknąć. W 1942 roku mieszkał tu rolnik M. Jack. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
 ### Wzgórze Jammers-Berg (Jammers-Berg)
 
@@ -708,7 +722,16 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 64. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Chrząstowo: 60 rodzin polskich i 30 ukraińskich. — Odczyt ze skanu · XII 2026
 
-65. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+65. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+   S. 484–485, nr 16: 652 osoby, 82 domy; w 1867 roku 678 osób. — Sprawdzono na skanie · XII 2026
+
+66. [Der Gesellige, 14 XII 1899, nr 293](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) · DE  
+   Narada w Damnitz o osuszeniu łąk: młyn w Christfelde ma zniknąć za 7000 marek odszkodowania. — Sprawdzono na skanie · XII 2026
+
+67. [Amtsblatt rejencji kwidzyńskiej, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) · DE  
+   Statut spółki łąkowej z siedzibą w Mossin; należy do niej także Christfelde. — Sprawdzono na skanie · XII 2026
+
+68. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
