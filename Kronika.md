@@ -6,6 +6,12 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 Chrząstowo leży około dziewięciu kilometrów na południowy zachód od [Człuchowa](https://adamzorib.github.io/czluchow/), przy skrzyżowaniu starych dróg. Do 1945 roku nazywało się Christfelde. Cały arkusz przedwojennej mapy nosi nazwę tej wsi. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
 
+### Cmentarze pod kopcami
+
+Długo przed wsią chowano tu ludzi pod kopcami z ziemi, czyli kurhanami. W Chrząstowie są cztery takie cmentarzyska. Wszystkie są w rejestrze zabytków: jedno od 1987, trzy od 1996 roku. Przy dwóch zapisano, że są z wczesnego średniowiecza, jeszcze sprzed Krzyżaków. Pewności nie ma. Inna tabela w tym samym wykazie stawia przy trzech z nich znak zapytania. [72](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
+W całej okolicy wsi zapisano ponad czterdzieści stanowisk. Najstarsze zostawili rolnicy z epoki kamienia. [72](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+
 ### Zgubiony dokument
 
 10 października 1350 roku komtur człuchowski Ludolf Hake sprzedał sołectwo „uczciwemu mężowi” Nycolausowi Fritagowi. Wieś miała 70 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka). Sołtys dostał siedem, a do tego połowę karczmy i pół morgi chmielnika za plebanią. Uczciwi ludzie zaświadczyli, że tak było już wcześniej. Trzeba było ich pytać, bo stary przywilej zginął. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Chrząstowo jest więc starsze niż jego najstarszy zachowany dokument.
@@ -387,7 +393,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1970 | 411 | Według gazety z 2000 roku. [9](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929) |
 | 2002 | 331 | Spis powszechny. [61](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) |
 | 2021 | 278 | Spis powszechny. [61](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) |
-| 2025 | 230 | Za Wikipedią. [37](https://pl.wikipedia.org/wiki/Chrz%C4%85stowo_(wojew%C3%B3dztwo_pomorskie)) |
+| 2025 | 230 | Zameldowani na stałe, dane gminy. [73](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -755,6 +761,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 71. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
+
+72. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+   Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
+
+73. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+   Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
