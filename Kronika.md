@@ -124,6 +124,12 @@ Wieś z kościołem na skrzyżowaniu. Pod nią młyn nad strugą. [42](http://m
 
 W 1822 roku Carl Rahn i Jakob Eggebrett z Chrząstowa skończyli w Malborku szkołę dla nauczycieli. [13](https://www.digitale-sammlungen.de/de/view/bsb10694654?page=619) Tego samego roku sąd sprzedawał gospodarstwo po Martinie Warnke. Wyceniono je na 477 talarów. [14](https://www.digitale-sammlungen.de/de/view/bsb10014896?page=265) Trzy lata później licytowano dom podleśniczego z ziemią. [15](https://www.digitale-sammlungen.de/de/view/bsb10014899?page=533)
 
+### Książka z Królewca
+
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Christfelde”, najpewniej szkoła wiejska w Chrząstowie. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Rok wcześniej dwaj ludzie z Chrząstowa skończyli szkołę dla nauczycieli. Czy któryś z nich tu uczył, nie wiemy.
+
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+
 ### Rogatka
 
 Przez wieś poprowadzono szosę, którą jeździło się z Berlina w stronę Królewca. Za przejazd się płaciło. Od 16 lutego 1829 roku pobierano w Chrząstowie opłatę za dwie mile naraz, „bez względu na kierunek”. [16](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=165) Ostatni znany z nazwiska poborca, Fink, w 1875 roku dostał na emeryturze odznaczenie. [22](https://www.digitale-sammlungen.de/de/view/bsb11305604?page=212)
@@ -337,6 +343,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1789** — 24 domy i katolicki kościół. [12](https://www.digitale-sammlungen.de/de/view/bsb10000859?page=178)
 
 **1822** — Dwóch chłopaków ze wsi zostaje nauczycielami. [13](https://www.digitale-sammlungen.de/de/view/bsb10694654?page=619)
+
+**1823** — Szkoła w Chrząstowie zamawia kronikę wydaną w Królewcu. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **1 I 1827** — Ślub ekonoma von Oettingera. [17](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=453)
 
@@ -811,6 +819,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 81. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100) · DE  
    S. 88: 5 VIII 1887: staw młyński w Christfelde i staw „Ziegenhals”. — Odczyt ze skanu · XII 2026
+
+82. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+   S. XXVIII: „Die Dorfschule zu Christfelde”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
