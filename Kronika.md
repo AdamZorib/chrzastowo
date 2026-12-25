@@ -198,6 +198,16 @@ Doradzała im wdowa Wilhelmine Pischke. Nie była prawniczką, ale udzielała we
 
 Fragment sprawozdania z Chojnic, „Der Gesellige”, 29 listopada 1898 roku. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1/mode/1up)
 
+### Sine guzy
+
+W 1891 roku towarzystwo rybackie opisało staw przy młynie w Chrząstowie. Miał siedem hektarów i cztery metry głębokości, a na środku kępę trzciny. Żyły w nim szczupaki, liny, karasie i miętusy. Przed laty liny zachorowały. Na grzbiecie i po bokach wyskakiwały im czarne albo sine guzy. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+![Staw przy młynie](assets/staw1890.webp)
+
+Opis stawu w Chrząstowie, z chorobą linów. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+Woda spadała na koło młyna z trzech metrów. Struga powyżej stawu była kanałem wykopanym w XVIII wieku. Latem często wysychała. Poniżej płynęła powoli przez szerokie łąki. Rosły w niej grzybienie, a nad brzegiem było dużo wydr. Raków, których kiedyś było wiele, już nie wymieniono. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
 ### Młyn musi zniknąć
 
 Struga płynęła od młyna przez łąki aż pod Mosiny. Łąki były mokre. W grudniu 1899 roku dzierżawcy z czterech wsi, także z Chrząstowa, naradzali się w [Dębnicy](https://adamzorib.github.io/debnica/), jak je osuszyć. Ustalili warunek: młyn w Chrząstowie „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
@@ -333,6 +343,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1877** — Gazeta w Bawarii opisuje podróż umierającej. [24](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
 
 **1884** — Powstaje spółka kredytowa. [25](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=308)
+
+**II 1891** — Opis stawu przy młynie i chorych linów. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
 **1893** — Druk podania o dzwonach. [29](https://www.digitale-sammlungen.de/de/view/bsb11903522?page=34)
 
@@ -767,6 +779,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 73. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
+
+74. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132) · DE  
+   S. 119: staw młyński w Christfelde, choroba linów, struga i wydry. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
