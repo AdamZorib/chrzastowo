@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## 1350–1454 · Świeca na każdą mszę
 
-Chrząstowo leży około dziewięciu kilometrów na południowy zachód od [Człuchowa](https://adamzorib.github.io/czluchow/), przy skrzyżowaniu starych dróg. Do 1945 roku nazywało się Christfelde. Cały arkusz przedwojennej mapy nosi nazwę tej wsi. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
+Chrząstowo leży około dziewięciu kilometrów na południowy zachód od Człuchowa, przy skrzyżowaniu starych dróg. Do 1945 roku nazywało się Christfelde. Cały arkusz przedwojennej mapy nosi nazwę tej wsi. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
 
 ### Cmentarze pod kopcami
 
@@ -152,6 +152,10 @@ Mapa sztabowa 1∶100 000. Napisy „zu Christfelde” oznaczają gospodarstwa s
 
 W połowie lat sześćdziesiątych XIX wieku Franz Julius Hoppe z Chrząstowa zapisał się na uniwersytet w Monachium. Studiował teologię. [62](https://archive.org/details/bub_gb_8PAx9vYOR0oC) Johannes Hasse, też stąd, studiował we Wrocławiu. Został potem wikariuszem generalnym, czyli zastępcą biskupa chełmińskiego. [20](https://www.digitale-sammlungen.de/de/view/bsb11575652?page=545)
 
+W lipcu 1863 roku maturę w Chojnicach zdał Julius Hoppe z Chrząstowa, najpewniej ten sam. Nie miał jeszcze dwudziestu lat i zwolniono go z egzaminu ustnego. [75](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) Johann Hasse chodził do tej szkoły już jako dwunastolatek, w 1834 roku. W spisie uczniów zapisano, że urodził się w Chrząstowie. Tabela maturzystów z 1842 roku podaje jednak [Gwieździn](https://adamzorib.github.io/gwiezdzin/). [76](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) [77](https://archive.org/details/kpbc.umk.pl.538_konitz_jahresberichtuber_1842_001_212412/page/n29)
+
+Księży było stąd więcej. Johann Hoppe zdał maturę w 1846 roku i został proboszczem. [78](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) [79](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) Theodor Hasse, syn nauczyciela, urodził się w Chrząstowie 8 września 1834 roku. Uczył się w Szczecinku. Umarł 6 października 1895 roku jako katolicki proboszcz w [Człuchowie](https://adamzorib.github.io/czluchow/). [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37)
+
 ### Fortepian na licytacji
 
 28 stycznia 1871 roku o jedenastej sąd licytował w Chrząstowie cudze meble: kanapę, fortepian, mahoniowy stół i stolik do szycia. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=104) Czyje, ogłoszenie nie mówi. Ktoś jednak miał tu fortepian.
@@ -197,6 +201,10 @@ Doradzała im wdowa Wilhelmine Pischke. Nie była prawniczką, ale udzielała we
 ![Proces o fałszywą przysięgę](assets/proces1898.webp)
 
 Fragment sprawozdania z Chojnic, „Der Gesellige”, 29 listopada 1898 roku. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1/mode/1up)
+
+### Kozia Szyja
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 sierpnia był nad stawem młyńskim w Chrząstowie. Zapisał grzybienie północne, krewne białych lilii wodnych. Na północ od stawu leżał drugi, całkiem mały. Miał własne imię: „Ziegenhals”, Kozia Szyja. [81](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 ### Sine guzy
 
@@ -782,6 +790,27 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 74. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132) · DE  
    S. 119: staw młyński w Christfelde, choroba linów, struga i wydry. — Odczyt ze skanu · XII 2026
+
+75. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1863](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) · DE  
+   S. 42: maturzyści, 20 i 21 lipca 1863. — Odczyt ze skanu · XII 2026
+
+76. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) · DE  
+   S. 26: spis wszystkich uczniów gimnazjum, 1834. — Odczyt ze skanu · XII 2026
+
+77. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1842](https://archive.org/details/kpbc.umk.pl.538_konitz_jahresberichtuber_1842_001_212412/page/n29) · DE  
+   S. 28: tabela maturzystów, egzamin 8 i 9 sierpnia 1842. — Odczyt ze skanu · XII 2026
+
+78. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1846](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) · DE  
+   S. 17: tabela maturzystów, egzamin 4 i 5 sierpnia 1846. — Odczyt ze skanu · XII 2026
+
+79. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) · DE  
+   S. 33: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
+
+80. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37) · DE  
+   S. 36: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
+
+81. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100) · DE  
+   S. 88: 5 VIII 1887: staw młyński w Christfelde i staw „Ziegenhals”. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
