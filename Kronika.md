@@ -246,7 +246,7 @@ Woda spadała na koło młyna z trzech metrów. Struga powyżej stawu była kan
 
 ### Młyn musi zniknąć
 
-Koło młyna wodnego działał wiatrak. Oba należały w 1890 roku do doktora Goerresa z Bydgoszczy, który przez gazetę szukał dzierżawcy. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) W 1895 roku dzierżawcy szukano znowu. Tym razem pytać trzeba było we wsi, u Blandine von Schkopp. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6)
+Koło młyna wodnego działał wiatrak. Oba należały w 1890 roku do doktora Goerresa z Bydgoszczy, który przez gazetę szukał dzierżawcy. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) W 1895 roku dzierżawcy szukano znowu. Tym razem pytać trzeba było we wsi, u Blandine von Schkopp. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6) 23 września 1896 roku pod wieczór przez okolicę przeszła wichura. W Chrząstowie przewróciła wiatrak pana von Skoppa i częściowo go połamała. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_227_257790/page/n2) Najpewniej chodzi o rodzinę von Schkopp, a więc chyba o ten sam wiatrak.
 
 Struga płynęła od młyna przez łąki aż pod Mosiny. Łąki były mokre. W grudniu 1899 roku dzierżawcy z czterech wsi, także z Chrząstowa, naradzali się w [Dębnicy](https://adamzorib.github.io/debnica/), jak je osuszyć. Ustalili warunek: młyn w Chrząstowie „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
 
@@ -883,6 +883,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 91. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2275](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) · DE  
    Sprawozdanie komisji sejmu: jak liczono głosy i dlaczego wybór landrata był nieważny. — Odczyt ze skanu · XII 2026
+
+92. [Der Gesellige (Grudziądz), nr 227, 26 IX 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_227_257790/page/n2) · DE  
+   Wichura z 23 września przewróciła wiatrak w Chrząstowie. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
