@@ -162,6 +162,16 @@ W lipcu 1863 roku maturę w Chojnicach zdał Julius Hoppe z Chrząstowa, naj
 
 Księży było stąd więcej. Johann Hoppe zdał maturę w 1846 roku i został proboszczem. [78](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) [79](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) Theodor Hasse, syn nauczyciela, urodził się w Chrząstowie 8 września 1834 roku. Uczył się w Szczecinku. Umarł 6 października 1895 roku jako katolicki proboszcz w [Człuchowie](https://adamzorib.github.io/czluchow/). [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37)
 
+### Trzy gęsi
+
+W 1870 roku zaczęła się wojna z Francją. Chłop Lissack z Chrząstowa utuczył trzy gęsi i wysłał je królowej. Prosił, żeby przekazała po jednej królowi, następcy tronu i księciu Fryderykowi Karolowi. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
+
+Odpowiedź przyszła z kwatery głównej w Wersalu, pod Paryżem. Napisano w niej, że dostojne osoby przyjęły „tłusty dar” z najmilszym podziękowaniem. 5 stycznia 1871 roku wydrukowała to gazeta w Toruniu. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
+
+![Trzy gęsi dla króla](assets/gesi1871.webp)
+
+Notatka o gęsiach chłopa Lissacka z Chrząstowa. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
+
 ### Fortepian na licytacji
 
 28 stycznia 1871 roku o jedenastej sąd licytował w Chrząstowie cudze meble: kanapę, fortepian, mahoniowy stół i stolik do szycia. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=104) Czyje, ogłoszenie nie mówi. Ktoś jednak miał tu fortepian.
@@ -208,6 +218,18 @@ Doradzała im wdowa Wilhelmine Pischke. Nie była prawniczką, ale udzielała we
 
 Fragment sprawozdania z Chojnic, „Der Gesellige”, 29 listopada 1898 roku. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1/mode/1up)
 
+### Cztery głosy
+
+Do pruskiego sejmu nie głosowało się wprost. Najpierw wybierano elektorów, a dopiero oni posła. W listopadzie 1898 roku kandydował landrat z Człuchowa, doktor Kersten. To on dzielił powiat na okręgi. Chrząstowo miało głosować w Biskupnicy. Wszystkich elektorów wybrano tam z Biskupnicy i wszyscy poparli landrata. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+
+Kersten wygrał z księdzem Gehrtem 258 do 254. Przeciwnicy napisali do Berlina protest. Wieś, która ma co najmniej 750 mieszkańców, powinna głosować u siebie. Chrząstowo, jak twierdzili, miało ich 783. „Byłoby zdecydowanie inaczej, gdyby Chrząstowo mogło wybierać w domu”. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+
+Według spisu z 1895 roku Chrząstowo miało jednak 683 mieszkańców. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Komisja sejmu też zauważyła tę różnicę. Dodała, że w aktach wyborów obie wsie miały razem 1626 mieszkańców, a to przemawia za protestem. [85](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) Która liczba jest prawdziwa, nie wiemy. Kilka lat wcześniej też skarżono się na to połączenie. Odpowiedziano wtedy, że Chrząstowo jest za małe, żeby głosować samo. [86](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) W marcu 1899 roku sejm unieważnił wybór landrata, ale nie z powodu okręgów. Komisja znalazła inne błędy: źle ogłoszono wynik i niesłusznie skreślono siedemnastu elektorów. [91](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) Poprosiła jednak rząd, żeby landrat na przyszłość trzymał się przepisu o okręgach. [85](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) W czerwcu wybrano go znowu. [90](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
+
+![„Zu Hause wählen”](assets/wybory1898.webp)
+
+Fragment protestu wyborczego. W drugim wierszu Christfelde i liczba 783. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+
 ### Kozia Szyja
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 sierpnia był nad stawem młyńskim w Chrząstowie. Zapisał grzybienie północne, krewne białych lilii wodnych. Na północ od stawu leżał drugi, całkiem mały. Miał własne imię: „Ziegenhals”, Kozia Szyja. [81](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
@@ -223,6 +245,8 @@ Opis stawu w Chrząstowie, z chorobą linów. [74](https://archive.org/details
 Woda spadała na koło młyna z trzech metrów. Struga powyżej stawu była kanałem wykopanym w XVIII wieku. Latem często wysychała. Poniżej płynęła powoli przez szerokie łąki. Rosły w niej grzybienie, a nad brzegiem było dużo wydr. Raków, których kiedyś było wiele, już nie wymieniono. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
 ### Młyn musi zniknąć
+
+Koło młyna wodnego działał wiatrak. Oba należały w 1890 roku do doktora Goerresa z Bydgoszczy, który przez gazetę szukał dzierżawcy. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) W 1895 roku dzierżawcy szukano znowu. Tym razem pytać trzeba było we wsi, u Blandine von Schkopp. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6)
 
 Struga płynęła od młyna przez łąki aż pod Mosiny. Łąki były mokre. W grudniu 1899 roku dzierżawcy z czterech wsi, także z Chrząstowa, naradzali się w [Dębnicy](https://adamzorib.github.io/debnica/), jak je osuszyć. Ustalili warunek: młyn w Chrząstowie „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
 
@@ -241,6 +265,8 @@ W 1912 roku badacz Robert Mielke narysował drewniany dom „w Christfelde”
 ![Dom z podcieniem](assets/podcien1912.webp)
 
 „Vorhallenhaus in Christfelde”, rysunek z artykułu Roberta Mielkego. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
+
+W maju 1912 roku bracia Neumann z Człuchowa sprzedali majątek w Chrząstowie. Miał ponad 700 mórg. Kupił go Julius Stern, a objął 1 czerwca. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5)
 
 ## 1918–1945 · Uchodźca pod jabłonią
 
@@ -352,6 +378,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1861** — Poczta osobowa z Człuchowa do Debrzna ma tu przystanek. [18](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
+**5 I 1871** — Gazeta pisze o trzech gęsiach dla króla. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
+
 **28 I 1871** — Licytacja mebli i fortepianu. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=104)
 
 **1875** — Kradzież w kościele. [23](https://www.digitale-sammlungen.de/de/view/bsb11308345?page=229)
@@ -364,6 +392,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1893** — Druk podania o dzwonach. [29](https://www.digitale-sammlungen.de/de/view/bsb11903522?page=34)
 
+**3 XI 1898** — Landrat wygrywa czterema głosami. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+
 **25–26 XI 1898** — Proces Emila Müllera w Chojnicach. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1/mode/1up)
 
 **XII 1899** — Narada o łąkach: młyn ma zniknąć. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
@@ -373,6 +403,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1905** — Chrząstowo znowu jest parafią. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
 
 **1912** — Rysunek domu z podcieniem, najpewniej stąd. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
+
+**V 1912** — Majątek kupuje Julius Stern. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5)
 
 **1925** — V. Gehrke opisuje wędrówkę pszczelarza. [46](https://archive.org/details/mab-15/page/n162/mode/1up)
 
@@ -448,6 +480,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **Franz Julius Hoppe** — student teologii w Monachium
 
 **Johannes Hasse** — ksiądz, wikariusz generalny
+
+**Lissack** — chłop, posłał królowej trzy gęsi
 
 **Jan i Michał Hoppowie** — właściciele Klausfelde
 
@@ -822,6 +856,33 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 82. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII: „Die Dorfschule zu Christfelde”. — Odczyt ze skanu · XII 2026
+
+83. [Thorner Zeitung nr 4, 5 I 1871](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1) · DE  
+   Notatka o chłopie Lissacku z Chrząstowa, który posłał królowej trzy gęsi. — Odczyt ze skanu · XII 2026
+
+84. [Druki pruskiej Izby Poselskiej, 1899, dokument nr 114, s. 2282](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) · DE  
+   Protest po wyborach z 3 listopada 1898 roku. Chrząstowo miało głosować w Biskupnicy. — Odczyt ze skanu · XII 2026
+
+85. [Druki pruskiej Izby Poselskiej, 1899, dokument nr 114, s. 2276–2277](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) · DE  
+   Komisja sejmu o połączeniu Chrząstowa z Biskupnicą i o liczbie mieszkańców. — Odczyt ze skanu · XII 2026
+
+86. [Stenogramy i druki pruskiej Izby Poselskiej, 1894, skarga 11](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
+   Wcześniejsza skarga na okręg Biskupnicy i odpowiedź komisji. — Odczyt ze skanu · XII 2026
+
+87. [Der Gesellige nr 233, 5 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) · DE  
+   Ogłoszenie doktora Goerresa z Bydgoszczy: dwa młyny w Chrząstowie do wydzierżawienia. — Odczyt ze skanu · XII 2026
+
+88. [Der Gesellige nr 166, 18 VII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6) · DE  
+   Ogłoszenie Blandine von Schkopp z Chrząstowa: młyn wodny i wiatrak szukają dzierżawcy. — Odczyt ze skanu · XII 2026
+
+89. [Die Presse nr 124, 1912, drugi arkusz](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5) · DE  
+   Wiadomość z Piły z 24 maja: Julius Stern kupił majątek w Chrząstowie od braci Neumann. — Odczyt ze skanu · XII 2026
+
+90. [Stenogramy pruskiej Izby Poselskiej, 1899, t. 1, spis posłów, s. XXX](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34) · DE  
+   Landrat Kersten: wybór unieważniony 21 marca 1899 roku, wybrany ponownie 5 czerwca. — Odczyt ze skanu · XII 2026
+
+91. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2275](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) · DE  
+   Sprawozdanie komisji sejmu: jak liczono głosy i dlaczego wybór landrata był nieważny. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
