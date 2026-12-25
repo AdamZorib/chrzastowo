@@ -4,7 +4,7 @@ Kronika lokalna wsi w gminie Rzeczenica. Kopia tekstu strony, utworzona skryptem
 
 ## 1350–1454 · Świeca na każdą mszę
 
-Chrząstowo leży około dziewięciu kilometrów na południowy zachód od Człuchowa, przy skrzyżowaniu starych dróg. Do 1945 roku nazywało się Christfelde. Cały arkusz przedwojennej mapy nosi nazwę tej wsi. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
+Chrząstowo leży około dziewięciu kilometrów na południowy zachód od [Człuchowa](https://adamzorib.github.io/czluchow/), przy skrzyżowaniu starych dróg. Do 1945 roku nazywało się Christfelde. Cały arkusz przedwojennej mapy nosi nazwę tej wsi. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg)
 
 ### Zgubiony dokument
 
