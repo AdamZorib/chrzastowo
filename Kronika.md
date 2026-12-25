@@ -204,7 +204,7 @@ Prawdziwy kościół był drewniany i nikt już nie pamiętał, ile ma lat. Kon
 
 W 1884 roku gospodarze założyli własną spółkę kredytową. Zarządzali nią Virgil i Theodor Hoppe, Franz Warnke, Johann Lenz i nauczyciel Eduard Hückel. [25](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=308) Kasa działała jeszcze w 1942 roku. [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
-Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczniów. W katolickiej August Behrendt uczył sam 96. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up)
+Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczniów. W katolickiej August Behrendt uczył sam 96. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) 6 listopada 1894 roku w Chrząstowie spotkali się na naradzie nauczyciele z okręgu. Behrendt świętował wtedy dwadzieścia pięć lat pracy. Dostał od kolegów zegar ścienny. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4)
 
 ### Marki czy talary?
 
@@ -243,6 +243,12 @@ W 1891 roku towarzystwo rybackie opisało staw przy młynie w Chrząstowie. M
 Opis stawu w Chrząstowie, z chorobą linów. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
 Woda spadała na koło młyna z trzech metrów. Struga powyżej stawu była kanałem wykopanym w XVIII wieku. Latem często wysychała. Poniżej płynęła powoli przez szerokie łąki. Rosły w niej grzybienie, a nad brzegiem było dużo wydr. Raków, których kiedyś było wiele, już nie wymieniono. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+### Nikomu ani słowa
+
+W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod [Debrznem](https://adamzorib.github.io/debrzno/). Najpewniej chodziło o Chrząstowo. Wracał późnym wieczorem do domu piękną parą koni, ze srebrnymi dzwonkami. Nie był już trzeźwy. Na rozstajach, kilometr od domu, skręcił w złą drogę. Prowadziła obok dołu po torfie. Konie spłoszyły się przy drzewie i wskoczyły w wodę i śnieg. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
+
+Gospodarz próbował je wyciągnąć, ale nie dał rady. Poszedł więc do domu i nikomu nic nie powiedział. Rano oba konie były martwe. Niedawno dawano mu za nie 1500 marek. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
 ### Młyn musi zniknąć
 
@@ -389,6 +395,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1884** — Powstaje spółka kredytowa. [25](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=308)
 
 **II 1891** — Opis stawu przy młynie i chorych linów. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+**III 1891** — Dwa konie giną w dole po torfie. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
 **1893** — Druk podania o dzwonach. [29](https://www.digitale-sammlungen.de/de/view/bsb11903522?page=34)
 
@@ -886,6 +894,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 92. [Der Gesellige (Grudziądz), nr 227, 26 IX 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_227_257790/page/n2) · DE  
    Wichura z 23 września przewróciła wiatrak w Chrząstowie. — Odczyt ze skanu · XII 2026
+
+93. [„Der Gesellige”, Grudziądz, nr 62, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2) · DE  
+   Wiadomość z Debrzna z marca: dwa konie w dole po torfie — Odczyt ze skanu · XII 2026
+
+94. [„Der Gesellige”, Grudziądz, nr 263, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4) · DE  
+   Wiadomość z powiatu człuchowskiego z 7 listopada: jubileusz nauczyciela Behrendta — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
