@@ -36,6 +36,8 @@ Przed 1382 rokiem wieś zmierzono jeszcze raz. Wyszło czternaście włók więc
 
 Odnowiony przywilej komtura Konrada von Wallenrode, druk z 1921 roku. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+W sierpniu 1408 roku wielki mistrz jechał na rozmowy do Czarnego. Po drodze dał sześć marek sołtysowi z Chrząstowa i Clawsowi Wolffowi. Pisarz zanotował dlaczego: „spalili się”. [70](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+
 W 1412 roku, niecałe dwa lata po Grunwaldzie, chłopi poprosili o darowanie tych sześciu marek. Komtur się zgodził. Chciał, żeby łatwiej im było płacić główny czynsz. Sołtys Clawes Dornen dostał przy okazji prawo do połowu ryb w stawie młyńskim. Małą siecią i „tylko na własny stół”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## 1454–1772 · Karczmarz bez piwa
@@ -290,6 +292,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 I 1382** — Nowy pomiar i czternaście włók nadwyżki. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
+**VIII 1408** — Wielki mistrz daje pieniądze po pożarze. [70](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+
 **20 III 1412** — Komtur daruje wsi sześć marek czynszu. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 **29 V 1491** — Jacob Bamgardt dostaje odbudowany młyn. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5)
@@ -393,6 +397,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Konrad von Wallenrode** — komtur, potem wielki mistrz
 
+**Claws Wolff** — pogorzelec, 1408 rok
+
 **Clawes Dornen** — sołtys w 1412 roku
 
 **Jacob Bamgardt** — młynarz w 1491 roku
@@ -445,7 +451,7 @@ W niemieckich wykazach szukaj zestawu *Christfelde, Kreis Schlochau*. Młyn mia
 
 W 1910 roku urząd stanu cywilnego był w Biskupnicy. Katolicy mieli parafię na miejscu, a ewangelicy w Barkowie. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W 1895 roku katolicy należeli jeszcze do Człuchowa. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Katolickie księgi z Chrząstowa zaczynają się w 1873 roku. Najczęściej powtarzają się w nich nazwiska Hoppe, Mausolf, Sieg, Stock, Poeplau i Warnke. [60](https://agoff.de/?p=109747)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [70](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [71](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -744,7 +750,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 69. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Christfelde: 1925: 628, 1933: 634, 1939: 571. — Sprawdzono ze źródłem · XII 2026
 
-70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+70. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514) · DE  
+   S. 498: wydatki wielkiego mistrza w drodze do Czarnego, sierpień 1408. — Odczyt ze skanu · XII 2026
+
+71. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
