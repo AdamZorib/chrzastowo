@@ -228,6 +228,10 @@ W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod [Debrznem](https:/
 
 Gospodarz próbował je wyciągnąć, ale nie dał rady. Poszedł więc do domu i nikomu nic nie powiedział. Rano oba konie były martwe. Niedawno dawano mu za nie 1500 marek. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
+### Telefon w Chrząstowie
+
+We wrześniu 1898 roku Chrząstowo było na liście ponad trzydziestu miejscowości, które mogły już ze sobą rozmawiać przez telefon. Były na niej Człuchów i Debrzno, ale też sąsiednie wsie, [Biskupnica](https://adamzorib.github.io/biskupnica/) i [Barkowo](https://adamzorib.github.io/barkowo/). Trzeba było przyjść do miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+
 ### Marki czy talary?
 
 Emil Müller kupił gospodarstwo i był winien 1800 marek. Prawnik wierzyciela się pomylił. Zamiast dwa razy po 300 talarów zażądał w sądzie dwa razy po 300 marek, czyli trzy razy mniej. Müller postanowił skorzystać. Twierdził, że resztę już oddał. Przysięgli to jego żona Hedwig, teściowa i kuzyn. Próbował namówić także parobka. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1/mode/1up)
@@ -419,6 +423,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1891** — Dwa konie giną w dole po torfie. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
 **1893** — Druk podania o dzwonach. [29](https://www.digitale-sammlungen.de/de/view/bsb11903522?page=34)
+
+**30 IX 1898** — Gazeta: z Chrząstowa można już zadzwonić do Człuchowa. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 **3 XI 1898** — Landrat wygrywa czterema głosami. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
@@ -946,6 +952,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 100. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 134 wpisy z miejscem Christfelde, Kreis Schlochau, 109 różnych nazwisk z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kristfelde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
+
+101. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+   Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
