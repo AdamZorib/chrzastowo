@@ -146,6 +146,14 @@ W Nowy Rok 1827 roku ożenił się tu ekonom, czyli zarządca gospodarstwa, Wi
 
 Rodzina von Oettinger w spisie pruskiej szlachty. [17](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=453)
 
+### Chore konie
+
+W maju 1847 roku urząd w Kwidzynie ogłosił, że w Chrząstowie wybuchła zaraza stadnicza. [103](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) To ciężka choroba koni. Przenoszą ją na siebie przy kryciu, czyli przy rozmnażaniu. Kilka dni później urząd podał, że podejrzaną klacz znaleziono też [w Płonicy](https://adamzorib.github.io/plonica/). [103](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) Ile koni zachorowało w Chrząstowie, nie wiemy.
+
+![„Unter den Pferden ausgebrochen”](assets/u_klacz1847c.webp)
+
+Po polsku: wybuchła wśród koni. Christfelde to dawna nazwa Chrząstowa. [103](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
+
 ### 657 osób i młyn
 
 Przez pół wieku wieś urosła prawie trzykrotnie. W 1818 roku mieszkały tu 232 osoby. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) Podręcznik z 1868 roku podaje już 657, w tym 367 katolików i 290 ewangelików. Młyn z trzydziestoma czterema mieszkańcami liczono osobno. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) W 1871 roku spisano 652 osoby. 406 z nich, czyli prawie dwie trzecie, urodziło się na miejscu. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
@@ -405,6 +413,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1 I 1827** — Ślub ekonoma von Oettingera. [17](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=453)
 
 **16 II 1829** — Myto za dwie mile naraz. [16](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=165)
+
+**V 1847** — Urząd ogłasza, że wśród koni wybuchła zaraza stadnicza. [103](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
 
 **1861** — Poczta osobowa z Człuchowa do Debrzna ma tu przystanek. [18](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
@@ -958,6 +968,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 102. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 16: Christfelde, oba wyznania („par.”), trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
+
+103. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) · DE  
+   Obwieszczenie z 17 maja: w Christfelde w powiecie człuchowskim wybuchła wśród koni zaraza stadnicza — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
