@@ -422,7 +422,7 @@ Dwoje młodych ludzi znało się jeszcze z Wilna. W 1946 roku trafili do Pols
 
 ### Pół wieku sołtysa
 
-Michał Orynicz został sołtysem w lipcu 1952 roku. Miał 32 lata. W 2002 roku był nim nadal. „Starałem się, by komornik nikomu nie zaglądał do chlewów, nie wyprowadził cielaka czy bydlaka”, mówił. Wypraszał też niższe opłaty dla tych, którym wiodło się gorzej. Za jego kadencji powstał wodociąg, chodnik i asfaltowa droga na cmentarz. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403) Urząd sprawował do 2007 roku, ponad 54 lata. Według gazety żaden sołtys nie miał dłuższego stażu. Potem wieś wybrała następcę. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046) [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
+Michał Orynicz został sołtysem w lipcu 1952 roku. Miał 32 lata. W 2002 roku był nim nadal. Przy poprzednich wyborach proponował, żeby zastąpił go ktoś młodszy, ale wieś znowu wybrała jego. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403) „Starałem się, by komornik nikomu nie zaglądał do chlewów, nie wyprowadził cielaka czy bydlaka”, mówił. Wypraszał też niższe opłaty dla tych, którym wiodło się gorzej. Za jego kadencji powstał wodociąg, chodnik i asfaltowa droga na cmentarz. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403) Urząd sprawował do 2007 roku, ponad 54 lata. Według gazety żaden sołtys nie miał dłuższego stażu. Potem wieś wybrała następcę. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046) [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
 
 ### Siedziba gromady
 
@@ -448,6 +448,12 @@ W 1973 roku Chrząstowo dało nazwę całej gminie, choć urząd był w Człu
 
 Na początku września 2000 roku wieś świętowała 650 lat. Był mecz, rzut beretem i przeciąganie liny. Dzieci pompowały balony i dostawały za to lizaki. Turniej trzech wsi wygrała [Biskupnica](https://adamzorib.github.io/biskupnica/). Gospodarze „zaprezentowali się najsłabiej”, zauważyła gazeta. [9](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
 
+### Pięć sióstr
+
+W czerwcu 2003 roku gazeta przedstawiła rolnika z Chrząstowa, który miał 25 lat. „Mam 5 sióstr, więc nie miał kto po ojcu przejąć gospodarstwa”, śmiał się. Na początku prowadził je z mamą, potem sam. Uprawiał między innymi porzeczki. Jeszcze w szkole średniej był mistrzem orki w województwie słupskim. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558)
+
+W 2003 roku pierwszy raz wystartował w wyborach do izby rolniczej, czyli samorządu rolników. Od razu został jej przewodniczącym w powiecie. Uczył się też na pierwszym roku politechniki w Koszalinie. W rubryce „zainteresowania” gazeta wpisała: „rolnictwo i komputery”. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558)
+
 ### Malarz
 
 W grudniu 2003 roku gazeta zebrała najdziwniejsze wezwania policji z powiatu. Jedno było z Chrząstowa. Pewien mieszkaniec wszedł na piętnastometrowe rusztowanie i zaczął malować dach kościoła. Miał ponad dwa promile. Proboszcz wezwał pomoc. Przyjechała straż, policja i karetka. Zszedł, jak przypuszcza gazeta, dopiero gdy skończyła mu się farba. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596) Było to w poniedziałek, 24 listopada. Wcześniej ten człowiek chętnie pomagał przy remoncie kościoła. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
@@ -455,6 +461,8 @@ W grudniu 2003 roku gazeta zebrała najdziwniejsze wezwania policji z powiatu
 ### Ziemniaczane dożynki
 
 W 2005 roku na dożynkach królował ziemniak. Gospodynie przyniosły ziemniaczane potrawy, a nawet torty i nalewki. Ktoś rzucił pomysł, żeby wydać ziemniaczaną książkę kucharską. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
+
+Jurorzy musieli spróbować większości potraw, ale żaden nie odważył się wskazać najlepszej. Najładniejszego wieńca też nie wybrano. Sołtys Chrząstowa dał więc wszystkim wsiom równe pierwsze nagrody. Były to dożynki całej gminy, ale nie wszystkie wsie przyjechały. Sobota była słoneczna i niektórzy woleli zostać na polu, bo trwały wykopki. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
 
 ### Wiersz za drogę
 
@@ -603,6 +611,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **23 VIII 1981** — Poświęcenie nowego kościoła. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html)
 
 **IX 2000** — 650-lecie wsi. [9](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
+
+**VI 2003** — Rolnik z Chrząstowa, 25 lat, kieruje powiatową izbą rolniczą. [142](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558)
 
 **2003** — Gazeta pisze o malarzu na dachu kościoła. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596)
 
@@ -1217,6 +1227,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 141. [Deutscher Reichsanzeiger, 20 VIII 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KI6UYGIODDXTQZNHDASD3XFXNFZ5DIWL?issuepage=27) · DE  
    S. 27: sąd z urzędu wykreśla tę spółkę 14 sierpnia. — Tekst rozpoznany maszynowo · XII 2026
+
+142. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 6 VI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74558) · PL  
+   S. 2: „Bardzo młody rolnik”, gospodarz z Chrząstowa na czele powiatowej izby rolniczej. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
