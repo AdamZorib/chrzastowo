@@ -286,6 +286,14 @@ W sobotę 14 września 1912 roku wojsko stoczyło pod Chrząstowem dużą ćwi
 
 Na początku lipca 1913 roku gazeta podała, że wieś dostała 250 marek na sikawkę, czyli pompę do gaszenia pożarów. Pieniądze dała kasa ubezpieczeń od ognia w Gdańsku. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7) Miesiąc wcześniej 150 marek na to samo dostał [Nieżywięć](https://adamzorib.github.io/niezywiec/#sikawka1913). [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7)
 
+### Listy strat
+
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 134 wpisy z miejscem Christfelde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kristfelde. To 109 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+
+Na listach z 1914 roku: Joseph Hoppe, Otto Krüger, Karl Ost, Bernhard Theil II. Z 1915 roku: Albert Mausolf, Johann Schewe, Franz Flatau, Johann Zander, Adolf Haut, Max Günther, Franz Riemer, Johann Kasischke. Z 1916 roku: Albert Födtke, Paul Dahlke, August Kanthak, Leo Rennwanz. Z 1917 roku: Paul Bonin, Julius Warnke, Heinrich Taab, Wilhelm Holz. Z 1918 roku: Alois Behrendt, August Krüger, Hermann Fedtke, Julius Buchholz, Johann Völz. Z 1919 roku: Bernhard Link. Przy nazwiskach Johann Zander i Julius Buchholz późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [100](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu.
+
+Joseph Hoppe jest już na liście numer 1, z samego początku wojny. [100](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+
 ## 1918–1945 · Uchodźca pod jabłonią
 
 ### Pszczelarze
@@ -431,6 +439,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **14 IX 1912** — Duża ćwiczebna bitwa pod wsią. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
 **VII 1913** — 250 marek na sikawkę dla wsi. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7)
+
+**1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
 
 **1925** — V. Gehrke opisuje wędrówkę pszczelarza. [46](https://archive.org/details/mab-15/page/n162/mode/1up)
 
@@ -933,6 +943,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 99. [„Die Presse”, Toruń, nr 131, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7) · DE  
    Pieniądze na sikawki dla gmin, czerwiec 1913 — Odczyt ze skanu · XII 2026
+
+100. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+   Indeks pruskich list strat: 134 wpisy z miejscem Christfelde, Kreis Schlochau, 109 różnych nazwisk z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kristfelde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
 ## O opracowaniu
 
