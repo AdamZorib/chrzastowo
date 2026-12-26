@@ -376,6 +376,12 @@ O dziesiątej wieczorem wysiedli na stacji w Jaromierzu. Pół godziny późni
 
 Mieszkał w pokoju z dwoma uciekinierami z Polski. Sześć tygodni wcześniej przeszli potajemnie przez granicę. Kim byli i dlaczego uciekli, nie napisał. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Takie historie gazety w nazistowskich Niemczech drukowały wtedy chętnie, bo miały nastawiać ludzi przeciw Polsce. Student zapewniał też, że przy granicy „wszystko jest bardzo spokojne”, a mieszkańcy czują się bezpieczni „pod osłoną niemieckiej broni”. Gazeta wyszła 19 sierpnia. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Trzynaście dni później Niemcy napadły na Polskę.
 
+### Adolf i Frieda Domke
+
+Adolf Domke urodził się w Mroczy w 1887 roku. Jego żona Frieda z domu Gutmann była od niego młodsza o kilkanaście lat. Byli Żydami. W Chrząstowie urodziły się ich dzieci, w 1928, 1930 i 1937 roku. Najpewniej więc mieszkali tu co najmniej dziewięć lat. [134](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) [133](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+
+21 lutego 1940 roku w Pile zebrano Żydów z całej rejencji. 11 marca część z nich wywieziono do obozu przejściowego w Poznaniu. Byli tam też Domkowie z dwojgiem dzieci. 2 kwietnia wywieziono ich stamtąd pociągiem. [131](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Potem mieszkali w Radinkendorf koło Beeskow, w „żydowskim domu pracy” pod nadzorem gestapo. [132](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) 14 kwietnia 1942 roku rodziców z dwojgiem dzieci wywieziono do getta w Warszawie. [134](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Trzecie dziecko, córka, była na początku 1940 roku w Szczecinie. Wywieziono ją stamtąd 13 lutego pod Lublin, bez rodziców. [133](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) Późniejszych wiadomości o tej rodzinie nie znaleźliśmy.
+
 ### Luty 1945 roku
 
 W czasie wojny pracowało tu przymusowo dziesięciu Polaków. Ich nazwisk nie znamy. [9](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
@@ -552,6 +558,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1939** — Studenci przyjeżdżają na żniwa. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2)
 
+**14 IV 1942** — Adolf i Frieda Domke wywiezieni z dziećmi do getta w Warszawie. [134](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html)
+
 **24 lub 25 II 1945** — Armia Czerwona zajmuje wieś. [50](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **7 V 1945** — Pożar kościoła. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html)
@@ -660,6 +668,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V. Gehrke** — emerytowany nauczyciel, pszczelarz, 1925 rok
 
 **Franz Mausolf** — stolarz
+
+**Adolf i Frieda Domke** — żydowska rodzina z Chrząstowa, wywieziona do getta w Warszawie
 
 **Michał Orynicz** — sołtys od 1952 roku
 
@@ -1152,6 +1162,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 130. [„Die Presse”, Toruń, nr 271, 17 XI 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_271_163968/page/n1) · DE  
    Order dla emerytowanego nauczyciela Hückela z Chrząstowa — Odczyt ze skanu · XII 2026
+
+131. [Statistik des Holocaust, rejencja pilska 1940](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) · DE  
+   zestawienie z 9 kwietnia 1940 roku o ludziach zebranych w Pile i listy wyjazdów z obozu Główna w Poznaniu — Odczyt ze skanu · XII 2026
+
+132. [Uniwersytet w Poczdamie, Żydzi w Beeskow](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) · DE  
+   „żydowski dom pracy” w Radinkendorf, w którym gestapo od kwietnia 1940 roku przetrzymywało wypędzonych Żydów — Strona internetowa · XII 2026
+
+133. [Lista wywiezionych ze Szczecina pod Lublin, 1940–1942](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) · DE  
+   poz. 185: córka Adolfa i Friedy Domke, urodzona w Chrząstowie, „Grenzmark” — Odczyt ze skanu · XII 2026
+
+134. [Lista wywiezionych do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
+   Adolf i Frieda Domke z dziećmi urodzonymi w Chrząstowie; lista odtworzona po latach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
