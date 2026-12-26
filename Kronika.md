@@ -412,6 +412,10 @@ Zimą 1970 roku listonosze z Chrząstowa rozwozili pocztę własnymi saniami. 
 
 24 marca 1970 roku klub pokazał w Kołobrzegu swój teatr poezji. Był to przegląd zespołów z całego województwa ku czci Lenina, w setną rocznicę jego urodzin. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70275) Dwa dni później gazeta wypisała nagrodzonych. Chrząstowa wśród nich nie znaleźliśmy. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70276)
 
+### Praca w Chrząstówku
+
+W marcu 1972 roku państwowe gospodarstwo z Gębarzewa szukało przez gazetę ludzi do folwarku w Chrząstówku. Potrzebowało dwóch traktorzystów, dwóch osób do pasienia krów i czterech rodzin: jednej do „obory zmechanizowanej” i trzech do pola. Z każdej rodziny musiały pracować co najmniej dwie osoby. Obiecywano mieszkanie. Do szkoły, sklepu i autobusu było 800 metrów. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71534) Kto się zgłosił, nie wiemy.
+
 ### Gmina na trzy lata
 
 W 1973 roku Chrząstowo dało nazwę całej gminie, choć urząd był w Człuchowie. Trzy lata później połączono ją z gminą Człuchów. [117](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
@@ -561,6 +565,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **1965** — Teatr klubu „Ruch”. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65873)
 
 **24 III 1970** — Teatr poezji z Chrząstowa występuje w Kołobrzegu. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70275)
+
+**III 1972** — Ogłoszenie: praca dla czterech rodzin w Chrząstówku. [129](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71534)
 
 **1973–1976** — Gmina Chrząstowo. [117](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
@@ -1140,6 +1146,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 128. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) · PL  
    S. 4: cała strona o parafii w Chrząstowie, rozmowa z proboszczem. — Tekst rozpoznany maszynowo · XII 2026
+
+129. [Głos Koszaliński, 13 III 1972, nr 73 (6194)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71534) · PL  
+   S. 6: ogłoszenie PGR Gębarzewo, praca w folwarku Chrząstówko. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
