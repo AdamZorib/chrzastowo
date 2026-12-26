@@ -226,7 +226,7 @@ Prawdziwy kościół był drewniany i nikt już nie pamiętał, ile ma lat. Kon
 
 W 1884 roku gospodarze założyli własną spółkę kredytową. Zarządzali nią Virgil i Theodor Hoppe, Franz Warnke, Johann Lenz i nauczyciel Eduard Hückel. [25](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=308) Kasa działała jeszcze w 1942 roku. [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
-Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczniów. W katolickiej August Behrendt uczył sam 96. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) 6 listopada 1894 roku w Chrząstowie spotkali się na naradzie nauczyciele z okręgu. Behrendt świętował wtedy dwadzieścia pięć lat pracy. Dostał od kolegów zegar ścienny. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4) W 1900 roku wieś miała już trzy posady nauczycieli. [101](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczniów. W katolickiej August Behrendt uczył sam 96. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) 6 listopada 1894 roku w Chrząstowie spotkali się na naradzie nauczyciele z okręgu. Behrendt świętował wtedy dwadzieścia pięć lat pracy. Dostał od kolegów zegar ścienny. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4) W 1900 roku wieś miała już trzy posady nauczycieli. [101](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) W listopadzie 1901 roku nauczyciel Hückel, już na emeryturze, dostał order. [130](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_271_163968/page/n1)
 
 ### Kozia Szyja
 
@@ -1149,6 +1149,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 129. [Głos Koszaliński, 13 III 1972, nr 73 (6194)](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71534) · PL  
    S. 6: ogłoszenie PGR Gębarzewo, praca w folwarku Chrząstówko. — Tekst rozpoznany maszynowo · XII 2026
+
+130. [„Die Presse”, Toruń, nr 271, 17 XI 1901](https://archive.org/details/kpbc.umk.pl.KM_01427_1901_271_163968/page/n1) · DE  
+   Order dla emerytowanego nauczyciela Hückela z Chrząstowa — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
