@@ -162,6 +162,8 @@ W lipcu 1863 roku maturę w Chojnicach zdał Julius Hoppe z Chrząstowa, naj
 
 Księży było stąd więcej. Johann Hoppe zdał maturę w 1846 roku i został proboszczem. [78](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) [79](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) Theodor Hasse, syn nauczyciela, urodził się w Chrząstowie 8 września 1834 roku. Uczył się w Szczecinku. Umarł 6 października 1895 roku jako katolicki proboszcz w [Człuchowie](https://adamzorib.github.io/czluchow/). [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37)
 
+Jeszcze jeden Hoppe z Chrząstowa, urodzony w 1844 roku, został nauczycielem w Toruniu. Zaczął 15 listopada 1865 roku i uczył w jednej szkole przez prawie 46 lat. Gdy odchodził na emeryturę, w październiku 1911 roku, dostał order. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_235_166391/page/n1) Imienia gazeta nie podała.
+
 ### Trzy gęsi
 
 W 1870 roku zaczęła się wojna z Francją. Chłop Lissack z Chrząstowa utuczył trzy gęsi i wysłał je królowej. Prosił, żeby przekazała po jednej królowi, następcy tronu i księciu Fryderykowi Karolowi. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
@@ -264,6 +266,8 @@ Czy go naprawdę rozebrano, nie wiemy. Nazwa została na mapie z 1935 roku i 
 
 Od 1868 roku, a według innych źródeł od 1873, ksiądz mieszkał na miejscu, ale podlegał proboszczowi w Człuchowie. [41](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) W czerwcu 1905 roku Chrząstowo znowu zostało parafią. Należały do niej też kościoły w Barkowie i Biskupnicy. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
 
+We wrześniu 1910 roku gazeta podała nazwisko nowego proboszcza. Był nim Adalbert Schulte, doktor teologii i profesor seminarium duchownego w Pelplinie. Gazeta nazwała tę posadę „nowo założoną”. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1) Parafię ogłoszono już pięć lat wcześniej, więc może dopiero teraz dostała stałego proboszcza.
+
 ### Dom z podcieniem
 
 W 1912 roku badacz Robert Mielke narysował drewniany dom „w Christfelde”. Dawniej miał od frontu otwarty podcień. Potem zabudowano go na pokoje i zostało tylko wejście w narożniku. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up) Autor nie podał powiatu. Były dwie wsie o tej nazwie. Z opisu drogi wynika, że najpewniej chodzi o naszą.
@@ -273,6 +277,10 @@ W 1912 roku badacz Robert Mielke narysował drewniany dom „w Christfelde”
 „Vorhallenhaus in Christfelde”, rysunek z artykułu Roberta Mielkego. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
 
 W maju 1912 roku bracia Neumann z Człuchowa sprzedali majątek w Chrząstowie. Miał ponad 700 mórg. Kupił go Julius Stern, a objął 1 czerwca. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5)
+
+### Czerwoni i niebiescy
+
+W sobotę 14 września 1912 roku wojsko stoczyło pod Chrząstowem dużą ćwiczebną bitwę. Jedną stronę nazywano czerwonymi, drugą niebieskimi. Czerwoni musieli opuścić swoje pozycje. Wygrali niebiescy. Następca tronu Wilhelm pojechał potem na noc do [Człuchowa](https://adamzorib.github.io/czluchow/). [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
 ## 1918–1945 · Uchodźca pod jabłonią
 
@@ -410,9 +418,13 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1905** — Chrząstowo znowu jest parafią. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
 
+**IX 1910** — Proboszczem zostaje Adalbert Schulte. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1)
+
 **1912** — Rysunek domu z podcieniem, najpewniej stąd. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
 
 **V 1912** — Majątek kupuje Julius Stern. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5)
+
+**14 IX 1912** — Duża ćwiczebna bitwa pod wsią. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
 **1925** — V. Gehrke opisuje wędrówkę pszczelarza. [46](https://archive.org/details/mab-15/page/n162/mode/1up)
 
@@ -900,6 +912,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 94. [„Der Gesellige”, Grudziądz, nr 263, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 7 listopada: jubileusz nauczyciela Behrendta — Odczyt ze skanu · XII 2026
+
+95. [„Die Presse”, Toruń, nr 206, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1) · DE  
+   Wiadomość z 2 września: nowy proboszcz w Chrząstowie — Odczyt ze skanu · XII 2026
+
+96. [„Die Presse”, Toruń, nr 219, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) · DE  
+   Relacja z manewrów: bitwa pod Chrząstowem 14 września — Odczyt ze skanu · XII 2026
+
+97. [„Die Presse”, Toruń, nr 235, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_235_166391/page/n1) · DE  
+   Wiadomość z Torunia: nauczyciel Hoppe odchodzi na emeryturę — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
