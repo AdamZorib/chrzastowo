@@ -206,7 +206,7 @@ Prawdziwy kościół był drewniany i nikt już nie pamiętał, ile ma lat. Kon
 
 W 1884 roku gospodarze założyli własną spółkę kredytową. Zarządzali nią Virgil i Theodor Hoppe, Franz Warnke, Johann Lenz i nauczyciel Eduard Hückel. [25](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=308) Kasa działała jeszcze w 1942 roku. [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
-Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczniów. W katolickiej August Behrendt uczył sam 96. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) 6 listopada 1894 roku w Chrząstowie spotkali się na naradzie nauczyciele z okręgu. Behrendt świętował wtedy dwadzieścia pięć lat pracy. Dostał od kolegów zegar ścienny. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4)
+Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczniów. W katolickiej August Behrendt uczył sam 96. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) 6 listopada 1894 roku w Chrząstowie spotkali się na naradzie nauczyciele z okręgu. Behrendt świętował wtedy dwadzieścia pięć lat pracy. Dostał od kolegów zegar ścienny. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4) W 1900 roku wieś miała już trzy posady nauczycieli. [102](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Kozia Szyja
 
@@ -955,6 +955,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 101. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
+
+102. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+   S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 16: Christfelde, oba wyznania („par.”), trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
