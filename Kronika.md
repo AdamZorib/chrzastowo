@@ -378,7 +378,11 @@ Mieszkał w pokoju z dwoma uciekinierami z Polski. Sześć tygodni wcześniej
 
 ### Adolf i Frieda Domke
 
-Adolf Domke urodził się w Mroczy w 1887 roku. Jego żona Frieda z domu Gutmann była od niego młodsza o kilkanaście lat. Byli Żydami. W Chrząstowie urodziły się ich dzieci, w 1928, 1930 i 1937 roku. Najpewniej więc mieszkali tu co najmniej dziewięć lat. [134](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) [133](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html)
+Adolf Domke urodził się w Mroczy w 1887 roku. Jego żona Frieda z domu Gutmann była od niego młodsza o kilkanaście lat. Byli Żydami. W Chrząstowie urodziły się ich dzieci, w 1928, 1930 i 1937 roku. Najpewniej więc mieszkali tu co najmniej dziewięć lat. [134](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) [133](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) 6 listopada 1931 roku sąd ogłosił upadłość kupca Adolfa Domkego z Chrząstowa, bo przestał płacić długi. [135](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LJCOIFGUQH47PYW27BFZHEGNVEP5B4FJ?issuepage=14) W marcu 1932 roku doszło do ugody z wierzycielami, a w maju sprawę zamknięto. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6N4AM42UCVZRUOX5IJSHDSWEKYAL372?issuepage=31) To najpewniej ten sam człowiek.
+
+![Kupiec z „Christfelde”](assets/u_domke1932.webp)
+
+Ogłoszenie sądu w Człuchowie z 17 maja 1932 roku. Sprawa kończy się ugodą z wierzycielami. [136](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6N4AM42UCVZRUOX5IJSHDSWEKYAL372?issuepage=31)
 
 21 lutego 1940 roku w Pile zebrano Żydów z całej rejencji. 11 marca część z nich wywieziono do obozu przejściowego w Poznaniu. Byli tam też Domkowie z dwojgiem dzieci. 2 kwietnia wywieziono ich stamtąd pociągiem. [131](https://www.statistik-des-holocaust.de/list_ger_brb_schneidemuehl.html) Potem mieszkali w Radinkendorf koło Beeskow, w „żydowskim domu pracy” pod nadzorem gestapo. [132](https://www.uni-potsdam.de/de/juedische-friedhoefe/beeskow/geschichte-der-gemeinde) 14 kwietnia 1942 roku rodziców z dwojgiem dzieci wywieziono do getta w Warszawie. [134](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) Trzecie dziecko, córka, była na początku 1940 roku w Szczecinie. Wywieziono ją stamtąd 13 lutego pod Lublin, bez rodziców. [133](https://www.statistik-des-holocaust.de/list_ger_brb_400213.html) Późniejszych wiadomości o tej rodzinie nie znaleźliśmy.
 
@@ -1174,6 +1178,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 134. [Lista wywiezionych do Warszawy, 14 IV 1942](https://www.statistik-des-holocaust.de/list_ger_ber_ot13.html) · DE  
    Adolf i Frieda Domke z dziećmi urodzonymi w Chrząstowie; lista odtworzona po latach — Odczyt ze skanu · XII 2026
+
+135. [Deutscher Reichsanzeiger, 10 XI 1931](https://www.deutsche-digitale-bibliothek.de/newspaper/item/LJCOIFGUQH47PYW27BFZHEGNVEP5B4FJ?issuepage=14) · DE  
+   S. 14: upadłość kupca Adolfa Domkego z Chrząstowa, sąd w Człuchowie. — Odczyt ze skanu · XII 2026
+
+136. [Deutscher Reichsanzeiger, 26 V 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6N4AM42UCVZRUOX5IJSHDSWEKYAL372?issuepage=31) · DE  
+   S. 31: koniec sprawy po ugodzie z 7 marca. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
