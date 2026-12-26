@@ -148,7 +148,7 @@ Obwieszczenie o opłacie drogowej w Christfelde. [16](https://www.digitale-sam
 
 ### Chore konie
 
-W maju 1847 roku urząd w Kwidzynie ogłosił, że w Chrząstowie wybuchła zaraza stadnicza. [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) To ciężka choroba koni. Przenoszą ją na siebie przy kryciu, czyli przy rozmnażaniu. Kilka dni później urząd podał, że podejrzaną klacz znaleziono też [w Płonicy](https://adamzorib.github.io/plonica/). [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) Ile koni zachorowało w Chrząstowie, nie wiemy.
+W maju 1847 roku urząd w Kwidzynie ogłosił, że w Chrząstowie wybuchła zaraza stadnicza. [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) To ciężka choroba koni. Przenoszą ją na siebie przy kryciu, czyli przy rozmnażaniu. Kilka dni później urząd podał, że podejrzaną klacz znaleziono też [w Płonicy](https://adamzorib.github.io/plonica/). [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) 15 czerwca ogłosił, że w Chrząstowie choroby już nie ma. [144](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=480) Ile koni tu zachorowało, nie wiemy.
 
 ![„Unter den Pferden ausgebrochen”](assets/u_klacz1847c.webp)
 
@@ -529,6 +529,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **16 II 1829** — Myto za dwie mile naraz. [16](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=165)
 
 **V 1847** — Urząd ogłasza, że wśród koni wybuchła zaraza stadnicza. [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
+
+**15 VI 1847** — Urząd ogłasza, że choroby koni już nie ma. [144](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=480)
 
 **XII 1861** — Codzienna poczta z Człuchowa do Debrzna ma tu przystanek. [18](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
@@ -1225,6 +1227,9 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 143. [„Głos Koszaliński”, nr 149 (5192), 12 VI 1969](https://bibliotekacyfrowa.eu/dlibra/publication/edition/69773) · PL  
    S. 6: „Kierowca - przyjaciel dzieci”, wyniki akcji zbierania kuponów. — Tekst rozpoznany maszynowo · XII 2026
+
+144. [Amtsblatt der Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=480) · DE  
+   S. 154: w Christfelde usunięto zarazę stadniczą koni, obwieszczenie z 15 czerwca. — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
