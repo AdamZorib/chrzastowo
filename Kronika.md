@@ -8,9 +8,9 @@ Chrząstowo leży około dziewięciu kilometrów na południowy zachód od Człu
 
 ### Cmentarze pod kopcami
 
-Długo przed wsią chowano tu ludzi pod kopcami z ziemi, czyli kurhanami. W Chrząstowie są cztery takie cmentarzyska. Wszystkie są w rejestrze zabytków: jedno od 1987, trzy od 1996 roku. Przy dwóch zapisano, że są z wczesnego średniowiecza, jeszcze sprzed Krzyżaków. Pewności nie ma. Inna tabela w tym samym wykazie stawia przy trzech z nich znak zapytania. [72](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+Długo przed wsią chowano tu ludzi pod kopcami z ziemi, czyli kurhanami. W Chrząstowie są cztery takie cmentarzyska. Wszystkie są w rejestrze zabytków: jedno od 1987, trzy od 1996 roku. Przy dwóch zapisano, że są z wczesnego średniowiecza, jeszcze sprzed Krzyżaków. Pewności nie ma. Inna tabela w tym samym wykazie stawia przy trzech z nich znak zapytania. [71](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
-W całej okolicy wsi zapisano ponad czterdzieści stanowisk. Najstarsze zostawili rolnicy z epoki kamienia. [72](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
+W całej okolicy wsi zapisano ponad czterdzieści stanowisk. Najstarsze zostawili rolnicy z epoki kamienia. [71](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf)
 
 ### Zgubiony dokument
 
@@ -42,7 +42,7 @@ Przed 1382 rokiem wieś zmierzono jeszcze raz. Wyszło czternaście włók więc
 
 Odnowiony przywilej komtura Konrada von Wallenrode, druk z 1921 roku. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W sierpniu 1408 roku wielki mistrz jechał na rozmowy do Czarnego. Po drodze dał sześć marek sołtysowi z Chrząstowa i Clawsowi Wolffowi. Pisarz zanotował dlaczego: „spalili się”. [70](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+W sierpniu 1408 roku wielki mistrz jechał na rozmowy do Czarnego. Po drodze dał sześć marek sołtysowi z Chrząstowa i Clawsowi Wolffowi. Pisarz zanotował dlaczego: „spalili się”. [69](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
 
 W 1412 roku, niecałe dwa lata po Grunwaldzie, chłopi poprosili o darowanie tych sześciu marek. Komtur się zgodził. Chciał, żeby łatwiej im było płacić główny czynsz. Sołtys Clawes Dornen dostał przy okazji prawo do połowu ryb w stawie młyńskim. Małą siecią i „tylko na własny stół”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -126,9 +126,9 @@ W 1822 roku Carl Rahn i Jakob Eggebrett z Chrząstowa skończyli w Malborku
 
 ### Książka z Królewca
 
-W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Christfelde”, najpewniej szkoła wiejska w Chrząstowie. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Rok wcześniej dwaj ludzie z Chrząstowa skończyli szkołę dla nauczycieli. Czy któryś z nich tu uczył, nie wiemy.
+W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich wojnach. Na początku książki jest lista tych, którzy ją zamówili. Stoi na niej „Die Dorfschule zu Christfelde”, najpewniej szkoła wiejska w Chrząstowie. [81](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) Rok wcześniej dwaj ludzie z Chrząstowa skończyli szkołę dla nauczycieli. Czy któryś z nich tu uczył, nie wiemy.
 
-Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
+Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [81](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
 ### Szlachcic i stolarz
 
@@ -148,15 +148,15 @@ Obwieszczenie o opłacie drogowej w Christfelde. [16](https://www.digitale-sam
 
 ### Chore konie
 
-W maju 1847 roku urząd w Kwidzynie ogłosił, że w Chrząstowie wybuchła zaraza stadnicza. [103](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) To ciężka choroba koni. Przenoszą ją na siebie przy kryciu, czyli przy rozmnażaniu. Kilka dni później urząd podał, że podejrzaną klacz znaleziono też [w Płonicy](https://adamzorib.github.io/plonica/). [103](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) Ile koni zachorowało w Chrząstowie, nie wiemy.
+W maju 1847 roku urząd w Kwidzynie ogłosił, że w Chrząstowie wybuchła zaraza stadnicza. [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) To ciężka choroba koni. Przenoszą ją na siebie przy kryciu, czyli przy rozmnażaniu. Kilka dni później urząd podał, że podejrzaną klacz znaleziono też [w Płonicy](https://adamzorib.github.io/plonica/). [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) Ile koni zachorowało w Chrząstowie, nie wiemy.
 
 ![„Unter den Pferden ausgebrochen”](assets/u_klacz1847c.webp)
 
-Po polsku: wybuchła wśród koni. Christfelde to dawna nazwa Chrząstowa. [103](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
+Po polsku: wybuchła wśród koni. Christfelde to dawna nazwa Chrząstowa. [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
 
 ### 657 osób i młyn
 
-Przez pół wieku wieś urosła prawie trzykrotnie. W 1818 roku mieszkały tu 232 osoby. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) Podręcznik z 1868 roku podaje już 657, w tym 367 katolików i 290 ewangelików. Młyn z trzydziestoma czterema mieszkańcami liczono osobno. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) W 1871 roku spisano 652 osoby. 406 z nich, czyli prawie dwie trzecie, urodziło się na miejscu. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
+Przez pół wieku wieś urosła prawie trzykrotnie. W 1818 roku mieszkały tu 232 osoby. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) Podręcznik z 1868 roku podaje już 657, w tym 367 katolików i 290 ewangelików. Młyn z trzydziestoma czterema mieszkańcami liczono osobno. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) W 1871 roku spisano 652 osoby. 406 z nich, czyli prawie dwie trzecie, urodziło się na miejscu. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
 
 ![Wieś i rozrzucone zagrody](assets/kdr160.webp)
 
@@ -164,35 +164,35 @@ Mapa sztabowa 1∶100 000. Napisy „zu Christfelde” oznaczają gospodarstwa 
 
 ### Student w Monachium
 
-W połowie lat sześćdziesiątych XIX wieku Franz Julius Hoppe z Chrząstowa zapisał się na uniwersytet w Monachium. Studiował teologię. [62](https://archive.org/details/bub_gb_8PAx9vYOR0oC) Johannes Hasse, też stąd, studiował we Wrocławiu. Został potem wikariuszem generalnym, czyli zastępcą biskupa chełmińskiego. [20](https://www.digitale-sammlungen.de/de/view/bsb11575652?page=545)
+W połowie lat sześćdziesiątych XIX wieku Franz Julius Hoppe z Chrząstowa zapisał się na uniwersytet w Monachium. Studiował teologię. [61](https://archive.org/details/bub_gb_8PAx9vYOR0oC) Johannes Hasse, też stąd, studiował we Wrocławiu. Został potem wikariuszem generalnym, czyli zastępcą biskupa chełmińskiego. [20](https://www.digitale-sammlungen.de/de/view/bsb11575652?page=545)
 
-W lipcu 1863 roku maturę w Chojnicach zdał Julius Hoppe z Chrząstowa, najpewniej ten sam. Nie miał jeszcze dwudziestu lat i zwolniono go z egzaminu ustnego. [75](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) Johann Hasse chodził do tej szkoły już jako dwunastolatek, w 1834 roku. W spisie uczniów zapisano, że urodził się w Chrząstowie. Tabela maturzystów z 1842 roku podaje jednak [Gwieździn](https://adamzorib.github.io/gwiezdzin/). [76](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) [77](https://archive.org/details/kpbc.umk.pl.538_konitz_jahresberichtuber_1842_001_212412/page/n29)
+W lipcu 1863 roku maturę w Chojnicach zdał Julius Hoppe z Chrząstowa, najpewniej ten sam. Nie miał jeszcze dwudziestu lat i zwolniono go z egzaminu ustnego. [74](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) Johann Hasse chodził do tej szkoły już jako dwunastolatek, w 1834 roku. W spisie uczniów zapisano, że urodził się w Chrząstowie. Tabela maturzystów z 1842 roku podaje jednak [Gwieździn](https://adamzorib.github.io/gwiezdzin/). [75](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) [76](https://archive.org/details/kpbc.umk.pl.538_konitz_jahresberichtuber_1842_001_212412/page/n29)
 
-Księży było stąd więcej. Johann Hoppe zdał maturę w 1846 roku i został proboszczem. [78](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) [79](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) Theodor Hasse, syn nauczyciela, urodził się w Chrząstowie 8 września 1834 roku. Uczył się w Szczecinku. Umarł 6 października 1895 roku jako katolicki proboszcz w [Człuchowie](https://adamzorib.github.io/czluchow/). [80](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37)
+Księży było stąd więcej. Johann Hoppe zdał maturę w 1846 roku i został proboszczem. [77](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) [78](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) Theodor Hasse, syn nauczyciela, urodził się w Chrząstowie 8 września 1834 roku. Uczył się w Szczecinku. Umarł 6 października 1895 roku jako katolicki proboszcz w [Człuchowie](https://adamzorib.github.io/czluchow/). [79](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37)
 
-Jeszcze jeden Hoppe z Chrząstowa, urodzony w 1844 roku, został nauczycielem w Toruniu. Zaczął 15 listopada 1865 roku i uczył w jednej szkole przez prawie 46 lat. Gdy odchodził na emeryturę, w październiku 1911 roku, dostał order. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_235_166391/page/n1) Imienia gazeta nie podała.
+Jeszcze jeden Hoppe z Chrząstowa, urodzony w 1844 roku, został nauczycielem w Toruniu. Zaczął 15 listopada 1865 roku i uczył w jednej szkole przez prawie 46 lat. Gdy odchodził na emeryturę, w październiku 1911 roku, dostał order. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_235_166391/page/n1) Imienia gazeta nie podała.
 
 ### Trzy gęsi
 
-W 1870 roku zaczęła się wojna z Francją. Chłop Lissack z Chrząstowa utuczył trzy gęsi i wysłał je królowej. Prosił, żeby przekazała po jednej królowi, następcy tronu i księciu Fryderykowi Karolowi. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
+W 1870 roku zaczęła się wojna z Francją. Chłop Lissack z Chrząstowa utuczył trzy gęsi i wysłał je królowej. Prosił, żeby przekazała po jednej królowi, następcy tronu i księciu Fryderykowi Karolowi. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
 
-Odpowiedź przyszła z kwatery głównej w Wersalu, pod Paryżem. Napisano w niej, że dostojne osoby przyjęły „tłusty dar” z najmilszym podziękowaniem. 5 stycznia 1871 roku wydrukowała to gazeta w Toruniu. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
+Odpowiedź przyszła z kwatery głównej w Wersalu, pod Paryżem. Napisano w niej, że dostojne osoby przyjęły „tłusty dar” z najmilszym podziękowaniem. 5 stycznia 1871 roku wydrukowała to gazeta w Toruniu. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
 
 ![Trzy gęsi dla króla](assets/gesi1871.webp)
 
-Notatka o gęsiach chłopa Lissacka z Chrząstowa. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
+Notatka o gęsiach chłopa Lissacka z Chrząstowa. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
 
-Dwadzieścia pięć lat później gazeta z Grudziądza opowiedziała to inaczej. 6 października 1896 roku małżeństwo Liesack z Chrząstowa obchodziło złote wesele. On miał 82 lata, ona 78. Gospodarstwo oddali już synowi. Według tej opowieści gęsi nie wysłano, tylko zawiozła je do Berlina pani Liesack. Nie jechała chyba sama, bo gazeta pisze o podróżnych w liczbie mnogiej. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+Dwadzieścia pięć lat później gazeta z Grudziądza opowiedziała to inaczej. 6 października 1896 roku małżeństwo Liesack z Chrząstowa obchodziło złote wesele. On miał 82 lata, ona 78. Gospodarstwo oddali już synowi. Według tej opowieści gęsi nie wysłano, tylko zawiozła je do Berlina pani Liesack. Nie jechała chyba sama, bo gazeta pisze o podróżnych w liczbie mnogiej. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
 
-Usłyszała, że królowi i książętom często brakuje na wojnie najpotrzebniejszych rzeczy. Wybrała trzy najlepsze gęsi ze stada i je utuczyła. Do Piły jechało się wozem, a dalej pociągiem. Gęsi siedziały w przewiewnej skrzyni. W Pile podróżni zdradzili, po co jadą. Urzędnik kolejowy zaraz wysłał telegram na dwór. W Berlinie na dworcu czekał już służący i zaprowadził ją do królewskiej kuchni. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+Usłyszała, że królowi i książętom często brakuje na wojnie najpotrzebniejszych rzeczy. Wybrała trzy najlepsze gęsi ze stada i je utuczyła. Do Piły jechało się wozem, a dalej pociągiem. Gęsi siedziały w przewiewnej skrzyni. W Pile podróżni zdradzili, po co jadą. Urzędnik kolejowy zaraz wysłał telegram na dwór. W Berlinie na dworcu czekał już służący i zaprowadził ją do królewskiej kuchni. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
 
-Królowa kazała przyjąć gęsi i zapytać, czy pani Liesack chce prosić o spotkanie. Ona była zbyt nieśmiała i odmówiła. W 1896 roku nadal tego żałowała. Z dworu przyszły potem listy z podziękowaniem. Rodzina je zachowała. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+Królowa kazała przyjąć gęsi i zapytać, czy pani Liesack chce prosić o spotkanie. Ona była zbyt nieśmiała i odmówiła. W 1896 roku nadal tego żałowała. Z dworu przyszły potem listy z podziękowaniem. Rodzina je zachowała. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
 
 ![„Drei schöne Gänse”](assets/u_gesi1896.webp)
 
-Po polsku: trzy piękne gęsi. Historia pani Liesack po dwudziestu pięciu latach. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+Po polsku: trzy piękne gęsi. Historia pani Liesack po dwudziestu pięciu latach. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
 
-W obu wersjach są trzy tłuste gęsi, prośba do królowej i podziękowanie. W 1871 roku gazeta napisała jednak, że gęsi przysłał chłop Lissack. O podróży jego żony nie wspomniała. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1) Która wersja jest dokładniejsza, nie wiemy. Nazwisko zapisano raz Lissack, raz Liesack. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1) [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+W obu wersjach są trzy tłuste gęsi, prośba do królowej i podziękowanie. W 1871 roku gazeta napisała jednak, że gęsi przysłał chłop Lissack. O podróży jego żony nie wspomniała. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1) Która wersja jest dokładniejsza, nie wiemy. Nazwisko zapisano raz Lissack, raz Liesack. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1) [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
 
 ### Fortepian na licytacji
 
@@ -226,47 +226,47 @@ Prawdziwy kościół był drewniany i nikt już nie pamiętał, ile ma lat. Kon
 
 W 1884 roku gospodarze założyli własną spółkę kredytową. Zarządzali nią Virgil i Theodor Hoppe, Franz Warnke, Johann Lenz i nauczyciel Eduard Hückel. [25](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=308) Kasa działała jeszcze w 1942 roku. [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
-Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczniów. W katolickiej August Behrendt uczył sam 96. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) 6 listopada 1894 roku w Chrząstowie spotkali się na naradzie nauczyciele z okręgu. Behrendt świętował wtedy dwadzieścia pięć lat pracy. Dostał od kolegów zegar ścienny. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4) W 1900 roku wieś miała już trzy posady nauczycieli. [102](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
+Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczniów. W katolickiej August Behrendt uczył sam 96. [67](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) 6 listopada 1894 roku w Chrząstowie spotkali się na naradzie nauczyciele z okręgu. Behrendt świętował wtedy dwadzieścia pięć lat pracy. Dostał od kolegów zegar ścienny. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4) W 1900 roku wieś miała już trzy posady nauczycieli. [101](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559)
 
 ### Kozia Szyja
 
-Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 sierpnia był nad stawem młyńskim w Chrząstowie. Zapisał grzybienie północne, krewne białych lilii wodnych. Na północ od stawu leżał drugi, całkiem mały. Miał własne imię: „Ziegenhals”, Kozia Szyja. [81](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 sierpnia był nad stawem młyńskim w Chrząstowie. Zapisał grzybienie północne, krewne białych lilii wodnych. Na północ od stawu leżał drugi, całkiem mały. Miał własne imię: „Ziegenhals”, Kozia Szyja. [80](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
 ### Sine guzy
 
-W 1891 roku towarzystwo rybackie opisało staw przy młynie w Chrząstowie. Miał siedem hektarów i cztery metry głębokości, a na środku kępę trzciny. Żyły w nim szczupaki, liny, karasie i miętusy. Przed laty liny zachorowały. Na grzbiecie i po bokach wyskakiwały im czarne albo sine guzy. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+W 1891 roku towarzystwo rybackie opisało staw przy młynie w Chrząstowie. Miał siedem hektarów i cztery metry głębokości, a na środku kępę trzciny. Żyły w nim szczupaki, liny, karasie i miętusy. Przed laty liny zachorowały. Na grzbiecie i po bokach wyskakiwały im czarne albo sine guzy. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
 ![Staw przy młynie](assets/staw1890.webp)
 
-Opis stawu w Chrząstowie, z chorobą linów. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+Opis stawu w Chrząstowie, z chorobą linów. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
-Woda spadała na koło młyna z trzech metrów. Struga powyżej stawu była kanałem wykopanym w XVIII wieku. Latem często wysychała. Poniżej płynęła powoli przez szerokie łąki. Rosły w niej grzybienie, a nad brzegiem było dużo wydr. Raków, których kiedyś było wiele, już nie wymieniono. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+Woda spadała na koło młyna z trzech metrów. Struga powyżej stawu była kanałem wykopanym w XVIII wieku. Latem często wysychała. Poniżej płynęła powoli przez szerokie łąki. Rosły w niej grzybienie, a nad brzegiem było dużo wydr. Raków, których kiedyś było wiele, już nie wymieniono. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
 ### Nikomu ani słowa
 
-W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod [Debrznem](https://adamzorib.github.io/debrzno/). Najpewniej chodziło o Chrząstowo. Wracał późnym wieczorem do domu piękną parą koni, ze srebrnymi dzwonkami. Nie był już trzeźwy. Na rozstajach, kilometr od domu, skręcił w złą drogę. Prowadziła obok dołu po torfie. Konie spłoszyły się przy drzewie i wskoczyły w wodę i śnieg. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
+W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod [Debrznem](https://adamzorib.github.io/debrzno/). Najpewniej chodziło o Chrząstowo. Wracał późnym wieczorem do domu piękną parą koni, ze srebrnymi dzwonkami. Nie był już trzeźwy. Na rozstajach, kilometr od domu, skręcił w złą drogę. Prowadziła obok dołu po torfie. Konie spłoszyły się przy drzewie i wskoczyły w wodę i śnieg. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
-Gospodarz próbował je wyciągnąć, ale nie dał rady. Poszedł więc do domu i nikomu nic nie powiedział. Rano oba konie były martwe. Niedawno dawano mu za nie 1500 marek. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
+Gospodarz próbował je wyciągnąć, ale nie dał rady. Poszedł więc do domu i nikomu nic nie powiedział. Rano oba konie były martwe. Niedawno dawano mu za nie 1500 marek. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
 ### Pod cudzym nazwiskiem
 
-Latem 1892 roku z [Kołdowa](https://adamzorib.github.io/koldowo/) zniknął chłopiec, syn gospodarza Kannenberga. Szukano go kilka tygodni. W lipcu odnaleziono go na wybudowaniu, czyli w zagrodzie za wsią, w Chrząstowie. Najął się tam u gospodarza do pracy i podał fałszywe nazwisko. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) Dlaczego uciekł z domu, gazeta nie napisała.
+Latem 1892 roku z [Kołdowa](https://adamzorib.github.io/koldowo/) zniknął chłopiec, syn gospodarza Kannenberga. Szukano go kilka tygodni. W lipcu odnaleziono go na wybudowaniu, czyli w zagrodzie za wsią, w Chrząstowie. Najął się tam u gospodarza do pracy i podał fałszywe nazwisko. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) Dlaczego uciekł z domu, gazeta nie napisała.
 
 ### Narada o głuchych dzieciach
 
-W maju 1896 roku nauczyciele z Człuchowa urządzili naradę w Chrząstowie. Przyszło wielu gości. Mówił Schönau, który uczył głuche dzieci. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
+W maju 1896 roku nauczyciele z Człuchowa urządzili naradę w Chrząstowie. Przyszło wielu gości. Mówił Schönau, który uczył głuche dzieci. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
 
-Powiedział, że głusi są tak samo zdolni jak słyszący. Jeśli dorosłym trudno jest porozumieć się z innymi, to dlatego, że za krótko się uczyli. Nauka miała trwać sześć lat. W Człuchowie większość odchodziła już po trzech albo czterech. Brakowało miejsca, a niektórzy byli już za starzy. Schönau chciał ośmiu lat nauki i obowiązku szkolnego, takiego jak dla dzieci słyszących. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
+Powiedział, że głusi są tak samo zdolni jak słyszący. Jeśli dorosłym trudno jest porozumieć się z innymi, to dlatego, że za krótko się uczyli. Nauka miała trwać sześć lat. W Człuchowie większość odchodziła już po trzech albo czterech. Brakowało miejsca, a niektórzy byli już za starzy. Schönau chciał ośmiu lat nauki i obowiązku szkolnego, takiego jak dla dzieci słyszących. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
 
 O chłopcu, za którego płacono w tej szkole kilka lat wcześniej, pisze [kronika Mosin](https://adamzorib.github.io/mosiny/#paul1888).
 
 ### Burza po południu
 
-30 lipca 1896 roku po południu nad Chrząstowem i [Barkowem](https://adamzorib.github.io/barkowo/) przeszła gwałtowna burza z gradem. Szkody w obu wsiach były duże. Bryły lodu miały wielkość kurzych jaj. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2)
+30 lipca 1896 roku po południu nad Chrząstowem i [Barkowem](https://adamzorib.github.io/barkowo/) przeszła gwałtowna burza z gradem. Szkody w obu wsiach były duże. Bryły lodu miały wielkość kurzych jaj. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2)
 
 ### Telefon w Chrząstowie
 
-We wrześniu 1898 roku Chrząstowo było na liście ponad trzydziestu miejscowości, które mogły już ze sobą rozmawiać przez telefon. Były na niej Człuchów i Debrzno, ale też sąsiednie wsie, [Biskupnica](https://adamzorib.github.io/biskupnica/) i [Barkowo](https://adamzorib.github.io/barkowo/). Trzeba było przyjść do miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+We wrześniu 1898 roku Chrząstowo było na liście ponad trzydziestu miejscowości, które mogły już ze sobą rozmawiać przez telefon. Były na niej Człuchów i Debrzno, ale też sąsiednie wsie, [Biskupnica](https://adamzorib.github.io/biskupnica/) i [Barkowo](https://adamzorib.github.io/barkowo/). Trzeba było przyjść do miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
 ### Marki czy talary?
 
@@ -282,23 +282,23 @@ Fragment sprawozdania z Chojnic, „Der Gesellige”, 29 listopada 1898 roku. 
 
 ### Cztery głosy
 
-Do pruskiego sejmu nie głosowało się wprost. Najpierw wybierano elektorów, a dopiero oni posła. W listopadzie 1898 roku kandydował landrat z Człuchowa, doktor Kersten. To on dzielił powiat na okręgi. Chrząstowo miało głosować w Biskupnicy. Wszystkich elektorów wybrano tam z Biskupnicy i wszyscy poparli landrata. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+Do pruskiego sejmu nie głosowało się wprost. Najpierw wybierano elektorów, a dopiero oni posła. W listopadzie 1898 roku kandydował landrat z Człuchowa, doktor Kersten. To on dzielił powiat na okręgi. Chrząstowo miało głosować w Biskupnicy. Wszystkich elektorów wybrano tam z Biskupnicy i wszyscy poparli landrata. [83](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
-Kersten wygrał z księdzem Gehrtem 258 do 254. Przeciwnicy napisali do Berlina protest. Wieś, która ma co najmniej 750 mieszkańców, powinna głosować u siebie. Chrząstowo, jak twierdzili, miało ich 783. „Byłoby zdecydowanie inaczej, gdyby Chrząstowo mogło wybierać w domu”. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+Kersten wygrał z księdzem Gehrtem 258 do 254. Przeciwnicy napisali do Berlina protest. Wieś, która ma co najmniej 750 mieszkańców, powinna głosować u siebie. Chrząstowo, jak twierdzili, miało ich 783. „Byłoby zdecydowanie inaczej, gdyby Chrząstowo mogło wybierać w domu”. [83](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
-Według spisu z 1895 roku Chrząstowo miało jednak 683 mieszkańców. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Komisja sejmu też zauważyła tę różnicę. Dodała, że w aktach wyborów obie wsie miały razem 1626 mieszkańców, a to przemawia za protestem. [85](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) Która liczba jest prawdziwa, nie wiemy. Kilka lat wcześniej też skarżono się na to połączenie. Odpowiedziano wtedy, że Chrząstowo jest za małe, żeby głosować samo. [86](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) W marcu 1899 roku sejm unieważnił wybór landrata, ale nie z powodu okręgów. Komisja znalazła inne błędy: źle ogłoszono wynik i niesłusznie skreślono siedemnastu elektorów. [91](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) Zaproponowała jednak, żeby rząd kazał landratowi na przyszłość pilnować przepisu o okręgach. [85](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) W czerwcu wybrano go znowu. [90](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
+Według spisu z 1895 roku Chrząstowo miało jednak 683 mieszkańców. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Komisja sejmu też zauważyła tę różnicę. Dodała, że w aktach wyborów obie wsie miały razem 1626 mieszkańców, a to przemawia za protestem. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) Która liczba jest prawdziwa, nie wiemy. Kilka lat wcześniej też skarżono się na to połączenie. Odpowiedziano wtedy, że Chrząstowo jest za małe, żeby głosować samo. [85](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) W marcu 1899 roku sejm unieważnił wybór landrata, ale nie z powodu okręgów. Komisja znalazła inne błędy: źle ogłoszono wynik i niesłusznie skreślono siedemnastu elektorów. [90](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) Zaproponowała jednak, żeby rząd kazał landratowi na przyszłość pilnować przepisu o okręgach. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) W czerwcu wybrano go znowu. [89](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34)
 
 ![„Zu Hause wählen”](assets/wybory1898.webp)
 
-Fragment protestu wyborczego. W drugim wierszu Christfelde i liczba 783. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+Fragment protestu wyborczego. W drugim wierszu Christfelde i liczba 783. [83](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 ### Młyn musi zniknąć
 
-Koło młyna wodnego działał wiatrak. Oba należały w 1890 roku do doktora Goerresa z Bydgoszczy, który przez gazetę szukał dzierżawcy. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) W 1895 roku dzierżawcy szukano znowu. Tym razem pytać trzeba było we wsi, u Blandine von Schkopp. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6) 23 września 1896 roku pod wieczór przez okolicę przeszła wichura. W Chrząstowie przewróciła wiatrak pana von Skoppa i częściowo go połamała. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_227_257790/page/n2) Najpewniej chodzi o rodzinę von Schkopp, a więc chyba o ten sam wiatrak. W grudniu 1897 roku wiatrak w Chrząstowie dzierżawił Moderski. Z pilnych powodów rodzinnych szukał przez gazetę kogoś, kto przejmie dzierżawę. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_294_264835/page/n9) Czy to ten sam wiatrak, już naprawiony, nie wiemy.
+Koło młyna wodnego działał wiatrak. Oba należały w 1890 roku do doktora Goerresa z Bydgoszczy, który przez gazetę szukał dzierżawcy. [86](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) W 1895 roku dzierżawcy szukano znowu. Tym razem pytać trzeba było we wsi, u Blandine von Schkopp. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6) 23 września 1896 roku pod wieczór przez okolicę przeszła wichura. W Chrząstowie przewróciła wiatrak pana von Skoppa i częściowo go połamała. [91](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_227_257790/page/n2) Najpewniej chodzi o rodzinę von Schkopp, a więc chyba o ten sam wiatrak. W grudniu 1897 roku wiatrak w Chrząstowie dzierżawił Moderski. Z pilnych powodów rodzinnych szukał przez gazetę kogoś, kto przejmie dzierżawę. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_294_264835/page/n9) Czy to ten sam wiatrak, już naprawiony, nie wiemy.
 
-Struga płynęła od młyna przez łąki aż pod Mosiny. Łąki były mokre. W grudniu 1899 roku dzierżawcy z czterech wsi, także z Chrząstowa, naradzali się w [Dębnicy](https://adamzorib.github.io/debnica/), jak je osuszyć. Ustalili warunek: młyn w Chrząstowie „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
+Struga płynęła od młyna przez łąki aż pod Mosiny. Łąki były mokre. W grudniu 1899 roku dzierżawcy z czterech wsi, także z Chrząstowa, naradzali się w [Dębnicy](https://adamzorib.github.io/debnica/), jak je osuszyć. Ustalili warunek: młyn w Chrząstowie „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
 
-18 stycznia 1901 roku minister rolnictwa zatwierdził statut spółki łąkowej z siedzibą w [Mosinach](https://adamzorib.github.io/mosiny/). Należało do niej też Chrząstowo. [67](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) Młyn miał wtedy za sobą ponad czterysta lat.
+18 stycznia 1901 roku minister rolnictwa zatwierdził statut spółki łąkowej z siedzibą w [Mosinach](https://adamzorib.github.io/mosiny/). Należało do niej też Chrząstowo. [66](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) Młyn miał wtedy za sobą ponad czterysta lat.
 
 Czy go naprawdę rozebrano, nie wiemy. Nazwa została na mapie z 1935 roku i w książce telefonicznej z 1942 roku. Pod adresem Christfelder Mühle był tam jednak rolnik, M. Jack. Młynarzem w Chrząstowie był ktoś inny, Hermann Prigann, i miał inny numer. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
@@ -306,45 +306,45 @@ Czy go naprawdę rozebrano, nie wiemy. Nazwa została na mapie z 1935 roku i 
 
 Od 1868 roku, a według innych źródeł od 1873, ksiądz mieszkał na miejscu, ale podlegał proboszczowi w Człuchowie. [41](https://polona.pl/preview/b67045cc-b484-4d27-8953-f6d794e4aca2) W czerwcu 1905 roku Chrząstowo znowu zostało parafią. Należały do niej też kościoły w Barkowie i Biskupnicy. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
 
-We wrześniu 1910 roku gazeta podała nazwisko nowego proboszcza. Był nim Adalbert Schulte, doktor teologii i profesor seminarium duchownego w Pelplinie. Gazeta nazwała tę posadę „nowo założoną”. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1) Parafię ogłoszono już pięć lat wcześniej, więc może dopiero teraz dostała stałego proboszcza.
+We wrześniu 1910 roku gazeta podała nazwisko nowego proboszcza. Był nim Adalbert Schulte, doktor teologii i profesor seminarium duchownego w Pelplinie. Gazeta nazwała tę posadę „nowo założoną”. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1) Parafię ogłoszono już pięć lat wcześniej, więc może dopiero teraz dostała stałego proboszcza.
 
 ### Ogień przeskoczył szosę
 
-Na początku kwietnia 1908 roku berlińska gazeta opisała pożar w Chrząstowie. Zapalił się dom gospodarza Warnkego. Płomienie przeskoczyły przez szosę. Po chwili palił się dom i trzy budynki gospodarza Templina, a potem stodoły dwóch sąsiadów. Nie udało się uratować ani zwierząt, ani sprzętów. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11) Dlaczego wybuchł pożar, gazeta nie podała.
+Na początku kwietnia 1908 roku berlińska gazeta opisała pożar w Chrząstowie. Zapalił się dom gospodarza Warnkego. Płomienie przeskoczyły przez szosę. Po chwili palił się dom i trzy budynki gospodarza Templina, a potem stodoły dwóch sąsiadów. Nie udało się uratować ani zwierząt, ani sprzętów. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11) Dlaczego wybuchł pożar, gazeta nie podała.
 
 ### Dom z podcieniem
 
-W 1912 roku badacz Robert Mielke narysował drewniany dom „w Christfelde”. Dawniej miał od frontu otwarty podcień. Potem zabudowano go na pokoje i zostało tylko wejście w narożniku. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up) Autor nie podał powiatu. Były dwie wsie o tej nazwie. Z opisu drogi wynika, że najpewniej chodzi o naszą.
+W 1912 roku badacz Robert Mielke narysował drewniany dom „w Christfelde”. Dawniej miał od frontu otwarty podcień. Potem zabudowano go na pokoje i zostało tylko wejście w narożniku. [62](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up) Autor nie podał powiatu. Były dwie wsie o tej nazwie. Z opisu drogi wynika, że najpewniej chodzi o naszą.
 
 ![Dom z podcieniem](assets/podcien1912.webp)
 
-„Vorhallenhaus in Christfelde”, rysunek z artykułu Roberta Mielkego. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
+„Vorhallenhaus in Christfelde”, rysunek z artykułu Roberta Mielkego. [62](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
 
-W maju 1912 roku bracia Neumann z Człuchowa sprzedali majątek w Chrząstowie. Miał ponad 700 mórg. Kupił go Julius Stern, a objął 1 czerwca. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5) Rodzina Sternów nie została tu długo. W lutym 1914 roku gazeta podała, że pani Stern sprzedała majątek za 195 tysięcy marek. Kupił go Jaek, dotąd zarządca w powiecie świeckim. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6A5QQMSPZKS7RBDQISUN4ZVYBSYTUYWE?issuepage=8)
+W maju 1912 roku bracia Neumann z Człuchowa sprzedali majątek w Chrząstowie. Miał ponad 700 mórg. Kupił go Julius Stern, a objął 1 czerwca. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5) Rodzina Sternów nie została tu długo. W lutym 1914 roku gazeta podała, że pani Stern sprzedała majątek za 195 tysięcy marek. Kupił go Jaek, dotąd zarządca w powiecie świeckim. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6A5QQMSPZKS7RBDQISUN4ZVYBSYTUYWE?issuepage=8)
 
 ### Czerwoni i niebiescy
 
-W sobotę 14 września 1912 roku wojsko stoczyło pod Chrząstowem dużą ćwiczebną bitwę. Jedną stronę nazywano czerwonymi, drugą niebieskimi. Czerwoni musieli opuścić swoje pozycje. Wygrali niebiescy. Następca tronu Wilhelm pojechał potem na noc do [Człuchowa](https://adamzorib.github.io/czluchow/). [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+W sobotę 14 września 1912 roku wojsko stoczyło pod Chrząstowem dużą ćwiczebną bitwę. Jedną stronę nazywano czerwonymi, drugą niebieskimi. Czerwoni musieli opuścić swoje pozycje. Wygrali niebiescy. Następca tronu Wilhelm pojechał potem na noc do [Człuchowa](https://adamzorib.github.io/czluchow/). [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
 ### Pieniądze na sikawkę
 
-Na początku lipca 1913 roku gazeta podała, że wieś dostała 250 marek na sikawkę, czyli pompę do gaszenia pożarów. Pieniądze dała kasa ubezpieczeń od ognia w Gdańsku. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7) Miesiąc wcześniej 150 marek na to samo dostał [Nieżywięć](https://adamzorib.github.io/niezywiec/#sikawka1913). [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7)
+Na początku lipca 1913 roku gazeta podała, że wieś dostała 250 marek na sikawkę, czyli pompę do gaszenia pożarów. Pieniądze dała kasa ubezpieczeń od ognia w Gdańsku. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7) Miesiąc wcześniej 150 marek na to samo dostał [Nieżywięć](https://adamzorib.github.io/niezywiec/#sikawka1913). [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7)
 
 ### Listy strat
 
-W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 134 wpisy z miejscem Christfelde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kristfelde. To 109 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rannych, zaginionych i zabitych. Dzisiejszy indeks tych list ma 134 wpisy z miejscem Christfelde w powiecie człuchowskim. Nazwa bywa przekręcona, na przykład Kristfelde. To 109 osób, jeśli liczyć nazwisko z imieniem. Kto był ranny dwa razy, trafiał na listę dwa razy. Przy 26 nazwiskach stoi słowo „tot”, czyli „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
 
-Na listach z 1914 roku: Joseph Hoppe, Otto Krüger, Karl Ost, Bernhard Theil II. Z 1915 roku: Albert Mausolf, Johann Schewe, Franz Flatau, Johann Zander, Adolf Haut, Max Günther, Franz Riemer, Johann Kasischke. Z 1916 roku: Albert Födtke, Paul Dahlke, August Kanthak, Leo Rennwanz. Z 1917 roku: Paul Bonin, Julius Warnke, Heinrich Taab, Wilhelm Holz. Z 1918 roku: Alois Behrendt, August Krüger, Hermann Fedtke, Julius Buchholz, Johann Völz. Z 1919 roku: Bernhard Link. Przy nazwiskach Johann Zander i Julius Buchholz późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [100](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
+Na listach z 1914 roku: Joseph Hoppe, Otto Krüger, Karl Ost, Bernhard Theil II. Z 1915 roku: Albert Mausolf, Johann Schewe, Franz Flatau, Johann Zander, Adolf Haut, Max Günther, Franz Riemer, Johann Kasischke. Z 1916 roku: Albert Födtke, Paul Dahlke, August Kanthak, Leo Rennwanz. Z 1917 roku: Paul Bonin, Julius Warnke, Heinrich Taab, Wilhelm Holz. Z 1918 roku: Alois Behrendt, August Krüger, Hermann Fedtke, Julius Buchholz, Johann Völz. Z 1919 roku: Bernhard Link. Przy nazwiskach Johann Zander i Julius Buchholz późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [99](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Joseph Hoppe jest już na liście numer 1, z samego początku wojny. Stoi przy nim „tot”, ale lista z kwietnia 1916 roku podaje go jako jeńca, z tym samym 33. pułkiem fizylierów. W maju 1918 roku podano, że wrócił. Najpewniej przeżył. [100](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Joseph Hoppe jest już na liście numer 1, z samego początku wojny. Stoi przy nim „tot”, ale lista z kwietnia 1916 roku podaje go jako jeńca, z tym samym 33. pułkiem fizylierów. W maju 1918 roku podano, że wrócił. Najpewniej przeżył. [99](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Uchodźca pod jabłonią
 
 ### Dwa ogłoszenia
 
-W grudniu 1920 roku Jaek, właściciel majątku w Chrząstowie, szukał gospodyni. Miała być wykształcona, znać się na wiejskim domu i lubić dzieci. „Moja żona niedawno umarła”, napisał. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OW4QIWCW2W3MHWP46BY2GXYMLNAHLU6M?issuepage=4)
+W grudniu 1920 roku Jaek, właściciel majątku w Chrząstowie, szukał gospodyni. Miała być wykształcona, znać się na wiejskim domu i lubić dzieci. „Moja żona niedawno umarła”, napisał. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OW4QIWCW2W3MHWP46BY2GXYMLNAHLU6M?issuepage=4)
 
-Franz Weiland z Chrząstowa miał w październiku 1923 roku dwadzieścia lat i szukał pracy daleko stąd, przez gazetę z Münsteru w Westfalii. Pisał, że zna się na wszystkich robotach w swoim fachu. Jaki to był fach, nie udało nam się odczytać. Chciałby mieszkać u pracodawcy. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JZT5LQWLDV3LI2TQDGKUNWXB7JZWAZMR?issuepage=2) Czy wyjechał, nie wiemy.
+Franz Weiland z Chrząstowa miał w październiku 1923 roku dwadzieścia lat i szukał pracy daleko stąd, przez gazetę z Münsteru w Westfalii. Pisał, że zna się na wszystkich robotach w swoim fachu. Jaki to był fach, nie udało nam się odczytać. Chciałby mieszkać u pracodawcy. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JZT5LQWLDV3LI2TQDGKUNWXB7JZWAZMR?issuepage=2) Czy wyjechał, nie wiemy.
 
 ### Pszczelarze
 
@@ -366,15 +366,15 @@ Wspólna centrala czterech wsi. Z Christfelde są kasa, Hoppe, Jack, Knuth, Poe
 
 ### Wspólna gorzelnia, wspólne maszyny
 
-W październiku 1934 roku gospodarze z [Biskupnicy](https://adamzorib.github.io/biskupnica/) i Chrząstowa ułożyli statut wspólnej gorzelni. Chcieli przerabiać na spirytus swoje ziemniaki i zboże. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18) Chrząstowo miało też spółdzielnię elektryczną. W 1937 roku zmieniła ona statut. Odtąd mogła też kupować maszyny rolnicze, z których korzystali wszyscy członkowie. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4AJGXLH6ICY225QXBEXFNHF7L7EIVCIC?issuepage=28)
+W październiku 1934 roku gospodarze z [Biskupnicy](https://adamzorib.github.io/biskupnica/) i Chrząstowa ułożyli statut wspólnej gorzelni. Chcieli przerabiać na spirytus swoje ziemniaki i zboże. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18) Chrząstowo miało też spółdzielnię elektryczną. W 1937 roku zmieniła ona statut. Odtąd mogła też kupować maszyny rolnicze, z których korzystali wszyscy członkowie. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4AJGXLH6ICY225QXBEXFNHF7L7EIVCIC?issuepage=28)
 
 ### Ostatnie żniwa przed wojną
 
-W lipcu 1939 roku do powiatu człuchowskiego przyjechało na żniwa 480 studentek i studentów z północno-zachodnich Niemiec. Piętnastu trafiło do Chrząstowa, gdzie studentów jeszcze nigdy nie było. Większość z nich chciała zostać inżynierami na statkach. Jeden opisał to w gazecie z Hamburga. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Po co nazistowska organizacja studentów urządzała takie wyjazdy, pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#studenci1939).
+W lipcu 1939 roku do powiatu człuchowskiego przyjechało na żniwa 480 studentek i studentów z północno-zachodnich Niemiec. Piętnastu trafiło do Chrząstowa, gdzie studentów jeszcze nigdy nie było. Większość z nich chciała zostać inżynierami na statkach. Jeden opisał to w gazecie z Hamburga. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Po co nazistowska organizacja studentów urządzała takie wyjazdy, pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#studenci1939).
 
-O dziesiątej wieczorem wysiedli na stacji w Jaromierzu. Pół godziny później gospodarze przyjechali po nich wozami. Pierwszą noc przespali w stodole na sianie. Autor trafił do gospodarza Pöplaua. To samo nazwisko jest w książce telefonicznej wsi z 1942 roku. [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up) Traktor nie chciał ruszyć, a student znał się na silnikach. Po południu maszyna już pracowała i zaczęli kosić żyto. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2)
+O dziesiątej wieczorem wysiedli na stacji w Jaromierzu. Pół godziny później gospodarze przyjechali po nich wozami. Pierwszą noc przespali w stodole na sianie. Autor trafił do gospodarza Pöplaua. To samo nazwisko jest w książce telefonicznej wsi z 1942 roku. [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up) Traktor nie chciał ruszyć, a student znał się na silnikach. Po południu maszyna już pracowała i zaczęli kosić żyto. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2)
 
-Mieszkał w pokoju z dwoma uciekinierami z Polski. Sześć tygodni wcześniej przeszli potajemnie przez granicę. Kim byli i dlaczego uciekli, nie napisał. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Takie historie gazety w nazistowskich Niemczech drukowały wtedy chętnie, bo miały nastawiać ludzi przeciw Polsce. Student zapewniał też, że przy granicy „wszystko jest bardzo spokojne”, a mieszkańcy czują się bezpieczni „pod osłoną niemieckiej broni”. Gazeta wyszła 19 sierpnia. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Trzynaście dni później Niemcy napadły na Polskę.
+Mieszkał w pokoju z dwoma uciekinierami z Polski. Sześć tygodni wcześniej przeszli potajemnie przez granicę. Kim byli i dlaczego uciekli, nie napisał. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Takie historie gazety w nazistowskich Niemczech drukowały wtedy chętnie, bo miały nastawiać ludzi przeciw Polsce. Student zapewniał też, że przy granicy „wszystko jest bardzo spokojne”, a mieszkańcy czują się bezpieczni „pod osłoną niemieckiej broni”. Gazeta wyszła 19 sierpnia. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Trzynaście dni później Niemcy napadły na Polskę.
 
 ### Luty 1945 roku
 
@@ -390,25 +390,31 @@ Front dawno minął, a wojna w Europie miała się skończyć następnego dnia
 
 ### Dziewięćdziesiąt rodzin
 
-We wrześniu 1947 roku mieszkało we wsi 60 rodzin polskich i 30 ukraińskich. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+We wrześniu 1947 roku mieszkało we wsi 60 rodzin polskich i 30 ukraińskich. Ukraińców wojsko wysiedliło z południowego wschodu Polski w [akcji „Wisła”](https://adamzorib.github.io/czarne/slownik.html#akcja). [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 ### Para z Wilna
 
-Dwoje młodych ludzi znało się jeszcze z Wilna. W 1946 roku trafili do Polski, a 8 maja 1949 roku wzięli ślub w Chrząstowie. Sześćdziesiąt lat później gazeta wydrukowała ich zdjęcie. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
+Dwoje młodych ludzi znało się jeszcze z Wilna. W 1946 roku trafili do Polski, a 8 maja 1949 roku wzięli ślub w Chrząstowie. Sześćdziesiąt lat później gazeta wydrukowała ich zdjęcie. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355)
 
 ### Pół wieku sołtysa
 
-Michał Orynicz został sołtysem w lipcu 1952 roku. Miał 32 lata. W 2002 roku był nim nadal. „Starałem się, by komornik nikomu nie zaglądał do chlewów, nie wyprowadził cielaka czy bydlaka”, mówił. Wypraszał też niższe opłaty dla tych, którym wiodło się gorzej. Za jego kadencji powstał wodociąg, chodnik i asfaltowa droga na cmentarz. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
+Michał Orynicz został sołtysem w lipcu 1952 roku. Miał 32 lata. W 2002 roku był nim nadal. „Starałem się, by komornik nikomu nie zaglądał do chlewów, nie wyprowadził cielaka czy bydlaka”, mówił. Wypraszał też niższe opłaty dla tych, którym wiodło się gorzej. Za jego kadencji powstał wodociąg, chodnik i asfaltowa droga na cmentarz. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403) Urząd sprawował do 2007 roku, ponad 54 lata. Według gazety żaden sołtys nie miał dłuższego stażu. Potem wieś wybrała następcę. [122](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046) [123](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276)
+
+### Siedziba gromady
+
+Jesienią 1954 roku Chrząstowo zostało siedzibą [gromady](https://adamzorib.github.io/czarne/slownik.html#gromada). Należały do niej też Jaromierz i [Biskupnica](https://adamzorib.github.io/biskupnica/). [115](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) Z początkiem 1962 roku dołączono [Stołczno](https://adamzorib.github.io/stolczno/), [Krępsk](https://adamzorib.github.io/krepsk/) i [Pawłówko](https://adamzorib.github.io/pawlowko/). [116](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) Urząd gromady przeniesiono wtedy do Człuchowa. [117](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) W 1971 roku przyszły jeszcze [Barkowo](https://adamzorib.github.io/barkowo/) i [Mosiny](https://adamzorib.github.io/mosiny/). [117](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 ### Teatr bez sali
 
-W 1965 roku w Chrząstowie był klub „Ruch” z telewizorem i biblioteką. Działał też wiejski zespół teatralny. Aktorzy wystawiali komedię „Szymon Chrząszcz znieważa małżeństwo”. Grali ją jednak w innych wsiach, bo w Chrząstowie nie było sali. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65873) Rok później klub był wśród czterech najlepszych w województwie i dostał trzy tysiące złotych nagrody. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66392) Prowadził go Jarosław Drozd. [59](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71805)
+W 1965 roku w Chrząstowie był klub „Ruch” z telewizorem i biblioteką. Działał też wiejski zespół teatralny. Aktorzy wystawiali komedię „Szymon Chrząszcz znieważa małżeństwo”. Grali ją jednak w innych wsiach, bo w Chrząstowie nie było sali. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65873) Rok później klub był wśród czterech najlepszych w województwie i dostał trzy tysiące złotych nagrody. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66392) Prowadził go Jarosław Drozd. [58](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71805) Dzieci miały tam swoje kółko rysunkowe. [119](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66312)
 
-Zimą 1970 roku listonosze z Chrząstowa rozwozili pocztę własnymi saniami. [54](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
+Zimą 1970 roku listonosze z Chrząstowa rozwozili pocztę własnymi saniami. [53](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452)
+
+24 marca 1970 roku klub pokazał w Kołobrzegu swój teatr poezji. Był to przegląd zespołów z całego województwa ku czci Lenina, w setną rocznicę jego urodzin. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70275) Dwa dni później gazeta wypisała nagrodzonych. Chrząstowa wśród nich nie znaleźliśmy. [121](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70276)
 
 ### Gmina na trzy lata
 
-W 1973 roku Chrząstowo dało nazwę całej gminie, choć urząd był w Człuchowie. Trzy lata później połączono ją z gminą Człuchów. [53](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+W 1973 roku Chrząstowo dało nazwę całej gminie, choć urząd był w Człuchowie. Trzy lata później połączono ją z gminą Człuchów. [117](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 ### 650 lat
 
@@ -416,11 +422,23 @@ Na początku września 2000 roku wieś świętowała 650 lat. Był mecz, rzut b
 
 ### Malarz
 
-W grudniu 2003 roku gazeta zebrała najdziwniejsze wezwania policji z powiatu. Jedno było z Chrząstowa. Pewien mieszkaniec wszedł na piętnastometrowe rusztowanie i zaczął malować dach kościoła. Miał ponad dwa promile. Proboszcz wezwał pomoc. Przyjechała straż, policja i karetka. Zszedł, jak przypuszcza gazeta, dopiero gdy skończyła mu się farba. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596)
+W grudniu 2003 roku gazeta zebrała najdziwniejsze wezwania policji z powiatu. Jedno było z Chrząstowa. Pewien mieszkaniec wszedł na piętnastometrowe rusztowanie i zaczął malować dach kościoła. Miał ponad dwa promile. Proboszcz wezwał pomoc. Przyjechała straż, policja i karetka. Zszedł, jak przypuszcza gazeta, dopiero gdy skończyła mu się farba. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596) Było to w poniedziałek, 24 listopada. Wcześniej ten człowiek chętnie pomagał przy remoncie kościoła. [118](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593)
 
 ### Ziemniaczane dożynki
 
-W 2005 roku na dożynkach królował ziemniak. Gospodynie przyniosły ziemniaczane potrawy, a nawet torty i nalewki. Ktoś rzucił pomysł, żeby wydać ziemniaczaną książkę kucharską. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
+W 2005 roku na dożynkach królował ziemniak. Gospodynie przyniosły ziemniaczane potrawy, a nawet torty i nalewki. Ktoś rzucił pomysł, żeby wydać ziemniaczaną książkę kucharską. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
+
+### Wiersz za drogę
+
+W 2007 roku wyremontowano osiem kilometrów szosy z Człuchowa do Chrząstowa. Miało to kosztować prawie 15 milionów złotych. [124](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054) [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) Pod koniec roku gotowa była też odnowiona świetlica. [125](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273)
+
+Droga z Chrząstowa do Chrząstówka czekała dłużej. Dziury były takie, że trudno było przejechać rowerem. Dziecko w wózku zaraz się budziło. W 2008 roku, jak pisze gazeta „po dziesięciu latach”, gmina ją naprawiła. Wydała 34 tysiące złotych. Latem mieszkańcy zrobili z tej okazji zabawę. Była wstęga, były kwiaty i poczęstunek. Jedna z mieszkanek napisała wiersz do władz gminy. „Teraz nie jesteśmy obywatelami drugiej kategorii”, mówiła. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82539)
+
+### Żurawie w kukurydzy
+
+W 2009 roku żurawie zniszczyły jednemu z gospodarzy większość kukurydzy na trzech hektarach. Prawie całe pole musiał posiać od nowa. Stracił około trzech tysięcy złotych. Żurawie są pod ochroną, a za szkody, które robią, nikt wtedy nie płacił. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416)
+
+Parafia w Chrząstowie była wtedy jedną z najmniejszych w powiecie. [128](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) O wspólnych odpustach jej trzech wsi pisze [kronika Barkowa](https://adamzorib.github.io/barkowo/#dzisiaj).
 
 ### Dziś
 
@@ -436,7 +454,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **6 I 1382** — Nowy pomiar i czternaście włók nadwyżki. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-**VIII 1408** — Wielki mistrz daje pieniądze po pożarze. [70](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+**VIII 1408** — Wielki mistrz daje pieniądze po pożarze. [69](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
 
 **20 III 1412** — Komtur daruje wsi sześć marek czynszu. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
@@ -458,17 +476,17 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1822** — Dwóch chłopaków ze wsi zostaje nauczycielami. [13](https://www.digitale-sammlungen.de/de/view/bsb10694654?page=619)
 
-**1823** — Szkoła w Chrząstowie zamawia kronikę wydaną w Królewcu. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
+**1823** — Szkoła w Chrząstowie zamawia kronikę wydaną w Królewcu. [81](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34)
 
 **1 I 1827** — Ślub ekonoma von Oettingera. [17](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=453)
 
 **16 II 1829** — Myto za dwie mile naraz. [16](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=165)
 
-**V 1847** — Urząd ogłasza, że wśród koni wybuchła zaraza stadnicza. [103](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
+**V 1847** — Urząd ogłasza, że wśród koni wybuchła zaraza stadnicza. [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
 
 **1861** — Poczta osobowa z Człuchowa do Debrzna ma tu przystanek. [18](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
-**5 I 1871** — Gazeta pisze o trzech gęsiach dla króla. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
+**5 I 1871** — Gazeta pisze o trzech gęsiach dla króla. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
 
 **28 I 1871** — Licytacja mebli i fortepianu. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=104)
 
@@ -478,77 +496,85 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **1884** — Powstaje spółka kredytowa. [25](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=308)
 
-**II 1891** — Opis stawu przy młynie i chorych linów. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+**II 1891** — Opis stawu przy młynie i chorych linów. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
-**III 1891** — Dwa konie giną w dole po torfie. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
+**III 1891** — Dwa konie giną w dole po torfie. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
-**VII 1892** — Zaginiony chłopiec z Kołdowa znajduje się w Chrząstowie. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2)
+**VII 1892** — Zaginiony chłopiec z Kołdowa znajduje się w Chrząstowie. [107](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2)
 
 **1893** — Druk podania o dzwonach. [29](https://www.digitale-sammlungen.de/de/view/bsb11903522?page=34)
 
-**V 1896** — Narada nauczycieli o głuchych dzieciach. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
+**V 1896** — Narada nauczycieli o głuchych dzieciach. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
 
-**30 VII 1896** — Grad jak kurze jaja. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2)
+**30 VII 1896** — Grad jak kurze jaja. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2)
 
-**6 X 1896** — Złote wesele Liesacków, tych od trzech gęsi. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+**6 X 1896** — Złote wesele Liesacków, tych od trzech gęsi. [103](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
 
-**30 IX 1898** — Gazeta: z Chrząstowa można już zadzwonić do Człuchowa. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
+**30 IX 1898** — Gazeta: z Chrząstowa można już zadzwonić do Człuchowa. [100](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
-**3 XI 1898** — Landrat wygrywa czterema głosami. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
+**3 XI 1898** — Landrat wygrywa czterema głosami. [83](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
 
 **25–26 XI 1898** — Proces Emila Müllera w Chojnicach. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1/mode/1up)
 
-**XII 1899** — Narada o łąkach: młyn ma zniknąć. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
+**XII 1899** — Narada o łąkach: młyn ma zniknąć. [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
 
-**18 I 1901** — Statut spółki łąkowej. [67](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58)
+**18 I 1901** — Statut spółki łąkowej. [66](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58)
 
 **VI 1905** — Chrząstowo znowu jest parafią. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
 
-**IV 1908** — Gazeta opisuje pożar u gospodarzy Warnkego i Templina. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11)
+**IV 1908** — Gazeta opisuje pożar u gospodarzy Warnkego i Templina. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11)
 
-**IX 1910** — Proboszczem zostaje Adalbert Schulte. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1)
+**IX 1910** — Proboszczem zostaje Adalbert Schulte. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1)
 
-**1912** — Rysunek domu z podcieniem, najpewniej stąd. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
+**1912** — Rysunek domu z podcieniem, najpewniej stąd. [62](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
 
-**V 1912** — Majątek kupuje Julius Stern. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5)
+**V 1912** — Majątek kupuje Julius Stern. [88](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5)
 
-**14 IX 1912** — Duża ćwiczebna bitwa pod wsią. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+**14 IX 1912** — Duża ćwiczebna bitwa pod wsią. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
 
-**VII 1913** — 250 marek na sikawkę dla wsi. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7)
+**VII 1913** — 250 marek na sikawkę dla wsi. [97](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7)
 
-**II 1914** — Majątek kupuje Jaek z powiatu świeckiego. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6A5QQMSPZKS7RBDQISUN4ZVYBSYTUYWE?issuepage=8)
+**II 1914** — Majątek kupuje Jaek z powiatu świeckiego. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6A5QQMSPZKS7RBDQISUN4ZVYBSYTUYWE?issuepage=8)
 
-**1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+**1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [99](https://doi.org/10.5281/zenodo.18330751)
 
-**XII 1920** — Jaek szuka gospodyni. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OW4QIWCW2W3MHWP46BY2GXYMLNAHLU6M?issuepage=4)
+**XII 1920** — Jaek szuka gospodyni. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OW4QIWCW2W3MHWP46BY2GXYMLNAHLU6M?issuepage=4)
 
 **1925** — V. Gehrke opisuje wędrówkę pszczelarza. [46](https://archive.org/details/mab-15/page/n162/mode/1up)
 
 **1 V 1927** — Dwie szkoły, 97 uczniów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
 
-**X 1934** — Statut wspólnej gorzelni z Biskupnicą. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18)
+**X 1934** — Statut wspólnej gorzelni z Biskupnicą. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18)
 
-**VII 1939** — Studenci przyjeżdżają na żniwa. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2)
+**VII 1939** — Studenci przyjeżdżają na żniwa. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2)
 
 **24 lub 25 II 1945** — Armia Czerwona zajmuje wieś. [50](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
 **7 V 1945** — Pożar kościoła. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html)
 
-**14 IX 1947** — 60 rodzin polskich i 30 ukraińskich. [64](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
+**14 IX 1947** — 60 rodzin polskich i 30 ukraińskich. [63](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb)
 
 **VII 1952** — Michał Orynicz zostaje sołtysem. [36](https://bibliotekacyfrowa.eu/dlibra/publication/edition/67403)
 
+**1954** — Chrząstowo siedzibą gromady. [115](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773)
+
 **1965** — Teatr klubu „Ruch”. [35](https://bibliotekacyfrowa.eu/dlibra/publication/edition/65873)
 
-**1973–1976** — Gmina Chrząstowo. [53](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
+**24 III 1970** — Teatr poezji z Chrząstowa występuje w Kołobrzegu. [120](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70275)
+
+**1973–1976** — Gmina Chrząstowo. [117](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf)
 
 **23 VIII 1981** — Poświęcenie nowego kościoła. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html)
 
 **IX 2000** — 650-lecie wsi. [9](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
 
-**2003** — Gazeta pisze o malarzu na dachu kościoła. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596)
+**2003** — Gazeta pisze o malarzu na dachu kościoła. [55](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596)
 
-**2005** — „Ziemniaczane dożynki”. [57](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
+**2005** — „Ziemniaczane dożynki”. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
+
+**VIII 2008** — Gazeta o święcie z okazji naprawionej drogi. [126](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82539)
+
+**VII 2009** — Gazeta o żurawiach, które zniszczyły kukurydzę. [127](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416)
 
 ## Liczby, nazwy, osoby
 
@@ -561,19 +587,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 | 1773 | 173 | Pruski kataster. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) |
 | 1818 | 232 | 46 domów. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) |
 | przed 1867 | 657 | Druk z 1868 roku. Osobno młyn, 34 osoby. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
-| 1867 | 678 | Spis powszechny. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
-| 1871 | 652 | 82 domy. 389 katolików, 257 ewangelików, 6 Żydów. [65](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1867 | 678 | Spis powszechny. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
+| 1871 | 652 | 82 domy. 389 katolików, 257 ewangelików, 6 Żydów. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 638 | 88 domów. 402 katolików, 225 ewangelików, 11 Żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
 | 1895 | 683 | 94 domy. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) |
 | 1905 | 604 | 87 domów. [31](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34472.180555866/page/n67/mode/1up) |
 | 1910 | 625 | 611 osób podało język niemiecki, 14 polski. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) |
-| 1925 | 628 | Spis powszechny. Cała gmina. [69](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1933 | 634 | Spis powszechny. Cała gmina. [69](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
-| 1939 | 571 | Spis powszechny. Cała gmina. [69](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1925 | 628 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1933 | 634 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
+| 1939 | 571 | Spis powszechny. Cała gmina. [68](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) |
 | 1970 | 411 | Według gazety z 2000 roku. [9](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929) |
-| 2002 | 331 | Spis powszechny. [61](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) |
-| 2021 | 278 | Spis powszechny. [61](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) |
-| 2025 | 230 | Zameldowani na stałe, dane gminy. [73](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
+| 2002 | 331 | Spis powszechny. [60](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) |
+| 2021 | 278 | Spis powszechny. [60](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) |
+| 2025 | 230 | Zameldowani na stałe, dane gminy. [72](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) |
 
 ### Imiona i nazwiska
 
@@ -637,9 +663,9 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 W niemieckich wykazach szukaj zestawu *Christfelde, Kreis Schlochau*. Młyn miał osobną nazwę *Christfeldermühle* albo *Christfelder Mühle*. Rozrzucone wokół gospodarstwa zapisywano jako *Abbau Christfelde*.
 
-W 1910 roku urząd stanu cywilnego był w Biskupnicy. Katolicy mieli parafię na miejscu, a ewangelicy w Barkowie. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W 1895 roku katolicy należeli jeszcze do Człuchowa. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Katolickie księgi z Chrząstowa zaczynają się w 1873 roku. Najczęściej powtarzają się w nich nazwiska Hoppe, Mausolf, Sieg, Stock, Poeplau i Warnke. [60](https://agoff.de/?p=109747)
+W 1910 roku urząd stanu cywilnego był w Biskupnicy. Katolicy mieli parafię na miejscu, a ewangelicy w Barkowie. [32](https://archive.org/details/pbc.gda.pl.Gemeindelexikon_auf_Grund_der_Ergebnisse_3/page/n61/mode/1up) W 1895 roku katolicy należeli jeszcze do Człuchowa. [27](https://www.digitale-sammlungen.de/de/view/bsb11865511?page=172) Katolickie księgi z Chrząstowa zaczynają się w 1873 roku. Najczęściej powtarzają się w nich nazwiska Hoppe, Mausolf, Sieg, Stock, Poeplau i Warnke. [59](https://agoff.de/?p=109747)
 
-Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [71](https://adamzorib.github.io/czarne/przodkowie.html)
+Wspólne dla wszystkich wsi pomoce są na portalu Ziemia Czarne: [przewodnik po dawnych nazwach, parafiach i księgach](https://adamzorib.github.io/czarne/przodkowie.html), [skorowidz nazwisk](https://adamzorib.github.io/czarne/nazwiska.html) oraz [słownik dawnych miar i urzędów](https://adamzorib.github.io/czarne/slownik.html). [70](https://adamzorib.github.io/czarne/przodkowie.html)
 
 ### Co warto odnaleźć w domowych zbiorach?
 
@@ -709,7 +735,7 @@ W 1350 roku nazywała się Cranstow. Sołtys mógł w niej łowić ryby. [44]
 
 ### Młyn (Christfelder Mühle)
 
-Odbudowany przed 1491 rokiem. W 1899 roku ustalono, że musi zniknąć. W 1942 roku mieszkał tu rolnik M. Jack. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
+Odbudowany przed 1491 rokiem. W 1899 roku ustalono, że musi zniknąć. W 1942 roku mieszkał tu rolnik M. Jack. [6](https://polona.pl/preview/8a39be14-6794-45ec-9e62-a374e8ed73b5) [65](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
 ### Wzgórze Jammers-Berg (Jammers-Berg)
 
@@ -887,194 +913,233 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 52. [Głos Pomorza, II 1985](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324) · PL  
    3 Korpus Pancerny Gwardii gen. Panfiłowa skupia się 25 II 1945 o ósmej rano w rejonie Chrząstowo–Barkowo–Strzeczona. — Tekst rozpoznany maszynowo · XII 2026
 
-53. [S. Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, Słupskie Studia Historyczne 2, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
-   S. 155–162: gromada Chrząstowo 1954 i 1971, gmina Chrząstowo 1973–1976 z siedzibą w Człuchowie. — Tekst rozpoznany maszynowo · XII 2026
-
-54. [Głos Koszaliński, zima 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452) · PL  
+53. [Głos Koszaliński, zima 1970](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70452) · PL  
    Listonosze z Chrząstowa jeżdżą na saniach. — Tekst rozpoznany maszynowo · XII 2026
 
-55. [Dziennik Człuchowski, 22 V 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355) · PL  
+54. [Dziennik Człuchowski, 22 V 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82355) · PL  
    Diamentowe gody pary z Wilna, pobranej w Chrząstowie 8 V 1949. — Tekst rozpoznany maszynowo · XII 2026
 
-56. [Dziennik Człuchowski, 19 XII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596) · PL  
+55. [Dziennik Człuchowski, 19 XII 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74596) · PL  
    Mieszkaniec na rusztowaniu maluje dach kościoła i nie chce zejść. — Tekst rozpoznany maszynowo · XII 2026
 
-57. [Dziennik Człuchowski, 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960) · PL  
+56. [Dziennik Człuchowski, 2005](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960) · PL  
    „Ziemniaczane dożynki” w Chrząstowie. — Tekst rozpoznany maszynowo · XII 2026
 
-58. [Głos Koszaliński nr 301, XII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66392) · PL  
+57. [Głos Koszaliński nr 301, XII 1966](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66392) · PL  
    Konkurs na najlepszą placówkę kulturalną wsi: klub „Ruch” z Chrząstowa wśród czterech najlepszych w województwie, nagroda 3 tysiące złotych. — Tekst rozpoznany maszynowo · XII 2026
 
-59. [Głos Koszaliński, 27 V 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71805) · PL  
+58. [Głos Koszaliński, 27 V 1972](https://bibliotekacyfrowa.eu/dlibra/publication/edition/71805) · PL  
    Sylwetki działaczy kultury: Jarosław Drozd z Chrząstowa, od 1954 r.; świetlica i klub. — Tekst rozpoznany maszynowo · XII 2026
 
-60. [J. Frantz, Geschichte der katholischen Kirchengemeinde Christfelde, AGoFF, 27 I 2024](https://agoff.de/?p=109747) · DE  
+59. [J. Frantz, Geschichte der katholischen Kirchengemeinde Christfelde, AGoFF, 27 I 2024](https://agoff.de/?p=109747) · DE  
    Dzieje parafii: wiek kościoła, rozbudowa 1887, proboszcz 1910, ostatni duszpasterz Ferdinand Degler, księgi od 1873 i nazwiska w nich. — Opracowanie wtórne · odczyt XII 2026
 
-61. [Wieś Chrząstowo w liczbach (dane GUS)](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) · PL  
+60. [Wieś Chrząstowo w liczbach (dane GUS)](https://www.polskawliczbach.pl/wies_Chrzastowo_czluchow_pomorskie) · PL  
    Ludność według spisów 2002 (331) i 2021 (278). — Opracowanie wtórne · odczyt XII 2026
 
-62. [F. X. Freninger, Das Matrikelbuch der Universitaet Ingolstadt-Landshut-München, 1872](https://archive.org/details/bub_gb_8PAx9vYOR0oC) · DE  
+61. [F. X. Freninger, Das Matrikelbuch der Universitaet Ingolstadt-Landshut-München, 1872](https://archive.org/details/bub_gb_8PAx9vYOR0oC) · DE  
    Rok 1864/65 (s. 397 i nast.): „Hoppe Franz Julius Theol. Christfelde”. — Tekst rozpoznany maszynowo · XII 2026
 
-63. [R. Mielke, artykuł o domach z podcieniem, Zeitschrift für Ethnologie, t. 44, 1912](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up) · DE  
+62. [R. Mielke, artykuł o domach z podcieniem, Zeitschrift für Ethnologie, t. 44, 1912](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up) · DE  
    S. 384 (n421), ryc. 30: „Vorhallenhaus in Christfelde”. Powiatu autor nie podaje; Schlochau prawdopodobny, nie pewny. — Odczyt ze skanu · XII 2026
 
-64. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
+63. [R. Drozd, artykuł o ludności ukraińskiej, Słupskie Studia Historyczne 5, 1997](https://polona.pl/preview/4e058acc-4ea1-492e-85ba-bc4d65ea07cb) · PL  
    S. 236–238, tabela 1, za sprawozdaniem starostwa w Człuchowie: Chrząstowo: 60 rodzin polskich i 30 ukraińskich. — Odczyt ze skanu · XII 2026
 
-65. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
+64. [Die Gemeinden und Gutsbezirke der Provinz Preussen, spis z 1 grudnia 1871 roku, Berlin 1874](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) · DE  
    S. 484–485, nr 16: 652 osoby, 82 domy; w 1867 roku 678 osób. — Sprawdzono na skanie · XII 2026
 
-66. [Der Gesellige, 14 XII 1899, nr 293](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) · DE  
+65. [Der Gesellige, 14 XII 1899, nr 293](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up) · DE  
    Narada w Damnitz o osuszeniu łąk: młyn w Christfelde ma zniknąć za 7000 marek odszkodowania. — Sprawdzono na skanie · XII 2026
 
-67. [Amtsblatt rejencji kwidzyńskiej, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) · DE  
+66. [Amtsblatt rejencji kwidzyńskiej, 1901](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) · DE  
    Statut spółki łąkowej z siedzibą w Mossin; należy do niej także Christfelde. — Sprawdzono na skanie · XII 2026
 
-68. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) · DE  
+67. [Schul-Schematismus der Provinz Westpreußen, 1887](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) · DE  
    S. 123, nr 9 i 10: szkoła ewangelicka (Eduard Hückel, 51 uczniów) i katolicka (August Behrendt, 96 uczniów), obie jednoklasowe. — Odczyt ze skanu · XII 2026
 
-69. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
+68. [M. Rademacher, Deutsche Verwaltungsgeschichte, wykaz gmin](https://www.eirenicon.com/rademacher/www.verwaltungsgeschichte.de/schlochau.html) · DE  
    Mieszkańcy gminy Christfelde: 1925: 628, 1933: 634, 1939: 571. — Sprawdzono ze źródłem · XII 2026
 
-70. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514) · DE  
+69. [E. Joachim, Das Marienburger Tresslerbuch der Jahre 1399–1409, Królewiec 1896](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514) · DE  
    S. 498: wydatki wielkiego mistrza w drodze do Czarnego, sierpień 1408. — Odczyt ze skanu · XII 2026
 
-71. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
+70. [Ziemia Czarne: przewodnik dla szukających przodków](https://adamzorib.github.io/czarne/przodkowie.html) · PL  
    Dawne nazwy, urzędy, parafie i księgi wszystkich wsi z portalu. — Sprawdzono ze źródłem · XII 2026
 
-72. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
+71. [Gminny program opieki nad zabytkami w gminie Człuchów na lata 2021–2024, załącznik do uchwały Rady Gminy Człuchów z 23 IV 2021](https://bip.ugczluchow.pl/files/file_add/download/17_program.pdf) · PL  
    Wykaz starych domów, cmentarzy i parków oraz 630 stanowisk archeologicznych w całej gminie. Skan, liczby stanowisk policzyliśmy sami. — Sprawdzono ze źródłem · XII 2026
 
-73. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
+72. [Raport o stanie Gminy Człuchów za 2025 rok](https://bip.ugczluchow.pl/files/file_add/download/3011_raport-o-stanie-gminy-za-2025-r.pdf) · PL  
    Tabela 4 na s. 6–7: osoby zameldowane na stałe w każdej miejscowości w latach 2021–2025. Skan obejrzany. — Sprawdzono ze źródłem · XII 2026
 
-74. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132) · DE  
+73. [Mittheilungen des Westpreußischen Fischerei-Vereins, t. 3, nr 7–9, luty 1891](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132) · DE  
    S. 119: staw młyński w Christfelde, choroba linów, struga i wydry. — Odczyt ze skanu · XII 2026
 
-75. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1863](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) · DE  
+74. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1863](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) · DE  
    S. 42: maturzyści, 20 i 21 lipca 1863. — Odczyt ze skanu · XII 2026
 
-76. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) · DE  
+75. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1834](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) · DE  
    S. 26: spis wszystkich uczniów gimnazjum, 1834. — Odczyt ze skanu · XII 2026
 
-77. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1842](https://archive.org/details/kpbc.umk.pl.538_konitz_jahresberichtuber_1842_001_212412/page/n29) · DE  
+76. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1842](https://archive.org/details/kpbc.umk.pl.538_konitz_jahresberichtuber_1842_001_212412/page/n29) · DE  
    S. 28: tabela maturzystów, egzamin 8 i 9 sierpnia 1842. — Odczyt ze skanu · XII 2026
 
-78. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1846](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) · DE  
+77. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1846](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) · DE  
    S. 17: tabela maturzystów, egzamin 4 i 5 sierpnia 1846. — Odczyt ze skanu · XII 2026
 
-79. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) · DE  
+78. [Sprawozdanie gimnazjum w Chojnicach (Konitz), 1866](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) · DE  
    S. 33: spis dawnych maturzystów z zawodami. — Odczyt ze skanu · XII 2026
 
-80. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37) · DE  
+79. [Program gimnazjum w Szczecinku (Neustettin), 1907](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37) · DE  
    S. 36: spis maturzystów gimnazjum w Szczecinku (Th. Beyer, Verzeichnis der Abiturienten). — Odczyt ze skanu · XII 2026
 
-81. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100) · DE  
+80. [J. Abromeit, sprawozdanie z badania wód powiatu człuchowskiego przez profesora Caspary’ego, Schriften der Physikalisch-ökonomischen Gesellschaft zu Königsberg, 1888](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100) · DE  
    S. 88: 5 VIII 1887: staw młyński w Christfelde i staw „Ziegenhals”. — Odczyt ze skanu · XII 2026
 
-82. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
+81. [Jahrbücher Johannes Lindenblatts oder Chronik Johannes von der Pusilie, wyd. J. Voigt i F. W. Schubert, Królewiec 1823, lista zamawiających](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) · DE  
    S. XXVIII: „Die Dorfschule zu Christfelde”. — Odczyt ze skanu · XII 2026
 
-83. [Thorner Zeitung nr 4, 5 I 1871](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1) · DE  
+82. [Thorner Zeitung nr 4, 5 I 1871](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1) · DE  
    Notatka o chłopie Lissacku z Chrząstowa, który posłał królowej trzy gęsi. — Odczyt ze skanu · XII 2026
 
-84. [Druki pruskiej Izby Poselskiej, 1899, dokument nr 114, s. 2282](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) · DE  
+83. [Druki pruskiej Izby Poselskiej, 1899, dokument nr 114, s. 2282](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22) · DE  
    Protest po wyborach z 3 listopada 1898 roku. Chrząstowo miało głosować w Biskupnicy. — Odczyt ze skanu · XII 2026
 
-85. [Druki pruskiej Izby Poselskiej, 1899, dokument nr 114, s. 2276–2277](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) · DE  
+84. [Druki pruskiej Izby Poselskiej, 1899, dokument nr 114, s. 2276–2277](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=16) · DE  
    Komisja sejmu o połączeniu Chrząstowa z Biskupnicą i o liczbie mieszkańców. — Odczyt ze skanu · XII 2026
 
-86. [Stenogramy i druki pruskiej Izby Poselskiej, 1894, skarga 11](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
+85. [Stenogramy i druki pruskiej Izby Poselskiej, 1894, skarga 11](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
    Wcześniejsza skarga na okręg Biskupnicy i odpowiedź komisji. — Odczyt ze skanu · XII 2026
 
-87. [Der Gesellige nr 233, 5 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) · DE  
+86. [Der Gesellige nr 233, 5 X 1890](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) · DE  
    Ogłoszenie doktora Goerresa z Bydgoszczy: dwa młyny w Chrząstowie do wydzierżawienia. — Odczyt ze skanu · XII 2026
 
-88. [Der Gesellige nr 166, 18 VII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6) · DE  
+87. [Der Gesellige nr 166, 18 VII 1895](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6) · DE  
    Ogłoszenie Blandine von Schkopp z Chrząstowa: młyn wodny i wiatrak szukają dzierżawcy. — Odczyt ze skanu · XII 2026
 
-89. [Die Presse nr 124, 1912, drugi arkusz](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5) · DE  
+88. [Die Presse nr 124, 1912, drugi arkusz](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5) · DE  
    Wiadomość z Piły z 24 maja: Julius Stern kupił majątek w Chrząstowie od braci Neumann. — Odczyt ze skanu · XII 2026
 
-90. [Stenogramy pruskiej Izby Poselskiej, 1899, t. 1, spis posłów, s. XXX](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34) · DE  
+89. [Stenogramy pruskiej Izby Poselskiej, 1899, t. 1, spis posłów, s. XXX](https://www.digitale-sammlungen.de/de/view/bsb11853465?page=34) · DE  
    Landrat Kersten: wybór unieważniony 21 marca 1899 roku, wybrany ponownie 5 czerwca. — Odczyt ze skanu · XII 2026
 
-91. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2275](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) · DE  
+90. [Pruska Izba Poselska, druk nr 114 z 1899 roku, s. 2274–2275](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=14) · DE  
    Sprawozdanie komisji sejmu: jak liczono głosy i dlaczego wybór landrata był nieważny. — Odczyt ze skanu · XII 2026
 
-92. [Der Gesellige (Grudziądz), nr 227, 26 IX 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_227_257790/page/n2) · DE  
+91. [Der Gesellige (Grudziądz), nr 227, 26 IX 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_227_257790/page/n2) · DE  
    Wichura z 23 września przewróciła wiatrak w Chrząstowie. — Odczyt ze skanu · XII 2026
 
-93. [„Der Gesellige”, Grudziądz, nr 62, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2) · DE  
+92. [„Der Gesellige”, Grudziądz, nr 62, 1891](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2) · DE  
    Wiadomość z Debrzna z marca: dwa konie w dole po torfie — Odczyt ze skanu · XII 2026
 
-94. [„Der Gesellige”, Grudziądz, nr 263, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4) · DE  
+93. [„Der Gesellige”, Grudziądz, nr 263, 1894](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4) · DE  
    Wiadomość z powiatu człuchowskiego z 7 listopada: jubileusz nauczyciela Behrendta — Odczyt ze skanu · XII 2026
 
-95. [„Die Presse”, Toruń, nr 206, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1) · DE  
+94. [„Die Presse”, Toruń, nr 206, 1910](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1) · DE  
    Wiadomość z 2 września: nowy proboszcz w Chrząstowie — Odczyt ze skanu · XII 2026
 
-96. [„Die Presse”, Toruń, nr 219, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) · DE  
+95. [„Die Presse”, Toruń, nr 219, 1912](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1) · DE  
    Relacja z manewrów: bitwa pod Chrząstowem 14 września — Odczyt ze skanu · XII 2026
 
-97. [„Die Presse”, Toruń, nr 235, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_235_166391/page/n1) · DE  
+96. [„Die Presse”, Toruń, nr 235, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_235_166391/page/n1) · DE  
    Wiadomość z Torunia: nauczyciel Hoppe odchodzi na emeryturę — Odczyt ze skanu · XII 2026
 
-98. [„Die Presse”, Toruń, nr 154, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7) · DE  
+97. [„Die Presse”, Toruń, nr 154, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7) · DE  
    Pieniądze na sikawki dla gmin, lipiec 1913 — Odczyt ze skanu · XII 2026
 
-99. [„Die Presse”, Toruń, nr 131, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7) · DE  
+98. [„Die Presse”, Toruń, nr 131, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7) · DE  
    Pieniądze na sikawki dla gmin, czerwiec 1913 — Odczyt ze skanu · XII 2026
 
-100. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
+99. [Deutsche Verlustlisten des Ersten Weltkriegs, zbiór danych Verein für Computergenealogie, 2025, CC0](https://doi.org/10.5281/zenodo.18330751) · DE  
    Indeks niemieckich list strat: 134 wpisy z miejscem Christfelde, Kreis Schlochau, 109 różnych nazwisk z imieniem, 26 ze słowem „tot”. Także z przekręconą nazwą, na przykład Kristfelde. Wpisów bez nazwy powiatu nie liczono. Indeks, nie skan. — Sprawdzono ze źródłem · XII 2026
 
-101. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
+100. [„Der Gesellige”, Grudziądz, nr 229, 1898](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1) · DE  
    Wiadomość z 30 września 1898: telefon na wsiach, okręg człuchowski — Odczyt ze skanu · XII 2026
 
-102. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
+101. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1900](https://www.digitale-sammlungen.de/de/view/bsb12069249?page=559) · DE  
    S. 476 (nagłówek tabeli, ogłoszenie z 14 XI 1900) i s. 483, powiat Schlochau, nr 16: Christfelde, oba wyznania („par.”), trzy posady nauczycieli. Wykaz składek gmin szkolnych do kasy wdów i sierot po nauczycielach — Odczyt ze skanu · XII 2026
 
-103. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) · DE  
+102. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) · DE  
    Obwieszczenie z 17 maja: w Christfelde w powiecie człuchowskim wybuchła wśród koni zaraza stadnicza — Odczyt ze skanu · XII 2026
 
-104. [„Der Gesellige”, Grudziądz, nr 238, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1) · DE  
+103. [„Der Gesellige”, Grudziądz, nr 238, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1) · DE  
    Wiadomość z powiatu człuchowskiego z 7 października: złote wesele Liesacków z Christfelde i opowieść o trzech gęsiach — Odczyt ze skanu · XII 2026
 
-105. [„Der Gesellige”, Grudziądz, nr 117, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1) · DE  
+104. [„Der Gesellige”, Grudziądz, nr 117, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1) · DE  
    Wiadomość z Człuchowa z 17 maja: narada nauczycieli w Christfelde, wykład nauczyciela głuchych Schönaua — Odczyt ze skanu · XII 2026
 
-106. [„Der Gesellige”, Grudziądz, nr 179, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2) · DE  
+105. [„Der Gesellige”, Grudziądz, nr 179, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2) · DE  
    Wiadomość z Człuchowa z 30 lipca: gradobicie w Christfelde i Barkenfelde — Odczyt ze skanu · XII 2026
 
-107. [„Der Gesellige”, Grudziądz, nr 294, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_294_264835/page/n9) · DE  
+106. [„Der Gesellige”, Grudziądz, nr 294, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_294_264835/page/n9) · DE  
    Ogłoszenie: Moderski, „Christfelde bei Schlochau”, chce oddać dzierżawę wiatraka — Odczyt ze skanu · XII 2026
 
-108. [Königsberger Hartungsche Zeitung (Królewiec), 26 VII 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) · DE  
+107. [Königsberger Hartungsche Zeitung (Królewiec), 26 VII 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) · DE  
    s. 2: wiadomość z Człuchowa z 22 lipca o zaginionym chłopcu. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-109. [Staatsbürger-Zeitung (Berlin), 4 IV 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11) · DE  
+108. [Staatsbürger-Zeitung (Berlin), 4 IV 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11) · DE  
    s. 11: pożar w Chrząstowie. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-110. [Deutsche Tageszeitung (Berlin), 7 II 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6A5QQMSPZKS7RBDQISUN4ZVYBSYTUYWE?issuepage=8) · DE  
+109. [Deutsche Tageszeitung (Berlin), 7 II 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6A5QQMSPZKS7RBDQISUN4ZVYBSYTUYWE?issuepage=8) · DE  
    s. 8: pani Stern sprzedaje majątek w Chrząstowie. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-111. [Berliner Abendpost, 18 XII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OW4QIWCW2W3MHWP46BY2GXYMLNAHLU6M?issuepage=4) · DE  
+110. [Berliner Abendpost, 18 XII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OW4QIWCW2W3MHWP46BY2GXYMLNAHLU6M?issuepage=4) · DE  
    s. 4: właściciel majątku Jaek szuka gospodyni. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-112. [Münsterischer Anzeiger, 15 X 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JZT5LQWLDV3LI2TQDGKUNWXB7JZWAZMR?issuepage=2) · DE  
+111. [Münsterischer Anzeiger, 15 X 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JZT5LQWLDV3LI2TQDGKUNWXB7JZWAZMR?issuepage=2) · DE  
    s. 2: Franz Weiland z Chrząstowa szuka pracy. Skan obejrzany — Odczyt ze skanu · XII 2026
 
-113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 II 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18) · DE  
+112. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 II 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18) · DE  
    s. 18: wpis spółdzielczej gorzelni Biskupnica-Chrząstowo — Tekst rozpoznany maszynowo · XII 2026
 
-114. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 V 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4AJGXLH6ICY225QXBEXFNHF7L7EIVCIC?issuepage=28) · DE  
+113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 V 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4AJGXLH6ICY225QXBEXFNHF7L7EIVCIC?issuepage=28) · DE  
    s. 28: nowy statut spółdzielni elektrycznej w Chrząstowie — Tekst rozpoznany maszynowo · XII 2026
 
-115. [Hamburger Fremdenblatt, 19 VIII 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) · DE  
+114. [Hamburger Fremdenblatt, 19 VIII 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) · DE  
    s. 2: relacja studenta z Chrząstowa. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+115. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 27 XI 1954, nr 17, poz. 72](https://archive.org/details/jbc.bj.uj.edu.pl.0018_NDIGCZAS038477_106109773) · PL  
+   Uchwała z 5 X 1954, § 3 pkt 15: gromada Chrząstowo z dotychczasowych gromad Chrząstowo, Jaromierz i Biskupnica. — Tekst rozpoznany maszynowo · XII 2026
+
+116. [Dziennik Urzędowy Wojewódzkiej Rady Narodowej w Koszalinie, 1961, nr 14](https://polona.pl/preview/ced39162-205e-4c1d-844a-d93779de8abc) · PL  
+   § 2: gromada Stołczno zniesiona, jej obszar włączony do gromady Chrząstowo. — Tekst rozpoznany maszynowo · XII 2026
+
+117. [S. Żurawski, Podziały administracyjne Ziemi Człuchowskiej w latach 1945–1976, Słupskie Studia Historyczne 2, 1993](https://bazhum.muzhp.pl/media/texts/supskie-studia-historyczne/1993-tom-2/slupskie_studia_historyczne-r1993-t2-s155-162.pdf) · PL  
+   S. 159–162: gromada Chrząstowo od 1954 roku, od 1 I 1962 z siedzibą w Człuchowie, w 1971 roku powiększona o Barkowo i Mosiny; gmina Chrząstowo 1973–1976. — Tekst rozpoznany maszynowo · XII 2026
+
+118. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XI 2003](https://bibliotekacyfrowa.eu/dlibra/publication/edition/74593) · PL  
+   S. 3: mieszkaniec Chrząstowa wszedł w poniedziałek na rusztowanie przy kościele i malował dach. — Tekst rozpoznany maszynowo · XII 2026
+
+119. [Głos Koszaliński, 28 IX 1966, nr 232](https://bibliotekacyfrowa.eu/dlibra/publication/edition/66312) · PL  
+   S. 3: klub „Ruch” w Chrząstowie, kółko dzieci, które lubią rysować. — Tekst rozpoznany maszynowo · XII 2026
+
+120. [Głos Koszaliński, 25 III 1970, nr 84](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70275) · PL  
+   S. 1–2: pierwszy dzień przeglądu teatrów amatorskich w Kołobrzegu, wśród zespołów teatr poezji klubu „Ruch” z Chrząstowa. — Tekst rozpoznany maszynowo · XII 2026
+
+121. [Głos Koszaliński, 26 III 1970, nr 85](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70276) · PL  
+   S. 1–2: wyniki przeglądu w Kołobrzegu. Chrząstowa wśród nagrodzonych nie znaleźliśmy. — Tekst rozpoznany maszynowo · XII 2026
+
+122. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 30 III 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82046) · PL  
+   S. 7: lista sołtysów gminy Człuchów na lata 2007–2011. — Tekst rozpoznany maszynowo · XII 2026
+
+123. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 28 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82276) · PL  
+   S. 2, przegląd roku: po 54 latach Chrząstowo ma nowego sołtysa. — Tekst rozpoznany maszynowo · XII 2026
+
+124. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 25 V 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82054) · PL  
+   S. 3: rusza remont ośmiu kilometrów drogi nr 22 z Człuchowa do Chrząstowa, prawie 15 milionów złotych. — Tekst rozpoznany maszynowo · XII 2026
+
+125. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 7 XII 2007](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82273) · PL  
+   S. 18, strona gminy Człuchów: odcinek do Chrząstowa gotowy, świetlica w Chrząstowie po remoncie. — Tekst rozpoznany maszynowo · XII 2026
+
+126. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 1 VIII 2008](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82539) · PL  
+   S. 5: mieszkańcy świętują naprawę drogi z Chrząstowa do Chrząstówka. — Tekst rozpoznany maszynowo · XII 2026
+
+127. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 3 VII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82416) · PL  
+   S. 2: żurawie zniszczyły kukurydzę w Chrząstowie. — Tekst rozpoznany maszynowo · XII 2026
+
+128. [Dziennik Bałtycki, dodatek „Dziennik Człuchowski”, 4 XII 2009](https://bibliotekacyfrowa.eu/dlibra/publication/edition/82467) · PL  
+   S. 4: cała strona o parafii w Chrząstowie, rozmowa z proboszczem. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
