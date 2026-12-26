@@ -130,14 +130,6 @@ W 1823 roku wydrukowano w Królewcu starą kronikę o Krzyżakach i ich woj
 
 Wiejskich szkół jest na tej liście pięćdziesiąt dziewięć. [82](https://www.digitale-sammlungen.de/de/view/bsb10013540?page=34) [Czterdzieści trzy](https://adamzorib.github.io/czarne/szkoly.html#kronika1823) to najpewniej wsie z naszego portalu. Kto zdecydował o zakupie i kto zapłacił, nie wiemy.
 
-### Rogatka
-
-Przez wieś poprowadzono szosę, którą jeździło się z Berlina w stronę Królewca. Za przejazd się płaciło. Od 16 lutego 1829 roku pobierano w Chrząstowie opłatę za dwie mile naraz, „bez względu na kierunek”. [16](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=165) Ostatni znany z nazwiska poborca, Fink, w 1875 roku dostał na emeryturze odznaczenie. [22](https://www.digitale-sammlungen.de/de/view/bsb11305604?page=212)
-
-![Zapłata za dwie mile](assets/myto1829.webp)
-
-Obwieszczenie o opłacie drogowej w Christfelde. [16](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=165)
-
 ### Szlachcic i stolarz
 
 W Nowy Rok 1827 roku ożenił się tu ekonom, czyli zarządca gospodarstwa, Wilhelm von Oettinger. Panna młoda, Dorothea Frank, tego samego dnia kończyła 21 lat. W sierpniu urodził im się syn Karl. Miał szlacheckie nazwisko, a został stolarzem w Krajence. Zmarł młodo, przed trzydziestymi czwartymi urodzinami. [17](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=453)
@@ -145,6 +137,14 @@ W Nowy Rok 1827 roku ożenił się tu ekonom, czyli zarządca gospodarstwa, Wi
 ![Ekonom i jego syn stolarz](assets/oettinger1827.webp)
 
 Rodzina von Oettinger w spisie pruskiej szlachty. [17](https://www.digitale-sammlungen.de/de/view/bsb11606746?page=453)
+
+### Rogatka
+
+Przez wieś poprowadzono szosę, którą jeździło się z Berlina w stronę Królewca. Za przejazd się płaciło. Od 16 lutego 1829 roku pobierano w Chrząstowie opłatę za dwie mile naraz, „bez względu na kierunek”. [16](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=165) Ostatni znany z nazwiska poborca, Fink, w 1875 roku dostał na emeryturze odznaczenie. [22](https://www.digitale-sammlungen.de/de/view/bsb11305604?page=212)
+
+![Zapłata za dwie mile](assets/myto1829.webp)
+
+Obwieszczenie o opłacie drogowej w Christfelde. [16](https://www.digitale-sammlungen.de/de/view/bsb10014901?page=165)
 
 ### Chore konie
 
