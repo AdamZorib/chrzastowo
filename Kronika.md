@@ -622,7 +622,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 |---|---|---|
 | 1773 | 173 | Pruski kataster. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) |
 | 1818 | 232 | 46 domów. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) |
-| przed 1867 | 657 | Druk z 1868 roku. Osobno młyn, 34 osoby. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
+| 1864 | 657 | Druk z 1868 roku. Osobno młyn, 34 osoby. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) |
 | 1867 | 678 | Spis powszechny. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1871 | 652 | 82 domy. 389 katolików, 257 ewangelików, 6 Żydów. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498) |
 | 1885 | 638 | 88 domów. 402 katolików, 225 ewangelików, 11 Żydów. [26](https://www.digitale-sammlungen.de/de/view/bsb11480934?page=172) |
