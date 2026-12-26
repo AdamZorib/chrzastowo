@@ -1114,7 +1114,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    s. 18: wpis spółdzielczej gorzelni Biskupnica-Chrząstowo — Tekst rozpoznany maszynowo · XII 2026
 
 113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 V 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4AJGXLH6ICY225QXBEXFNHF7L7EIVCIC?issuepage=28) · DE  
-   s. 28: nowy statut spółdzielni elektrycznej w Chrząstowie — Tekst rozpoznany maszynowo · XII 2026
+   s. 28: nowy statut spółdzielni elektrycznej w Chrząstowie — Odczyt ze skanu · XII 2026
 
 114. [Hamburger Fremdenblatt, 19 VIII 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) · DE  
    s. 2: relacja studenta z Chrząstowa. Skan obejrzany — Odczyt ze skanu · XII 2026
