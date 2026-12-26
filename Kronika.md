@@ -208,6 +208,26 @@ W 1884 roku gospodarze założyli własną spółkę kredytową. Zarządzali n
 
 Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczniów. W katolickiej August Behrendt uczył sam 96. [68](https://archive.org/details/dlibra.bibliotekaelblaska.pl.34856_300.96650435/page/n130/mode/1up) 6 listopada 1894 roku w Chrząstowie spotkali się na naradzie nauczyciele z okręgu. Behrendt świętował wtedy dwadzieścia pięć lat pracy. Dostał od kolegów zegar ścienny. [94](https://archive.org/details/kpbc.umk.pl.KM_02475_1894_263_247860/page/n4)
 
+### Kozia Szyja
+
+Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 sierpnia był nad stawem młyńskim w Chrząstowie. Zapisał grzybienie północne, krewne białych lilii wodnych. Na północ od stawu leżał drugi, całkiem mały. Miał własne imię: „Ziegenhals”, Kozia Szyja. [81](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
+
+### Sine guzy
+
+W 1891 roku towarzystwo rybackie opisało staw przy młynie w Chrząstowie. Miał siedem hektarów i cztery metry głębokości, a na środku kępę trzciny. Żyły w nim szczupaki, liny, karasie i miętusy. Przed laty liny zachorowały. Na grzbiecie i po bokach wyskakiwały im czarne albo sine guzy. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+![Staw przy młynie](assets/staw1890.webp)
+
+Opis stawu w Chrząstowie, z chorobą linów. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+Woda spadała na koło młyna z trzech metrów. Struga powyżej stawu była kanałem wykopanym w XVIII wieku. Latem często wysychała. Poniżej płynęła powoli przez szerokie łąki. Rosły w niej grzybienie, a nad brzegiem było dużo wydr. Raków, których kiedyś było wiele, już nie wymieniono. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
+
+### Nikomu ani słowa
+
+W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod [Debrznem](https://adamzorib.github.io/debrzno/). Najpewniej chodziło o Chrząstowo. Wracał późnym wieczorem do domu piękną parą koni, ze srebrnymi dzwonkami. Nie był już trzeźwy. Na rozstajach, kilometr od domu, skręcił w złą drogę. Prowadziła obok dołu po torfie. Konie spłoszyły się przy drzewie i wskoczyły w wodę i śnieg. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
+
+Gospodarz próbował je wyciągnąć, ale nie dał rady. Poszedł więc do domu i nikomu nic nie powiedział. Rano oba konie były martwe. Niedawno dawano mu za nie 1500 marek. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
+
 ### Marki czy talary?
 
 Emil Müller kupił gospodarstwo i był winien 1800 marek. Prawnik wierzyciela się pomylił. Zamiast dwa razy po 300 talarów zażądał w sądzie dwa razy po 300 marek, czyli trzy razy mniej. Müller postanowił skorzystać. Twierdził, że resztę już oddał. Przysięgli to jego żona Hedwig, teściowa i kuzyn. Próbował namówić także parobka. [30](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_279_259344/page/n1/mode/1up)
@@ -231,26 +251,6 @@ Według spisu z 1895 roku Chrząstowo miało jednak 683 mieszkańców. [27](ht
 ![„Zu Hause wählen”](assets/wybory1898.webp)
 
 Fragment protestu wyborczego. W drugim wierszu Christfelde i liczba 783. [84](https://www.digitale-sammlungen.de/de/view/bsb12023023?page=22)
-
-### Kozia Szyja
-
-Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 sierpnia był nad stawem młyńskim w Chrząstowie. Zapisał grzybienie północne, krewne białych lilii wodnych. Na północ od stawu leżał drugi, całkiem mały. Miał własne imię: „Ziegenhals”, Kozia Szyja. [81](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
-
-### Sine guzy
-
-W 1891 roku towarzystwo rybackie opisało staw przy młynie w Chrząstowie. Miał siedem hektarów i cztery metry głębokości, a na środku kępę trzciny. Żyły w nim szczupaki, liny, karasie i miętusy. Przed laty liny zachorowały. Na grzbiecie i po bokach wyskakiwały im czarne albo sine guzy. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
-
-![Staw przy młynie](assets/staw1890.webp)
-
-Opis stawu w Chrząstowie, z chorobą linów. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
-
-Woda spadała na koło młyna z trzech metrów. Struga powyżej stawu była kanałem wykopanym w XVIII wieku. Latem często wysychała. Poniżej płynęła powoli przez szerokie łąki. Rosły w niej grzybienie, a nad brzegiem było dużo wydr. Raków, których kiedyś było wiele, już nie wymieniono. [74](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
-
-### Nikomu ani słowa
-
-W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod [Debrznem](https://adamzorib.github.io/debrzno/). Najpewniej chodziło o Chrząstowo. Wracał późnym wieczorem do domu piękną parą koni, ze srebrnymi dzwonkami. Nie był już trzeźwy. Na rozstajach, kilometr od domu, skręcił w złą drogę. Prowadziła obok dołu po torfie. Konie spłoszyły się przy drzewie i wskoczyły w wodę i śnieg. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
-
-Gospodarz próbował je wyciągnąć, ale nie dał rady. Poszedł więc do domu i nikomu nic nie powiedział. Rano oba konie były martwe. Niedawno dawano mu za nie 1500 marek. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
 ### Młyn musi zniknąć
 
