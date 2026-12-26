@@ -296,7 +296,7 @@ W czasie pierwszej wojny drukowano w Niemczech listy strat, z nazwiskami rann
 
 Na listach z 1914 roku: Joseph Hoppe, Otto Krüger, Karl Ost, Bernhard Theil II. Z 1915 roku: Albert Mausolf, Johann Schewe, Franz Flatau, Johann Zander, Adolf Haut, Max Günther, Franz Riemer, Johann Kasischke. Z 1916 roku: Albert Födtke, Paul Dahlke, August Kanthak, Leo Rennwanz. Z 1917 roku: Paul Bonin, Julius Warnke, Heinrich Taab, Wilhelm Holz. Z 1918 roku: Alois Behrendt, August Krüger, Hermann Fedtke, Julius Buchholz, Johann Völz. Z 1919 roku: Bernhard Link. Przy nazwiskach Johann Zander i Julius Buchholz późniejsze listy podają jeszcze coś innego. To pomyłki albo różni ludzie. [100](https://doi.org/10.5281/zenodo.18330751) Rok to data listy, a nie śmierci. Pisownia pochodzi z indeksu. Wpisów bez nazwy powiatu nie liczono, więc zabitych mogło być więcej.
 
-Joseph Hoppe jest już na liście numer 1, z samego początku wojny. [100](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
+Joseph Hoppe jest już na liście numer 1, z samego początku wojny. Stoi przy nim „tot”, ale lista z kwietnia 1916 roku podaje go jako jeńca, z tym samym 33. pułkiem fizylierów. W maju 1918 roku podano, że wrócił. Najpewniej przeżył. [100](https://doi.org/10.5281/zenodo.18330751) Miejsce na liście mogło być miejscem urodzenia, więc część tych ludzi mogła już mieszkać gdzie indziej.
 
 ## 1918–1945 · Uchodźca pod jabłonią
 
