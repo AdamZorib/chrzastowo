@@ -182,6 +182,18 @@ Odpowiedź przyszła z kwatery głównej w Wersalu, pod Paryżem. Napisano w 
 
 Notatka o gęsiach chłopa Lissacka z Chrząstowa. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
 
+Dwadzieścia pięć lat później gazeta z Grudziądza opowiedziała to inaczej. 6 października 1896 roku małżeństwo Liesack z Chrząstowa obchodziło złote wesele. On miał 82 lata, ona 78. Gospodarstwo oddali już synowi. Według tej opowieści gęsi nie wysłano, tylko zawiozła je do Berlina pani Liesack. Nie jechała chyba sama, bo gazeta pisze o podróżnych w liczbie mnogiej. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+
+Usłyszała, że królowi i książętom często brakuje na wojnie najpotrzebniejszych rzeczy. Wybrała trzy najlepsze gęsi ze stada i je utuczyła. Do Piły jechało się wozem, a dalej pociągiem. Gęsi siedziały w przewiewnej skrzyni. W Pile podróżni zdradzili, po co jadą. Urzędnik kolejowy zaraz wysłał telegram na dwór. W Berlinie na dworcu czekał już służący i zaprowadził ją do królewskiej kuchni. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+
+Królowa kazała przyjąć gęsi i zapytać, czy pani Liesack chce prosić o spotkanie. Ona była zbyt nieśmiała i odmówiła. W 1896 roku nadal tego żałowała. Z dworu przyszły potem listy z podziękowaniem. Rodzina je zachowała. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+
+![„Drei schöne Gänse”](assets/u_gesi1896.webp)
+
+Po polsku: trzy piękne gęsi. Historia pani Liesack po dwudziestu pięciu latach. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+
+W obu wersjach są trzy tłuste gęsi, prośba do królowej i podziękowanie. W 1871 roku gazeta napisała jednak, że gęsi przysłał chłop Lissack. O podróży jego żony nie wspomniała. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1) Która wersja jest dokładniejsza, nie wiemy. Nazwisko zapisano raz Lissack, raz Liesack. [83](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1) [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
+
 ### Fortepian na licytacji
 
 28 stycznia 1871 roku o jedenastej sąd licytował w Chrząstowie cudze meble: kanapę, fortepian, mahoniowy stół i stolik do szycia. [21](https://www.digitale-sammlungen.de/de/view/bsb11039419?page=104) Czyje, ogłoszenie nie mówi. Ktoś jednak miał tu fortepian.
@@ -236,6 +248,18 @@ W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod [Debrznem](https:/
 
 Gospodarz próbował je wyciągnąć, ale nie dał rady. Poszedł więc do domu i nikomu nic nie powiedział. Rano oba konie były martwe. Niedawno dawano mu za nie 1500 marek. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
+### Narada o głuchych dzieciach
+
+W maju 1896 roku nauczyciele z Człuchowa urządzili naradę w Chrząstowie. Przyszło wielu gości. Mówił Schönau, który uczył głuche dzieci. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
+
+Powiedział, że głusi są tak samo zdolni jak słyszący. Jeśli dorosłym trudno jest porozumieć się z innymi, to dlatego, że za krótko się uczyli. Nauka miała trwać sześć lat. W Człuchowie większość odchodziła już po trzech albo czterech. Brakowało miejsca, a niektórzy byli już za starzy. Schönau chciał ośmiu lat nauki i obowiązku szkolnego, takiego jak dla dzieci słyszących. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
+
+O chłopcu, za którego płacono w tej szkole kilka lat wcześniej, pisze [kronika Mosin](https://adamzorib.github.io/mosiny/#paul1888).
+
+### Burza po południu
+
+30 lipca 1896 roku po południu nad Chrząstowem i [Barkowem](https://adamzorib.github.io/barkowo/) przeszła gwałtowna burza z gradem. Szkody w obu wsiach były duże. Bryły lodu miały wielkość kurzych jaj. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2)
+
 ### Telefon w Chrząstowie
 
 We wrześniu 1898 roku Chrząstowo było na liście ponad trzydziestu miejscowości, które mogły już ze sobą rozmawiać przez telefon. Były na niej Człuchów i Debrzno, ale też sąsiednie wsie, [Biskupnica](https://adamzorib.github.io/biskupnica/) i [Barkowo](https://adamzorib.github.io/barkowo/). Trzeba było przyjść do miejscowego telegrafu. Trzy minuty kosztowały 25 fenigów. Drugie tyle płaciło się za przywołanie rozmówcy. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
@@ -266,7 +290,7 @@ Fragment protestu wyborczego. W drugim wierszu Christfelde i liczba 783. [84](
 
 ### Młyn musi zniknąć
 
-Koło młyna wodnego działał wiatrak. Oba należały w 1890 roku do doktora Goerresa z Bydgoszczy, który przez gazetę szukał dzierżawcy. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) W 1895 roku dzierżawcy szukano znowu. Tym razem pytać trzeba było we wsi, u Blandine von Schkopp. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6) 23 września 1896 roku pod wieczór przez okolicę przeszła wichura. W Chrząstowie przewróciła wiatrak pana von Skoppa i częściowo go połamała. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_227_257790/page/n2) Najpewniej chodzi o rodzinę von Schkopp, a więc chyba o ten sam wiatrak.
+Koło młyna wodnego działał wiatrak. Oba należały w 1890 roku do doktora Goerresa z Bydgoszczy, który przez gazetę szukał dzierżawcy. [87](https://archive.org/details/kpbc.umk.pl.KM_02475_1890_233_232274/page/n5) W 1895 roku dzierżawcy szukano znowu. Tym razem pytać trzeba było we wsi, u Blandine von Schkopp. [88](https://archive.org/details/kpbc.umk.pl.KM_02475_1895_166_257443/page/n6) 23 września 1896 roku pod wieczór przez okolicę przeszła wichura. W Chrząstowie przewróciła wiatrak pana von Skoppa i częściowo go połamała. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_227_257790/page/n2) Najpewniej chodzi o rodzinę von Schkopp, a więc chyba o ten sam wiatrak. W grudniu 1897 roku wiatrak w Chrząstowie dzierżawił Moderski. Z pilnych powodów rodzinnych szukał przez gazetę kogoś, kto przejmie dzierżawę. [107](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_294_264835/page/n9) Czy to ten sam wiatrak, już naprawiony, nie wiemy.
 
 Struga płynęła od młyna przez łąki aż pod Mosiny. Łąki były mokre. W grudniu 1899 roku dzierżawcy z czterech wsi, także z Chrząstowa, naradzali się w [Dębnicy](https://adamzorib.github.io/debnica/), jak je osuszyć. Ustalili warunek: młyn w Chrząstowie „musi zniknąć zupełnie”. Młynarz miał dostać siedem tysięcy marek. Połowę kosztów osuszania dawało państwo. [66](https://archive.org/details/kpbc.umk.pl.KM_02475_1899_293_259537/page/n4/mode/1up)
 
@@ -433,6 +457,12 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **III 1891** — Dwa konie giną w dole po torfie. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
 **1893** — Druk podania o dzwonach. [29](https://www.digitale-sammlungen.de/de/view/bsb11903522?page=34)
+
+**V 1896** — Narada nauczycieli o głuchych dzieciach. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
+
+**30 VII 1896** — Grad jak kurze jaja. [106](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2)
+
+**6 X 1896** — Złote wesele Liesacków, tych od trzech gęsi. [104](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1)
 
 **30 IX 1898** — Gazeta: z Chrząstowa można już zadzwonić do Człuchowa. [101](https://archive.org/details/kpbc.umk.pl.KM_02475_1898_229_259290/page/n1)
 
@@ -971,6 +1001,18 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 103. [Amtsblatt der Regierung zu Marienwerder (Kwidzyn), 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426) · DE  
    Obwieszczenie z 17 maja: w Christfelde w powiecie człuchowskim wybuchła wśród koni zaraza stadnicza — Odczyt ze skanu · XII 2026
+
+104. [„Der Gesellige”, Grudziądz, nr 238, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_238_257801/page/n1) · DE  
+   Wiadomość z powiatu człuchowskiego z 7 października: złote wesele Liesacków z Christfelde i opowieść o trzech gęsiach — Odczyt ze skanu · XII 2026
+
+105. [„Der Gesellige”, Grudziądz, nr 117, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1) · DE  
+   Wiadomość z Człuchowa z 17 maja: narada nauczycieli w Christfelde, wykład nauczyciela głuchych Schönaua — Odczyt ze skanu · XII 2026
+
+106. [„Der Gesellige”, Grudziądz, nr 179, 1896](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2) · DE  
+   Wiadomość z Człuchowa z 30 lipca: gradobicie w Christfelde i Barkenfelde — Odczyt ze skanu · XII 2026
+
+107. [„Der Gesellige”, Grudziądz, nr 294, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_294_264835/page/n9) · DE  
+   Ogłoszenie: Moderski, „Christfelde bei Schlochau”, chce oddać dzierżawę wiatraka — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
