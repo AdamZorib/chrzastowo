@@ -248,6 +248,10 @@ W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod [Debrznem](https:/
 
 Gospodarz próbował je wyciągnąć, ale nie dał rady. Poszedł więc do domu i nikomu nic nie powiedział. Rano oba konie były martwe. Niedawno dawano mu za nie 1500 marek. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
+### Pod cudzym nazwiskiem
+
+Latem 1892 roku z [Kołdowa](https://adamzorib.github.io/koldowo/) zniknął chłopiec, syn gospodarza Kannenberga. Szukano go kilka tygodni. W lipcu odnaleziono go na wybudowaniu, czyli w zagrodzie za wsią, w Chrząstowie. Najął się tam u gospodarza do pracy i podał fałszywe nazwisko. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) Dlaczego uciekł z domu, gazeta nie napisała.
+
 ### Narada o głuchych dzieciach
 
 W maju 1896 roku nauczyciele z Człuchowa urządzili naradę w Chrząstowie. Przyszło wielu gości. Mówił Schönau, który uczył głuche dzieci. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
@@ -304,6 +308,10 @@ Od 1868 roku, a według innych źródeł od 1873, ksiądz mieszkał na miejscu
 
 We wrześniu 1910 roku gazeta podała nazwisko nowego proboszcza. Był nim Adalbert Schulte, doktor teologii i profesor seminarium duchownego w Pelplinie. Gazeta nazwała tę posadę „nowo założoną”. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1) Parafię ogłoszono już pięć lat wcześniej, więc może dopiero teraz dostała stałego proboszcza.
 
+### Ogień przeskoczył szosę
+
+Na początku kwietnia 1908 roku berlińska gazeta opisała pożar w Chrząstowie. Zapalił się dom gospodarza Warnkego. Płomienie przeskoczyły przez szosę. Po chwili palił się dom i trzy budynki gospodarza Templina, a potem stodoły dwóch sąsiadów. Nie udało się uratować ani zwierząt, ani sprzętów. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11) Dlaczego wybuchł pożar, gazeta nie podała.
+
 ### Dom z podcieniem
 
 W 1912 roku badacz Robert Mielke narysował drewniany dom „w Christfelde”. Dawniej miał od frontu otwarty podcień. Potem zabudowano go na pokoje i zostało tylko wejście w narożniku. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up) Autor nie podał powiatu. Były dwie wsie o tej nazwie. Z opisu drogi wynika, że najpewniej chodzi o naszą.
@@ -312,7 +320,7 @@ W 1912 roku badacz Robert Mielke narysował drewniany dom „w Christfelde”
 
 „Vorhallenhaus in Christfelde”, rysunek z artykułu Roberta Mielkego. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
 
-W maju 1912 roku bracia Neumann z Człuchowa sprzedali majątek w Chrząstowie. Miał ponad 700 mórg. Kupił go Julius Stern, a objął 1 czerwca. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5)
+W maju 1912 roku bracia Neumann z Człuchowa sprzedali majątek w Chrząstowie. Miał ponad 700 mórg. Kupił go Julius Stern, a objął 1 czerwca. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5) Rodzina Sternów nie została tu długo. W lutym 1914 roku gazeta podała, że pani Stern sprzedała majątek za 195 tysięcy marek. Kupił go Jaek, dotąd zarządca w powiecie świeckim. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6A5QQMSPZKS7RBDQISUN4ZVYBSYTUYWE?issuepage=8)
 
 ### Czerwoni i niebiescy
 
@@ -332,6 +340,12 @@ Joseph Hoppe jest już na liście numer 1, z samego początku wojny. Stoi przy 
 
 ## 1918–1945 · Uchodźca pod jabłonią
 
+### Dwa ogłoszenia
+
+W grudniu 1920 roku Jaek, właściciel majątku w Chrząstowie, szukał gospodyni. Miała być wykształcona, znać się na wiejskim domu i lubić dzieci. „Moja żona niedawno umarła”, napisał. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OW4QIWCW2W3MHWP46BY2GXYMLNAHLU6M?issuepage=4)
+
+Franz Weiland z Chrząstowa miał w październiku 1923 roku dwadzieścia lat i szukał pracy daleko stąd, przez gazetę z Münsteru w Westfalii. Pisał, że zna się na wszystkich robotach w swoim fachu. Jaki to był fach, nie udało nam się odczytać. Chciałby mieszkać u pracodawcy. [112](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JZT5LQWLDV3LI2TQDGKUNWXB7JZWAZMR?issuepage=2) Czy wyjechał, nie wiemy.
+
 ### Pszczelarze
 
 Od 1920 roku Chojnice należały do Polski, a Chrząstowo do Niemiec. W 1923 roku R. Gehrke sprzedawał stąd ule i miodarki chojnickiej firmy J. F. Gehrke. [34](https://archive.org/details/mab-13/page/n89/mode/1up) Dwa lata później emerytowany nauczyciel V. Gehrke z Chrząstowa opisał wędrówkę w Zielone Świątki. „Teraz powiat człuchowski stał się domem uchodźcy”, napisał o sobie. [46](https://archive.org/details/mab-15/page/n162/mode/1up) Czy to jedna rodzina, nie wiemy.
@@ -349,6 +363,18 @@ W 1927 roku działały tu dwie szkoły. Do katolickiej chodziło 73 dzieci, do
 ![Telefony przez Barkenfelde](assets/telefony1942.webp)
 
 Wspólna centrala czterech wsi. Z Christfelde są kasa, Hoppe, Jack, Knuth, Poeplau i Prigann. [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
+
+### Wspólna gorzelnia, wspólne maszyny
+
+W październiku 1934 roku gospodarze z [Biskupnicy](https://adamzorib.github.io/biskupnica/) i Chrząstowa ułożyli statut wspólnej gorzelni. Chcieli przerabiać na spirytus swoje ziemniaki i zboże. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18) Chrząstowo miało też spółdzielnię elektryczną. W 1937 roku zmieniła ona statut. Odtąd mogła też kupować maszyny rolnicze, z których korzystali wszyscy członkowie. [114](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4AJGXLH6ICY225QXBEXFNHF7L7EIVCIC?issuepage=28)
+
+### Ostatnie żniwa przed wojną
+
+W lipcu 1939 roku do powiatu człuchowskiego przyjechało na żniwa 480 studentek i studentów z północno-zachodnich Niemiec. Piętnastu trafiło do Chrząstowa, gdzie studentów jeszcze nigdy nie było. Większość z nich chciała zostać inżynierami na statkach. Jeden opisał to w gazecie z Hamburga. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Po co nazistowska organizacja studentów urządzała takie wyjazdy, pisze [kronika Dębnicy](https://adamzorib.github.io/debnica/#studenci1939).
+
+O dziesiątej wieczorem wysiedli na stacji w Jaromierzu. Pół godziny później gospodarze przyjechali po nich wozami. Pierwszą noc przespali w stodole na sianie. Autor trafił do gospodarza Pöplaua. To samo nazwisko jest w książce telefonicznej wsi z 1942 roku. [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up) Traktor nie chciał ruszyć, a student znał się na silnikach. Po południu maszyna już pracowała i zaczęli kosić żyto. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2)
+
+Mieszkał w pokoju z dwoma uciekinierami z Polski. Sześć tygodni wcześniej przeszli potajemnie przez granicę. Kim byli i dlaczego uciekli, nie napisał. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Takie historie gazety w nazistowskich Niemczech drukowały wtedy chętnie, bo miały nastawiać ludzi przeciw Polsce. Student zapewniał też, że przy granicy „wszystko jest bardzo spokojne”, a mieszkańcy czują się bezpieczni „pod osłoną niemieckiej broni”. Gazeta wyszła 19 sierpnia. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) Trzynaście dni później Niemcy napadły na Polskę.
 
 ### Luty 1945 roku
 
@@ -456,6 +482,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **III 1891** — Dwa konie giną w dole po torfie. [93](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
+**VII 1892** — Zaginiony chłopiec z Kołdowa znajduje się w Chrząstowie. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2)
+
 **1893** — Druk podania o dzwonach. [29](https://www.digitale-sammlungen.de/de/view/bsb11903522?page=34)
 
 **V 1896** — Narada nauczycieli o głuchych dzieciach. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_117_257680/page/n1)
@@ -476,6 +504,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VI 1905** — Chrząstowo znowu jest parafią. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
 
+**IV 1908** — Gazeta opisuje pożar u gospodarzy Warnkego i Templina. [109](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11)
+
 **IX 1910** — Proboszczem zostaje Adalbert Schulte. [95](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1)
 
 **1912** — Rysunek domu z podcieniem, najpewniej stąd. [63](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up)
@@ -486,11 +516,19 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **VII 1913** — 250 marek na sikawkę dla wsi. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7)
 
+**II 1914** — Majątek kupuje Jaek z powiatu świeckiego. [110](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6A5QQMSPZKS7RBDQISUN4ZVYBSYTUYWE?issuepage=8)
+
 **1914–1919** — Listy strat z wojny. Przy 26 nazwiskach słowo „nie żyje”. [100](https://doi.org/10.5281/zenodo.18330751)
+
+**XII 1920** — Jaek szuka gospodyni. [111](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OW4QIWCW2W3MHWP46BY2GXYMLNAHLU6M?issuepage=4)
 
 **1925** — V. Gehrke opisuje wędrówkę pszczelarza. [46](https://archive.org/details/mab-15/page/n162/mode/1up)
 
 **1 V 1927** — Dwie szkoły, 97 uczniów. [33](https://archive.org/details/dlibra.bibliotekaelblaska.pl.KD.2791.2_300.1137143112/page/n78/mode/1up)
+
+**X 1934** — Statut wspólnej gorzelni z Biskupnicą. [113](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18)
+
+**VII 1939** — Studenci przyjeżdżają na żniwa. [115](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2)
 
 **24 lub 25 II 1945** — Armia Czerwona zajmuje wieś. [50](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236)
 
@@ -1013,6 +1051,30 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 107. [„Der Gesellige”, Grudziądz, nr 294, 1897](https://archive.org/details/kpbc.umk.pl.KM_02475_1897_294_264835/page/n9) · DE  
    Ogłoszenie: Moderski, „Christfelde bei Schlochau”, chce oddać dzierżawę wiatraka — Odczyt ze skanu · XII 2026
+
+108. [Königsberger Hartungsche Zeitung (Królewiec), 26 VII 1892](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4MZEA7NEW5EJZ3DTZMKX34PS2J5EQBR6?issuepage=2) · DE  
+   s. 2: wiadomość z Człuchowa z 22 lipca o zaginionym chłopcu. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+109. [Staatsbürger-Zeitung (Berlin), 4 IV 1908](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11) · DE  
+   s. 11: pożar w Chrząstowie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+110. [Deutsche Tageszeitung (Berlin), 7 II 1914](https://www.deutsche-digitale-bibliothek.de/newspaper/item/6A5QQMSPZKS7RBDQISUN4ZVYBSYTUYWE?issuepage=8) · DE  
+   s. 8: pani Stern sprzedaje majątek w Chrząstowie. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+111. [Berliner Abendpost, 18 XII 1920](https://www.deutsche-digitale-bibliothek.de/newspaper/item/OW4QIWCW2W3MHWP46BY2GXYMLNAHLU6M?issuepage=4) · DE  
+   s. 4: właściciel majątku Jaek szuka gospodyni. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+112. [Münsterischer Anzeiger, 15 X 1923](https://www.deutsche-digitale-bibliothek.de/newspaper/item/JZT5LQWLDV3LI2TQDGKUNWXB7JZWAZMR?issuepage=2) · DE  
+   s. 2: Franz Weiland z Chrząstowa szuka pracy. Skan obejrzany — Odczyt ze skanu · XII 2026
+
+113. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 II 1935](https://www.deutsche-digitale-bibliothek.de/newspaper/item/ODWGO7LSE3KRNCIDGTBEESUWSXJYF3AL?issuepage=18) · DE  
+   s. 18: wpis spółdzielczej gorzelni Biskupnica-Chrząstowo — Tekst rozpoznany maszynowo · XII 2026
+
+114. [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger, 13 V 1937](https://www.deutsche-digitale-bibliothek.de/newspaper/item/4AJGXLH6ICY225QXBEXFNHF7L7EIVCIC?issuepage=28) · DE  
+   s. 28: nowy statut spółdzielni elektrycznej w Chrząstowie — Tekst rozpoznany maszynowo · XII 2026
+
+115. [Hamburger Fremdenblatt, 19 VIII 1939, wydanie poranne](https://www.deutsche-digitale-bibliothek.de/newspaper/item/DM2G24DTYTY4RBZPBF5SKJXYJH7YNFTQ?issuepage=2) · DE  
+   s. 2: relacja studenta z Chrząstowa. Skan obejrzany — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
