@@ -152,7 +152,7 @@ Przez pół wieku wieś urosła prawie trzykrotnie. W 1818 roku mieszkały tu 
 
 ![Wieś i rozrzucone zagrody](assets/kdr160.webp)
 
-Mapa sztabowa 1∶100 000. Napisy „zu Christfelde” oznaczają gospodarstwa stojące w polach. [43](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
+Mapa sztabowa 1∶100 000. Napisy „zu Christfelde” oznaczają gospodarstwa stojące w polach. [43](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg)
 
 ### Student w Monachium
 
@@ -281,6 +281,10 @@ W maju 1912 roku bracia Neumann z Człuchowa sprzedali majątek w Chrząstow
 ### Czerwoni i niebiescy
 
 W sobotę 14 września 1912 roku wojsko stoczyło pod Chrząstowem dużą ćwiczebną bitwę. Jedną stronę nazywano czerwonymi, drugą niebieskimi. Czerwoni musieli opuścić swoje pozycje. Wygrali niebiescy. Następca tronu Wilhelm pojechał potem na noc do [Człuchowa](https://adamzorib.github.io/czluchow/). [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+
+### Pieniądze na sikawkę
+
+Na początku lipca 1913 roku gazeta podała, że wieś dostała 250 marek na sikawkę, czyli pompę do gaszenia pożarów. Pieniądze dała kasa ubezpieczeń od ognia w Gdańsku. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7) Miesiąc wcześniej 150 marek na to samo dostał [Nieżywięć](https://adamzorib.github.io/niezywiec/#sikawka1913). [99](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7)
 
 ## 1918–1945 · Uchodźca pod jabłonią
 
@@ -425,6 +429,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **V 1912** — Majątek kupuje Julius Stern. [89](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_I_124_166609/page/n5)
 
 **14 IX 1912** — Duża ćwiczebna bitwa pod wsią. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1912_II_219_166717/page/n1)
+
+**VII 1913** — 250 marek na sikawkę dla wsi. [98](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7)
 
 **1925** — V. Gehrke opisuje wędrówkę pszczelarza. [46](https://archive.org/details/mab-15/page/n162/mode/1up)
 
@@ -755,10 +761,10 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 150 (obraz 156): Jan Thiede i lokalny wikariusz dla Christfelde, 1868; Teodor Hasse, proboszcz 1867–1895; przypis o Ostrowickich. — Tekst rozpoznany maszynowo · XII 2026
 
 42. [Schroetter i Engelhardt, Karte von Ost-Preussen nebst Preussisch Litthauen und West-Preussen, arkusz XIV](http://maps.mapywig.org/m/German_maps/series/150K_Schroetter_Ost_u_West_Preussen/Schroetter-KvOWP_014_XIV_Schlochau_1796-1802_600dpi_DRMC11178015.jpg) · MAPA  
-   Mapa 1∶150 000 z pomiarów 1796–1802: wieś z kościołem, „UF.”, „Christfeldsche M.”, „Rev. Christfelde”, „Jammers B.”. Egzemplarz ze zbioru Davida Rumseya, serwis Mapster. — Odczyt ze skanu · XII 2026
+   Mapa 1∶150 000 z pomiarów 1796–1802: wieś z kościołem, „UF.”, „Christfeldsche M.”, „Rev. Christfelde”, „Jammers B.”. Egzemplarz ze zbioru Davida Rumseya, serwis Mapster. — Odczyt ze skanu · XII 2026
 
 43. [Karte des Deutschen Reiches 1∶100 000, arkusz 160 Friedland i. Westpr.](http://maps.mapywig.org/m/German_maps/series/100K_KDR_Generalstabskarte/600dpi/KDR100_160_Friedland_i._Westpr._nnvmklZ_BN_Sygn.ZZK_S-4_547.jpg) · MAPA  
-   Pomiar z 1874 r. z uzupełnieniami, druk bez daty: wieś przy szosie, dwa wiatraki, Christfelder M., wybudowania „zu Christfelde”. Biblioteka Narodowa, ZZK S-4 547, serwis Mapster. — Odczyt ze skanu · XII 2026
+   Pomiar z 1874 r. z uzupełnieniami, druk bez daty: wieś przy szosie, dwa wiatraki, Christfelder M., wybudowania „zu Christfelde”. Biblioteka Narodowa, ZZK S-4 547, serwis Mapster. — Odczyt ze skanu · XII 2026
 
 44. [Meßtischblatt 1∶25 000, arkusz 2369 Christfelde, 1935](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) · MAPA  
    Cały arkusz nosi nazwę wsi. Szosa nr 1, Haakenfließ, Christfelder Mühle, Jammers-B., rozrzucone wybudowania. Serwis Mapster. — Odczyt ze skanu · XII 2026
@@ -921,6 +927,12 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 97. [„Die Presse”, Toruń, nr 235, 1911](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_235_166391/page/n1) · DE  
    Wiadomość z Torunia: nauczyciel Hoppe odchodzi na emeryturę — Odczyt ze skanu · XII 2026
+
+98. [„Die Presse”, Toruń, nr 154, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_II_154_168400/page/n7) · DE  
+   Pieniądze na sikawki dla gmin, lipiec 1913 — Odczyt ze skanu · XII 2026
+
+99. [„Die Presse”, Toruń, nr 131, 1913](https://archive.org/details/kpbc.umk.pl.KM_01427_1913_I_131_168377/page/n7) · DE  
+   Pieniądze na sikawki dla gmin, czerwiec 1913 — Odczyt ze skanu · XII 2026
 
 ## O opracowaniu
 
