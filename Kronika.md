@@ -154,6 +154,10 @@ W maju 1847 roku urząd w Kwidzynie ogłosił, że w Chrząstowie wybuchła 
 
 Po polsku: wybuchła wśród koni. Christfelde to dawna nazwa Chrząstowa. [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
 
+### Codzienny wóz do Debrzna
+
+W grudniu 1861 roku urząd pocztowy ogłosił, że z Człuchowa do [Debrzna](https://adamzorib.github.io/debrzno/) codziennie jeździ wóz pocztowy, który zabiera pasażerów. Jechał nowo zbudowaną szosą, trzy mile, czyli ponad dwadzieścia kilometrów. Wsiąść można było też po drodze: w Chrząstowie, w [Barkowie](https://adamzorib.github.io/barkowo/) i w [Strzeczonie](https://adamzorib.github.io/strzeczona/). Z Chrząstowa do Człuchowa było mila i ćwierć, ponad dziewięć kilometrów. [18](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
+
 ### 657 osób i młyn
 
 Przez pół wieku wieś urosła prawie trzykrotnie. W 1818 roku mieszkały tu 232 osoby. [10](https://poewangelicku.pl/przewodnik/dziedzictwo/chrzastowo-cmentarz.html) Podręcznik z 1868 roku podaje już 657, w tym 367 katolików i 290 ewangelików. Młyn z trzydziestoma czterema mieszkańcami liczono osobno. [19](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) W 1871 roku spisano 652 osoby. 406 z nich, czyli prawie dwie trzecie, urodziło się na miejscu. [64](https://www.digitale-sammlungen.de/de/view/bsb11182547?page=498)
@@ -214,7 +218,7 @@ Półtora roku wcześniej kościół w Chrząstowie okradziono. Złodzieje zabr
 
 ### Zapadły kościół
 
-Ksiądz Hasse opowiadał podanie, które wydrukowano w 1893 roku. Koło wsi stał kiedyś kościół i zapadł się pod ziemię. Jego dzwony słychać do dziś. Trzeba tylko wyjść w noc z soboty na Wielkanoc. [29](https://www.digitale-sammlungen.de/de/view/bsb11903522?page=34)
+W 1893 roku wydrukowano podanie, które przekazał ksiądz Hasse. To najpewniej Theodor Hasse, syn tutejszego nauczyciela. Koło wsi stał kiedyś kościół i zapadł się pod ziemię. Jego dzwony słychać do dziś. Trzeba tylko wyjść w noc z soboty na Wielkanoc. [29](https://www.digitale-sammlungen.de/de/view/bsb11903522?page=34)
 
 ![Podanie o dzwonach](assets/dzwony1893.webp)
 
@@ -232,6 +236,10 @@ Szkoły były wtedy dwie. W 1887 roku Hückel miał w ewangelickiej 51 uczni�
 
 Latem 1887 roku botanik Robert Caspary z Królewca badał jeziora i stawy powiatu, dzień po dniu. 5 sierpnia był nad stawem młyńskim w Chrząstowie. Zapisał grzybienie północne, krewne białych lilii wodnych. Na północ od stawu leżał drugi, całkiem mały. Miał własne imię: „Ziegenhals”, Kozia Szyja. [80](https://www.digitale-sammlungen.de/de/view/bsb11521546?page=100)
 
+### Nawóz na spółkę
+
+24 stycznia 1889 roku zebrało się towarzystwo rolnicze z Człuchowa. Rolników postanowiono podzielić na dziesięć małych związków. Każdy miał razem kupować ziarno do siewu i sztuczne nawozy. Chrząstowo połączono z [Biskupnicą](https://adamzorib.github.io/biskupnica/). Przewodniczył W. Hoffmann z Biskupnicy, a zastępował go Hoppe z Chrząstowa. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
+
 ### Sine guzy
 
 W 1891 roku towarzystwo rybackie opisało staw przy młynie w Chrząstowie. Miał siedem hektarów i cztery metry głębokości, a na środku kępę trzciny. Żyły w nim szczupaki, liny, karasie i miętusy. Przed laty liny zachorowały. Na grzbiecie i po bokach wyskakiwały im czarne albo sine guzy. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
@@ -244,9 +252,13 @@ Woda spadała na koło młyna z trzech metrów. Struga powyżej stawu była kan
 
 ### Nikomu ani słowa
 
-W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod [Debrznem](https://adamzorib.github.io/debrzno/). Najpewniej chodziło o Chrząstowo. Wracał późnym wieczorem do domu piękną parą koni, ze srebrnymi dzwonkami. Nie był już trzeźwy. Na rozstajach, kilometr od domu, skręcił w złą drogę. Prowadziła obok dołu po torfie. Konie spłoszyły się przy drzewie i wskoczyły w wodę i śnieg. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
+W marcu 1891 roku gazeta opisała gospodarza ze wsi Ch. pod Debrznem. Najpewniej chodziło o Chrząstowo. Wracał późnym wieczorem do domu piękną parą koni, ze srebrnymi dzwonkami. Nie był już trzeźwy. Na rozstajach, kilometr od domu, skręcił w złą drogę. Prowadziła obok dołu po torfie. Konie spłoszyły się przy drzewie i wskoczyły w wodę i śnieg. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
 
 Gospodarz próbował je wyciągnąć, ale nie dał rady. Poszedł więc do domu i nikomu nic nie powiedział. Rano oba konie były martwe. Niedawno dawano mu za nie 1500 marek. [92](https://archive.org/details/kpbc.umk.pl.KM_02475_1891_062_245476/page/n2)
+
+### Prośba i skarga
+
+W 1891 roku mieszkańcy [Biskupnicy](https://adamzorib.github.io/biskupnica/), Chrząstowa i Barkowa wysłali petycję do parlamentu w Berlinie. Prosili, żeby znieść ustawę, która wygnała z Niemiec jezuitów. [138](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369) Trzy lata później sejm pruski rozpatrywał skargę na wybory. Ktoś pisał, że Chrząstowo niesłusznie głosuje razem z Biskupnicą, bo do Barkowa ma dużo bliżej. Komisja odpowiedziała, że wieś leży w połowie drogi i jest za mała na własny okręg. Miała 638 mieszkańców. Skargę odrzucono. [139](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775)
 
 ### Pod cudzym nazwiskiem
 
@@ -300,7 +312,9 @@ Struga płynęła od młyna przez łąki aż pod Mosiny. Łąki były mokre. W 
 
 18 stycznia 1901 roku minister rolnictwa zatwierdził statut spółki łąkowej z siedzibą w [Mosinach](https://adamzorib.github.io/mosiny/). Należało do niej też Chrząstowo. [66](https://www.digitale-sammlungen.de/de/view/bsb12069250?page=58) Młyn miał wtedy za sobą ponad czterysta lat.
 
-Czy go naprawdę rozebrano, nie wiemy. Nazwa została na mapie z 1935 roku i w książce telefonicznej z 1942 roku. Pod adresem Christfelder Mühle był tam jednak rolnik, M. Jack. Młynarzem w Chrząstowie był ktoś inny, Hermann Prigann, i miał inny numer. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
+W październiku 1903 roku sąd wpisał do rejestru spółkę do osuszania łąk nad tą strugą. To najpewniej ta sama. W jej władzach był Alexander Grotjohann z Christfelder Mühle, czyli z tutejszego młyna. [140](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKPCUFSOOK3E7FCT2TMAFWRQ5GUU7GLT?issuepage=19) W sierpniu 1909 roku sąd sam ją wykreślił. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KI6UYGIODDXTQZNHDASD3XFXNFZ5DIWL?issuepage=27)
+
+Czy młyn naprawdę rozebrano, nie wiemy. Nazwa została na mapie z 1935 roku i w książce telefonicznej z 1942 roku. Pod adresem Christfelder Mühle był tam jednak rolnik, M. Jack. Młynarzem w Chrząstowie był ktoś inny, Hermann Prigann, i miał inny numer. [44](http://maps.mapywig.org/m/German_maps/series/025K_TK25/2369_Christfelde_1935.jpg) [45](https://archive.org/details/rtb-1-aach-berlichingen/page/n424/mode/1up)
 
 ### Znowu z proboszczem
 
@@ -390,7 +404,7 @@ Ogłoszenie sądu w Człuchowie z 17 maja 1932 roku. Sprawa kończy się ugod
 
 W czasie wojny pracowało tu przymusowo dziesięciu Polaków. Ich nazwisk nie znamy. [9](https://bibliotekacyfrowa.eu/dlibra/publication/edition/59929)
 
-Dowódca radzieckiej dywizji zapisał, że zajął wieś 24 lutego. Polskie gazety podawały 25 lutego. [50](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Tego dnia rano między Chrząstowem, [Barkowem](https://adamzorib.github.io/barkowo/) i [Strzeczoną](https://adamzorib.github.io/strzeczona/) zebrał się cały korpus pancerny. O jedenastej ruszył w stronę [Wyczech](https://adamzorib.github.io/wyczechy/). [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
+Dowódca radzieckiej dywizji zapisał, że zajął wieś 24 lutego. Polskie gazety podawały 25 lutego. [50](http://militera.lib.ru/memo/russian/hudalov_ha/04.html) [51](https://bibliotekacyfrowa.eu/dlibra/publication/edition/70236) Tego dnia rano między Chrząstowem, [Barkowem](https://adamzorib.github.io/barkowo/) i Strzeczoną zebrał się cały korpus pancerny. O jedenastej ruszył w stronę [Wyczech](https://adamzorib.github.io/wyczechy/). [52](https://bibliotekacyfrowa.eu/dlibra/publication/edition/3324)
 
 ## Od 1945 · Pożar, teatr i malarz na dachu
 
@@ -498,7 +512,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **V 1847** — Urząd ogłasza, że wśród koni wybuchła zaraza stadnicza. [102](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=426)
 
-**1861** — Poczta osobowa z Człuchowa do Debrzna ma tu przystanek. [18](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
+**XII 1861** — Codzienna poczta z Człuchowa do Debrzna ma tu przystanek. [18](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
 
 **5 I 1871** — Gazeta pisze o trzech gęsiach dla króla. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
 
@@ -509,6 +523,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **I 1877** — Gazeta w Bawarii opisuje podróż umierającej. [24](https://www.digitale-sammlungen.de/de/view/bsb11350117?page=26)
 
 **1884** — Powstaje spółka kredytowa. [25](https://www.digitale-sammlungen.de/de/view/bsb11575910?page=308)
+
+**24 I 1889** — Rolnicy z Chrząstowa i Biskupnicy mają razem kupować nawozy. [137](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926)
 
 **II 1891** — Opis stawu przy młynie i chorych linów. [73](https://archive.org/details/dlibra.bibliotekaelblaska.pl.B3_400.255985311/page/n132)
 
@@ -537,6 +553,8 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **VI 1905** — Chrząstowo znowu jest parafią. [49](https://polona.pl/preview/43a1188c-eb54-4ac9-aff5-b5a946961703)
 
 **IV 1908** — Gazeta opisuje pożar u gospodarzy Warnkego i Templina. [108](https://www.deutsche-digitale-bibliothek.de/newspaper/item/3CVEKVBPE2LWNC2GCS76W36BCLXKHYP6?issuepage=11)
+
+**14 VIII 1909** — Sąd wykreśla spółkę łąkową. [141](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KI6UYGIODDXTQZNHDASD3XFXNFZ5DIWL?issuepage=27)
 
 **IX 1910** — Proboszczem zostaje Adalbert Schulte. [94](https://archive.org/details/kpbc.umk.pl.KM_01427_1910_II_206_165333/page/n1)
 
@@ -655,7 +673,7 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 
 **Fink** — poborca opłat na szosie
 
-**Hasse** — ksiądz, przekazał podanie o dzwonach
+**Theodor Hasse** — ksiądz z Chrząstowa, proboszcz w Człuchowie, najpewniej to on przekazał podanie o dzwonach
 
 **Virgil i Theodor Hoppe** — zarząd kasy
 
@@ -829,7 +847,7 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
    S. 435: Wilhelm Julius Eduard (1803–1866), ekonom w Christfelde, ślub 1 I 1827 z Dorotheą Frank; syn Karl, stolarz w Krajence; wnuczka Mathilde. — Odczyt ze skanu · XII 2026
 
 18. [Amtsblatt der Kgl. Regierung zu Marienwerder, 1861](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318) · DE  
-   Poczta osobowa Człuchów–Debrzno, przystanek w Christfelde, 1¼ mili od Człuchowa (ułamek do sprawdzenia na skanie). — Tekst rozpoznany maszynowo · XII 2026
+   Poczta osobowa Człuchów–Debrzno, przystanek w Christfelde, 1¼ mili od Człuchowa. — Tekst rozpoznany maszynowo · XII 2026
 
 19. [J. Jacobson, Topographisch-statistisches Handbuch für den Regierungsbezirk Marienwerder, 1868](https://archive.org/details/bub_gb_cQMrAQAAMAAJ/page/n209/mode/1up) · DE  
    S. 128–129 (n209–n210), nr 42 i 43: wieś i osobno młyn (Christfeldermühle): grunty, budynki, ludność, wyznania, podatki. — Odczyt ze skanu · XII 2026
@@ -1184,6 +1202,21 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 
 136. [Deutscher Reichsanzeiger, 26 V 1932](https://www.deutsche-digitale-bibliothek.de/newspaper/item/L6N4AM42UCVZRUOX5IJSHDSWEKYAL372?issuepage=31) · DE  
    S. 31: koniec sprawy po ugodzie z 7 marca. — Odczyt ze skanu · XII 2026
+
+137. [Konitzer Tageblatt, nr 39, 15 II 1889](https://bibliotekacyfrowa.eu/dlibra/publication/edition/84926) · DE  
+   Wiadomość z Człuchowa z 13 lutego: dziesięć związków rolników, w ostatnim Chrząstowo i Biskupnica. — Odczyt ze skanu · XII 2026
+
+138. [Reichstag, wykaz petycji, 1891](https://www.digitale-sammlungen.de/de/view/bsb11502814?page=369) · DE  
+   Petycja Gustava Horsta i innych z Biskupnicy, Chrząstowa i Barkowa w sprawie jezuitów. — Tekst rozpoznany maszynowo · XII 2026
+
+139. [Sejm pruski, sprawozdanie komisji wyborczej, 1894](https://www.digitale-sammlungen.de/de/view/bsb11502432?page=775) · DE  
+   Skarga na połączenie Biskupnicy i Chrząstowa w jeden okręg wyborczy. — Tekst rozpoznany maszynowo · XII 2026
+
+140. [Deutscher Reichsanzeiger, 28 X 1903](https://www.deutsche-digitale-bibliothek.de/newspaper/item/XKPCUFSOOK3E7FCT2TMAFWRQ5GUU7GLT?issuepage=19) · DE  
+   S. 19: wpis spółki do osuszania łąk nad strugą młyńską, zarząd. — Tekst rozpoznany maszynowo · XII 2026
+
+141. [Deutscher Reichsanzeiger, 20 VIII 1909](https://www.deutsche-digitale-bibliothek.de/newspaper/item/KI6UYGIODDXTQZNHDASD3XFXNFZ5DIWL?issuepage=27) · DE  
+   S. 27: sąd z urzędu wykreśla tę spółkę 14 sierpnia. — Tekst rozpoznany maszynowo · XII 2026
 
 ## O opracowaniu
 
