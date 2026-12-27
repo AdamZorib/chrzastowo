@@ -276,7 +276,7 @@ O chłopcu, za którego płacono w tej szkole kilka lat wcześniej, pisze [kro
 
 ### Burza po południu
 
-30 lipca 1896 roku po południu nad Chrząstowem i [Barkowem](https://adamzorib.github.io/barkowo/) przeszła gwałtowna burza z gradem. Szkody w obu wsiach były duże. Bryły lodu miały wielkość kurzych jaj. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2)
+30 lipca 1896 roku po południu nad Chrząstowem i [Barkowem](https://adamzorib.github.io/barkowo/) przeszła gwałtowna burza z gradem. Szkody w obu wsiach były duże. Bryły lodu miały wielkość kurzych jaj. [105](https://archive.org/details/kpbc.umk.pl.KM_02475_1896_179_257742/page/n2) Tego samego popołudnia nauczyciel w Rzeczenicy zobaczył [iskrę w kształcie kuli](https://adamzorib.github.io/rzeczenica/#iskra).
 
 ### Telefon w Chrząstowie
 
@@ -470,9 +470,9 @@ W grudniu 2003 roku gazeta zebrała najdziwniejsze wezwania policji z powiatu
 
 ### Ziemniaczane dożynki
 
-W 2005 roku na dożynkach królował ziemniak. Gospodynie przyniosły ziemniaczane potrawy, a nawet torty i nalewki. Ktoś rzucił pomysł, żeby wydać ziemniaczaną książkę kucharską. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
+Jesienią 2005 roku na „ziemniaczanych dożynkach” w Chrząstowie królował ziemniak. Gospodynie przyniosły ziemniaczane potrawy, a nawet torty i nalewki. Ktoś rzucił pomysł, żeby wydać ziemniaczaną książkę kucharską. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
 
-Jurorzy musieli spróbować większości potraw, ale żaden nie odważył się wskazać najlepszej. Najładniejszego wieńca też nie wybrano. Sołtys Chrząstowa dał więc wszystkim wsiom równe pierwsze nagrody. Były to dożynki całej gminy, ale nie wszystkie wsie przyjechały. Sobota była słoneczna i niektórzy woleli zostać na polu, bo trwały wykopki. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
+Jurorzy musieli spróbować większości potraw, ale żaden nie odważył się wskazać najlepszej. Najładniejszego wieńca też nie wybrano. Sołtys Chrząstowa dał więc wszystkim wsiom równe pierwsze nagrody. Było to gminne święto ziemniaka. Zwykłe dożynki gminy odbyły się we wrześniu w [Biskupnicy](https://adamzorib.github.io/biskupnica/#dozynki2005). Nie wszystkie wsie przyjechały. Sobota była słoneczna i niektórzy woleli zostać na polu, bo trwały wykopki. [56](https://bibliotekacyfrowa.eu/dlibra/publication/edition/81960)
 
 ### Wiersz za drogę
 
