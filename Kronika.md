@@ -38,7 +38,7 @@ Ten sam dokument pozwala sołtysowi łowić ryby w strudze, która nazywała si
 
 ### Czternaście włók za dużo
 
-Przed 1382 rokiem wieś zmierzono jeszcze raz. Wyszło czternaście włók więcej, niż było w pierwszym dokumencie. 6 stycznia 1382 roku komtur Konrad von Wallenrode pozwolił chłopom je zatrzymać, za sześć marek rocznie. Obiecał też, że żaden następca nie będzie już mierzył. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1391 roku sam został wielkim mistrzem.
+Przed 1382 rokiem wieś zmierzono jeszcze raz. Wyszło czternaście włók więcej, niż było w pierwszym dokumencie. 6 stycznia 1382 roku komtur Konrad von Wallenrode pozwolił chłopom je zatrzymać, za sześć marek rocznie. Obiecał też, że żaden następca nie będzie już mierzył. A gdyby ktoś jednak zmierzył i wyszło więcej, ziemia miała zostać przy chłopach. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1391 roku sam został wielkim mistrzem.
 
 [Cały dokument z 1382 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-135) · [Cały dokument z 1412 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-163)
 
