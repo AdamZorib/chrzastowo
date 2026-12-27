@@ -42,9 +42,9 @@ Przed 1382 rokiem wieś zmierzono jeszcze raz. Wyszło czternaście włók więc
 
 Odnowiony przywilej komtura Konrada von Wallenrode, druk z 1921 roku. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
-W sierpniu 1408 roku inny, późniejszy wielki mistrz jechał na rozmowy do Czarnego. Po drodze dał sześć marek sołtysowi z Chrząstowa i Clawsowi Wolffowi. Pisarz zanotował dlaczego: „spalili się”. [69](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
+W sierpniu 1408 roku inny, późniejszy wielki mistrz jechał na rozmowy do Czarnego. Po drodze dał sześć grzywien sołtysowi z Chrząstowa i Clawsowi Wolffowi. Pisarz zanotował dlaczego: „spalili się”. [69](https://www.digitale-sammlungen.de/de/view/bsb11811786?page=514)
 
-W 1412 roku, niecałe dwa lata po Grunwaldzie, chłopi poprosili o darowanie tych sześciu marek. Komtur się zgodził. Chciał, żeby łatwiej im było płacić główny czynsz. Sołtys Clawes Dornen dostał przy okazji prawo do połowu ryb w stawie młyńskim. Małą siecią i „tylko na własny stół”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
+W 1412 roku, niecałe dwa lata po Grunwaldzie, chłopi poprosili o darowanie sześciu marek, które od 1382 roku płacili co roku za dodatkową ziemię. Komtur się zgodził. Chciał, żeby łatwiej im było płacić główny czynsz. Sołtys Clawes Dornen dostał przy okazji prawo do połowu ryb w stawie młyńskim. Małą siecią i „tylko na własny stół”. [3](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
 
 ## 1454–1772 · Karczmarz bez piwa
 
