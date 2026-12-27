@@ -16,6 +16,8 @@ W całej okolicy wsi zapisano ponad czterdzieści stanowisk. Najstarsze zostawi
 
 10 października 1350 roku komtur człuchowski Ludolf Hake sprzedał sołectwo „uczciwemu mężowi” Nycolausowi Fritagowi. Wieś miała 70 [włók](https://adamzorib.github.io/czarne/slownik.html#wloka). Sołtys dostał siedem, a do tego połowę karczmy i pół morgi chmielnika za plebanią. Uczciwi ludzie zaświadczyli, że tak było już wcześniej. Trzeba było ich pytać, bo stary przywilej zginął. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) Chrząstowo jest więc starsze niż jego najstarszy zachowany dokument.
 
+[Cały dokument po polsku i w oryginale](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-32)
+
 ![Świeca, chmielnik i zgubiony dokument](assets/przywilej1350.webp)
 
 Przywilej komtura Ludolfa Hakego w druku z 1921 roku. [1](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc)
@@ -37,6 +39,8 @@ Ten sam dokument pozwala sołtysowi łowić ryby w strudze, która nazywała si
 ### Czternaście włók za dużo
 
 Przed 1382 rokiem wieś zmierzono jeszcze raz. Wyszło czternaście włók więcej, niż było w pierwszym dokumencie. 6 stycznia 1382 roku komtur Konrad von Wallenrode pozwolił chłopom je zatrzymać, za sześć marek rocznie. Obiecał też, że żaden następca nie będzie już mierzył. [2](https://polona.pl/preview/f9313b11-f6ab-49df-bcab-b5fdf5aa8cdc) W 1391 roku sam został wielkim mistrzem.
+
+[Cały dokument z 1382 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-135) · [Cały dokument z 1412 roku](https://adamzorib.github.io/czarne/przywileje-w-calosci.html#nr-163)
 
 ![Czternaście włók ponad liczbę](assets/pomiar1382.webp)
 
@@ -172,9 +176,21 @@ W połowie lat sześćdziesiątych XIX wieku Franz Julius Hoppe z Chrząstowa 
 
 W lipcu 1863 roku maturę w Chojnicach zdał Julius Hoppe z Chrząstowa, najpewniej ten sam. Nie miał jeszcze dwudziestu lat i zwolniono go z egzaminu ustnego. [74](https://archive.org/details/kpbc.umk.pl.557_konitz_xliijahresberichtuber_1863_001_213435/page/n43) Johannes Hasse, w spisie uczniów zapisany jako Johann, chodził do tej szkoły już jako dwunastolatek, w 1834 roku. Zapisano tam, że urodził się w Chrząstowie. Tabela maturzystów z 1842 roku podaje jednak [Gwieździn](https://adamzorib.github.io/gwiezdzin/). [75](https://archive.org/details/kpbc.umk.pl.530_konitz_zuroffentlichen_1834__217695/page/n25) [76](https://archive.org/details/kpbc.umk.pl.538_konitz_jahresberichtuber_1842_001_212412/page/n29)
 
-Księży było stąd więcej. Johann Hoppe zdał maturę w 1846 roku i został proboszczem. [77](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) [78](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) Theodor Hasse, syn nauczyciela, urodził się w Chrząstowie 8 września 1834 roku. Uczył się w Szczecinku. Umarł 6 października 1895 roku jako katolicki proboszcz w [Człuchowie](https://adamzorib.github.io/czluchow/). [79](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37)
+W 1867 roku Johannes Hasse został prepozytem, czyli stanął na czele księży przy katedrze w Pelplinie, i dostał doktorat z teologii. Dwa lata później umarł w podróży, w hotelu „Pod Orłem” w Hanau koło Frankfurtu nad Menem. Rano 8 września 1869 roku zabiło go nagłe, ostre zapalenie w brzuchu. Kiedy gazeta o tym pisała, trumna była jeszcze w drodze do Pelplina. Według gazety urodził się w Chrząstowie, w 1822 roku. [145](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604000/page/n0) Inny nekrolog z tego samego roku wymienia Gwieździn. Pisze o tym [tamtejsza kronika](https://adamzorib.github.io/gwiezdzin/#fiebag).
+
+Księży było stąd więcej. Johann Hoppe zdał maturę w 1846 roku i został proboszczem. [77](https://archive.org/details/kpbc.umk.pl.542_konitz_jahresberichtuber_1846_001_212419/page/n48) [78](https://archive.org/details/kpbc.umk.pl.560_konitz_jahresberichtuber_1866_001_213442/page/n32) Theodor Hasse, syn nauczyciela, urodził się w Chrząstowie 8 września 1834 roku. Uczył się w Szczecinku. Umarł 6 października 1895 roku jako katolicki proboszcz w [Człuchowie](https://adamzorib.github.io/czluchow/). [79](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37) Był młodszym bratem Johannesa. [147](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604574/page/n1) W 1871 roku gazeta nazwała proboszcza z Człuchowa bratem zmarłego kanonika Hassego. [146](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81644767/page/n1) Wiózł wtedy pieniądze [do Rzymu](https://adamzorib.github.io/czluchow/#rzym1871).
 
 Jeszcze jeden Hoppe z Chrząstowa, urodzony w 1844 roku, został nauczycielem w Toruniu. Zaczął 15 listopada 1865 roku i uczył w jednej szkole przez prawie 46 lat. Gdy odchodził na emeryturę, w październiku 1911 roku, dostał order. [96](https://archive.org/details/kpbc.umk.pl.KM_01427_1911_II_235_166391/page/n1) Imienia gazeta nie podała.
+
+### Pięćdziesiąt lat w szkole
+
+5 lipca 1870 roku nauczyciel Hasse z Chrząstowa świętował pięćdziesiąt lat pracy. Miał 68 lat i trzymał się świetnie. Gazeta liczyła, że za dwa lata doczeka też złotego wesela. Landrat von Oven wręczył mu odznaczenie od króla. [147](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604574/page/n1)
+
+Hasse był ojcem dwóch księży, Johannesa i Theodora. [147](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604574/page/n1) [79](https://archive.org/details/kpbc.umk.pl.1692_Neustettin_programm_1907_001_235439/page/n37) Johannes tego dnia nie doczekał, umarł prawie dziesięć miesięcy wcześniej. [145](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604000/page/n0) Czy ojciec przez całe pięćdziesiąt lat uczył w Chrząstowie, nie wiemy.
+
+![Jubileusz nauczyciela](assets/u_jubileusz1870.webp)
+
+List z Człuchowa z 5 lipca 1870 roku. Hasse jest w pierwszym wierszu, a Chrząstowo, po niemiecku Christfelde, w drugim. [147](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604574/page/n1)
 
 ### Trzy gęsi
 
@@ -330,7 +346,7 @@ Na początku kwietnia 1908 roku berlińska gazeta opisała pożar w Chrząstow
 
 ### Dom z podcieniem
 
-W 1912 roku badacz Robert Mielke narysował drewniany dom „w Christfelde”. Dawniej miał od frontu otwarty podcień. Potem zabudowano go na pokoje i zostało tylko wejście w narożniku. [62](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up) Autor nie podał powiatu. Były dwie wsie o tej nazwie. Z opisu drogi wynika, że najpewniej chodzi o naszą.
+W 1912 roku badacz Robert Mielke ogłosił rysunek drewnianego domu „w Christfelde”. Dawniej miał od frontu otwarty podcień. Potem zabudowano go na pokoje i zostało tylko wejście w narożniku. [62](https://archive.org/details/zeitschrift-fuer-ethnologie_1912_44/page/n421/mode/1up) Autor nie podał powiatu. Były dwie wsie o tej nazwie. Z opisu drogi wynika, że najpewniej chodzi o naszą.
 
 ![Dom z podcieniem](assets/podcien1912.webp)
 
@@ -533,6 +549,10 @@ Wybierz datę, aby przejść do odpowiedniej części kroniki.
 **15 VI 1847** — Urząd ogłasza, że choroby koni już nie ma. [144](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=480)
 
 **XII 1861** — Codzienna poczta z Człuchowa do Debrzna ma tu przystanek. [18](https://www.digitale-sammlungen.de/de/view/bsb10014933?page=318)
+
+**8 IX 1869** — Prepozyt Johannes Hasse umiera w podróży, w hotelu w Hanau. [145](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604000/page/n0)
+
+**5 VII 1870** — Nauczyciel Hasse świętuje pięćdziesiąt lat pracy. [147](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604574/page/n1)
 
 **5 I 1871** — Gazeta pisze o trzech gęsiach dla króla. [82](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS023658_77288663/page/n1)
 
@@ -1231,6 +1251,15 @@ Każdy numer w tekście otwiera opis i link do źródła. Filtr „Do ponownego 
 144. [Amtsblatt der Regierung zu Marienwerder, 1847](https://www.digitale-sammlungen.de/de/view/bsb10014919?page=480) · DE  
    S. 154: w Christfelde usunięto zarazę stadniczą koni, obwieszczenie z 15 czerwca. — Odczyt ze skanu · XII 2026
 
+145. [„Danziger Zeitung”, nr 5658, 14 IX 1869, wydanie poranne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604000/page/n0) · DE  
+   Wiadomość z Pelplina z 12 września: życie i śmierć prepozyta Hassego. — Odczyt ze skanu · XII 2026
+
+146. [„Danziger Zeitung”, nr 6721, 10 VI 1871, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81644767/page/n1) · DE  
+   Wiadomość z okolic Chojnic: ksiądz Hasse z Człuchowa, brat zmarłego kanonika, w drodze do Rzymu. — Odczyt ze skanu · XII 2026
+
+147. [„Danziger Zeitung”, nr 6153, 7 VII 1870, wydanie wieczorne](https://archive.org/details/jbc.bj.uj.edu.pl.NDIGCZAS028870_81604574/page/n1) · DE  
+   S. 2, list z Człuchowa z 5 lipca: jubileusz nauczyciela Hassego z Chrząstowa (Christfelde) — Odczyt ze skanu · XII 2026
+
 ## O opracowaniu
 
-**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Nazwisko prowadzącego klub gazety zapisują dwojako: Drozd i Dzodz. Dzieje kościoła po 1945 roku podajemy za internetowym atlasem cmentarzy ewangelickich. Wolnego zdjęcia wsi nie znaleźliśmy, dlatego okładką jest mapa z 1935 roku. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).
+**O opracowaniu** · Wydanie pierwsze, 24 grudnia 2026 r. Niezależna kronika lokalna, opracowana z pomocą sztucznej inteligencji na podstawie wymienionych źródeł. Teksty niemieckie i łacińskie omówiono po polsku. Daty gazet oznaczają dni publikacji. Artykuły z gazet po 1945 roku i część druków niemieckich czytaliśmy z tekstu rozpoznanego maszynowo, dlatego nazwiska mogą zawierać błędy. Nazwisko prowadzącego klub gazety zapisują dwojako: Drozd i Dzodz. Dzieje kościoła po 1945 roku podajemy za internetowym atlasem cmentarzy ewangelickich. Wolnego zdjęcia wsi nie znaleźliśmy, dlatego okładką jest mapa z 1935 roku. Strona zlicza odwiedziny anonimowo, bez ciasteczek (GoatCounter).**Jak zacytować** · A. Birosz, Kronika Chrząstowa, w: Ziemia Czarne, https://adamzorib.github.io/chrzastowo/ (dostęp: data). Każdy rozdział ma własny adres. Otwórz rozdział ze spisu treści i skopiuj adres z paska przeglądarki. Jeśli cytujesz fakt, sprawdź go najpierw w źródle, do którego prowadzi numer.
